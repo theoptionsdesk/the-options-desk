@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:57:45Z",
+  "generated_at": "2026-12-12T22:12:46Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48049,
-      "chg_pct": 2.88,
+      "last": 47992,
+      "chg_pct": 3.04,
       "history": [
-        47674,
         47588,
         47691,
         47734,
@@ -89,16 +88,16 @@
         47832,
         47862,
         47955,
-        48049
+        48049,
+        47992
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1468.49,
-      "chg_pct": 1.75,
+      "last": 1467.45,
+      "chg_pct": 1.98,
       "history": [
-        1464.8,
         1461.89,
         1464.61,
         1465.85,
@@ -137,16 +136,16 @@
         1463.64,
         1463.14,
         1466.22,
-        1468.49
+        1468.49,
+        1467.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.62,
-      "chg_pct": 1.43,
+      "last": 57.6,
+      "chg_pct": 1.38,
       "history": [
-        58.07,
         57.82,
         57.85,
         57.9,
@@ -185,7 +184,8 @@
         57.52,
         57.48,
         57.62,
-        57.62
+        57.62,
+        57.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "ts": "2026-12-12T22:01:53Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
       "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
       "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
@@ -1028,13 +1035,6 @@
       "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
       "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
       "ts": "2026-12-12T18:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen",
-      "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-      "ts": "2026-12-12T16:28:45Z"
     },
     {
       "tag": "OPTIONS",
@@ -1083,10 +1083,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48043,
+    "last": 47984,
     "high_24h": 48218,
-    "low_24h": 46551,
-    "chg_pct": 2.86
+    "low_24h": 46733,
+    "chg_pct": 3.04
   },
   "macro": {
     "10Y": 4.88,
@@ -1101,7 +1101,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-12T21:57:45Z",
+  "board_asof": "2026-12-12T22:12:46Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
