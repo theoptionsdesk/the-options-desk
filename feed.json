@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:44:57Z",
+  "generated_at": "2026-12-13T15:59:59Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47887,
-      "chg_pct": -0.43,
+      "last": 47825,
+      "chg_pct": -0.55,
       "history": [
-        48441,
         48566,
         48492,
         48379,
@@ -89,16 +88,16 @@
         47935,
         48002,
         47865,
-        47887
+        47887,
+        47825
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1483.22,
-      "chg_pct": 0.77,
+      "last": 1481.14,
+      "chg_pct": 0.63,
       "history": [
-        1487.93,
         1491.75,
         1489.7,
         1486.84,
@@ -137,16 +136,16 @@
         1480.66,
         1484.31,
         1480.85,
-        1483.22
+        1483.22,
+        1481.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.61,
-      "chg_pct": -0.56,
+      "last": 57.67,
+      "chg_pct": -0.52,
       "history": [
-        58.08,
         58.15,
         58.03,
         58.05,
@@ -185,7 +184,8 @@
         57.59,
         57.62,
         57.54,
-        57.61
+        57.61,
+        57.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "summary": "Anthropic CEO Dario Amodei\u00a0said people in the chip and software industries, like Jensen Huang\u00a0and Mark Zuckerberg,\u00a0don't understand the nature of AI systems.",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "ts": "2026-12-13T15:46:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "4 big things we're watching in the stock market this week",
       "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
       "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
@@ -1028,13 +1035,6 @@
       "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
       "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
       "ts": "2026-12-13T14:50:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "ts": "2026-12-13T13:40:54Z"
     },
     {
       "tag": "OPTIONS",
@@ -1076,10 +1076,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47887,
+    "last": 47825,
     "high_24h": 48652,
     "low_24h": 47432,
-    "chg_pct": -0.41
+    "chg_pct": -0.55
   },
   "macro": {
     "10Y": 4.88,
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-13T15:44:57Z",
+  "board_asof": "2026-12-13T15:59:59Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
