@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:28:41Z",
+  "generated_at": "2026-12-13T06:43:51Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48566,
+      "last": 48492,
       "chg_pct": 2.05,
       "history": [
-        47787,
         47813,
         47832,
         47862,
@@ -89,16 +88,16 @@
         48458,
         48441,
         48441,
-        48566
+        48566,
+        48492
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1491.75,
-      "chg_pct": 2.09,
+      "last": 1489.7,
+      "chg_pct": 2.01,
       "history": [
-        1463.15,
         1463.24,
         1463.64,
         1463.14,
@@ -137,16 +136,16 @@
         1487.32,
         1487.7,
         1487.93,
-        1491.75
+        1491.75,
+        1489.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.15,
-      "chg_pct": 0.37,
+      "last": 58.03,
+      "chg_pct": 0.36,
       "history": [
-        57.56,
         57.55,
         57.52,
         57.48,
@@ -185,7 +184,8 @@
         58.16,
         58.11,
         58.08,
-        58.15
+        58.15,
+        58.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "BP weathered takeover talk. Now investors want to know what it\u2019ll do with its Iran war windfall",
+      "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "ts": "2026-12-13T06:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "summary": "Germany\u2019s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "ts": "2026-12-13T06:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump signs funding bill to avoid government shutdown",
       "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
       "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
@@ -1021,20 +1035,6 @@
       "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
       "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
       "ts": "2026-12-12T20:28:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-      "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-      "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-      "ts": "2026-12-12T18:20:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "ts": "2026-12-12T18:00:01Z"
     },
     {
       "tag": "OPTIONS",
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-13T06:28:41Z",
+  "board_asof": "2026-12-13T06:43:51Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
