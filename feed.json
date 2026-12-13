@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:30:55Z",
+  "generated_at": "2026-12-13T23:45:57Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47701,
-      "chg_pct": 0.35,
+      "last": 47651,
+      "chg_pct": 0.24,
       "history": [
-        47906,
         47865,
         47884,
         47909,
@@ -89,16 +88,16 @@
         47792,
         47818,
         47804,
-        47701
+        47701,
+        47651
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1472.22,
-      "chg_pct": 1.1,
+      "last": 1469.9,
+      "chg_pct": 0.89,
       "history": [
-        1479.04,
         1479.58,
         1482.75,
         1481.73,
@@ -137,16 +136,16 @@
         1471.81,
         1473.93,
         1475.63,
-        1472.22
+        1472.22,
+        1469.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.51,
-      "chg_pct": 0.86,
+      "last": 57.41,
+      "chg_pct": 0.73,
       "history": [
-        57.49,
         57.41,
         57.49,
         57.5,
@@ -185,7 +184,8 @@
         57.55,
         57.67,
         57.63,
-        57.51
+        57.51,
+        57.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -227,10 +227,10 @@
         706.03,
         705.73,
         705.49,
-        706.42,
+        706.41,
         706.99,
         707.12,
-        706.56,
+        706.57,
         705.73,
         705.37,
         705.29
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.13,
+        641.12,
         640.48,
         640.43,
         639.23,
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.75,
+        439.78,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.42,
+        127.44,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.5,
+        687.48,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.29,
+        26.3,
         26.28
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
+      "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the \u201cKorea discount.\u201d",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "ts": "2026-12-13T23:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+      "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+      "ts": "2026-12-13T23:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
       "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
       "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
@@ -1021,20 +1035,6 @@
       "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
       "ts": "2026-12-13T21:13:06Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
-      "summary": "At the G20 Business Roundtable, Vice \u2060President JD Vance\u00a0urged top executives to fund Trump Accounts for their employees\u2019 children.",
-      "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
-      "ts": "2026-12-13T17:42:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-      "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
-      "ts": "2026-12-13T17:39:45Z"
     },
     {
       "tag": "OPTIONS",
@@ -1076,17 +1076,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47701,
+    "last": 47670,
     "high_24h": 48652,
     "low_24h": 47468,
-    "chg_pct": 0.41
+    "chg_pct": 0.3
   },
   "macro": {
     "10Y": 4.88,
     "DXY": 105.5,
-    "WTI": 77.22,
+    "WTI": 77.25,
     "VIX": 23.25,
-    "asof": "2026-12-13T23:30:55Z"
+    "asof": "2026-12-13T23:45:57Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-13T23:30:55Z",
+  "board_asof": "2026-12-13T23:45:57Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
