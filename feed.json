@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:59:59Z",
+  "generated_at": "2026-12-13T16:15:01Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47825,
-      "chg_pct": -0.55,
+      "last": 47846,
+      "chg_pct": -0.68,
       "history": [
-        48566,
         48492,
         48379,
         48407,
@@ -89,16 +88,16 @@
         48002,
         47865,
         47887,
-        47825
+        47825,
+        47846
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1481.14,
-      "chg_pct": 0.63,
+      "last": 1477.33,
+      "chg_pct": 0.29,
       "history": [
-        1491.75,
         1489.7,
         1486.84,
         1487.82,
@@ -137,16 +136,16 @@
         1484.31,
         1480.85,
         1483.22,
-        1481.14
+        1481.14,
+        1477.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.67,
-      "chg_pct": -0.52,
+      "last": 57.62,
+      "chg_pct": -0.8,
       "history": [
-        58.15,
         58.03,
         58.05,
         58.04,
@@ -185,7 +184,8 @@
         57.62,
         57.54,
         57.61,
-        57.67
+        57.67,
+        57.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The No. 1 deathbed regret\u2014and what people often don't understand about success until the end, according to a hospice nurse",
+      "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+      "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+      "ts": "2026-12-13T16:05:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
       "summary": "Anthropic CEO Dario Amodei\u00a0said people in the chip and software industries, like Jensen Huang\u00a0and Mark Zuckerberg,\u00a0don't understand the nature of AI systems.",
       "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
@@ -1028,13 +1035,6 @@
       "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
       "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
       "ts": "2026-12-13T15:00:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "ts": "2026-12-13T14:50:37Z"
     },
     {
       "tag": "OPTIONS",
@@ -1076,10 +1076,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47825,
+    "last": 47846,
     "high_24h": 48652,
     "low_24h": 47432,
-    "chg_pct": -0.55
+    "chg_pct": -0.7
   },
   "macro": {
     "10Y": 4.88,
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-13T15:59:59Z",
+  "board_asof": "2026-12-13T16:15:01Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
