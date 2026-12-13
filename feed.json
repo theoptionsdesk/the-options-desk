@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:29:55Z",
+  "generated_at": "2026-12-13T15:44:57Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47865,
-      "chg_pct": -0.61,
+      "last": 47887,
+      "chg_pct": -0.43,
       "history": [
-        48441,
         48441,
         48566,
         48492,
@@ -89,16 +88,16 @@
         47899,
         47935,
         48002,
-        47865
+        47865,
+        47887
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1480.85,
-      "chg_pct": 0.49,
+      "last": 1483.22,
+      "chg_pct": 0.77,
       "history": [
-        1487.7,
         1487.93,
         1491.75,
         1489.7,
@@ -137,16 +136,16 @@
         1481.32,
         1480.66,
         1484.31,
-        1480.85
+        1480.85,
+        1483.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.54,
-      "chg_pct": -0.73,
+      "last": 57.61,
+      "chg_pct": -0.56,
       "history": [
-        58.11,
         58.08,
         58.15,
         58.03,
@@ -185,7 +184,8 @@
         57.5,
         57.59,
         57.62,
-        57.54
+        57.54,
+        57.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "4 big things we're watching in the stock market this week",
+      "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "ts": "2026-12-13T15:40:54Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal customer: I haven\u2019t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
       "summary": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
       "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
@@ -1028,13 +1035,6 @@
       "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
       "ts": "2026-12-13T13:40:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-      "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-      "ts": "2026-12-13T13:37:55Z"
     },
     {
       "tag": "OPTIONS",
@@ -1076,10 +1076,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47865,
+    "last": 47887,
     "high_24h": 48652,
     "low_24h": 47432,
-    "chg_pct": -0.61
+    "chg_pct": -0.41
   },
   "macro": {
     "10Y": 4.88,
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-13T15:29:55Z",
+  "board_asof": "2026-12-13T15:44:57Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
