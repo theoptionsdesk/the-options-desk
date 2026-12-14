@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:47:14Z",
+  "generated_at": "2026-12-14T09:02:16Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46941,
-      "chg_pct": -3.03,
+      "last": 47014,
+      "chg_pct": -2.5,
       "history": [
-        47804,
         47701,
         47651,
         47621,
@@ -89,16 +88,16 @@
         47309,
         47302,
         47085,
-        46941
+        46941,
+        47014
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1472.58,
-      "chg_pct": -0.97,
+      "last": 1471.54,
+      "chg_pct": -0.83,
       "history": [
-        1475.63,
         1472.22,
         1469.9,
         1470.11,
@@ -137,16 +136,16 @@
         1485.12,
         1485.74,
         1477.47,
-        1472.58
+        1472.58,
+        1471.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.29,
-      "chg_pct": -1.09,
+      "last": 57.36,
+      "chg_pct": -0.84,
       "history": [
-        57.63,
         57.51,
         57.41,
         57.47,
@@ -185,7 +184,8 @@
         57.78,
         57.76,
         57.53,
-        57.29
+        57.29,
+        57.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "ts": "2026-12-14T08:57:27Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+      "summary": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
+      "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+      "ts": "2026-12-14T08:51:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "UK says it's \u2018almost certain\u2019 Russia was behind energy cyberattack",
       "summary": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
       "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
@@ -1021,20 +1035,6 @@
       "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
       "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
       "ts": "2026-12-14T07:36:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "ts": "2026-12-14T06:49:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-      "ts": "2026-12-14T06:45:07Z"
     }
   ],
   "calendar": [
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46946,
-    "high_24h": 48285,
+    "last": 47014,
+    "high_24h": 48198,
     "low_24h": 47134,
-    "chg_pct": -3.03
+    "chg_pct": -2.46
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.63,
-    "WTI": 77.84,
-    "VIX": 22.91,
-    "asof": "2026-12-14T08:47:14Z"
+    "DXY": 105.7,
+    "WTI": 77.8,
+    "VIX": 22.92,
+    "asof": "2026-12-14T09:02:16Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T08:47:14Z",
+  "board_asof": "2026-12-14T09:02:16Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
