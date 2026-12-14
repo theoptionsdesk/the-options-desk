@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:32:53Z",
+  "generated_at": "2026-12-14T12:47:56Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46845,
-      "chg_pct": -1.72,
+      "last": 46787,
+      "chg_pct": -1.91,
       "history": [
-        47622,
         47805,
         47664,
         47545,
@@ -89,16 +88,16 @@
         46804,
         46838,
         46813,
-        46845
+        46845,
+        46787
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1451.48,
-      "chg_pct": -1.25,
+      "last": 1450.4,
+      "chg_pct": -1.48,
       "history": [
-        1474.78,
         1483.72,
         1481.22,
         1476.82,
@@ -137,16 +136,16 @@
         1452.0,
         1450.19,
         1450.6,
-        1451.48
+        1451.48,
+        1450.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.27,
-      "chg_pct": -0.15,
+      "last": 57.2,
+      "chg_pct": -0.47,
       "history": [
-        57.61,
         57.84,
         57.72,
         57.72,
@@ -185,7 +184,8 @@
         57.19,
         57.1,
         57.12,
-        57.27
+        57.27,
+        57.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -227,10 +227,10 @@
         706.03,
         705.73,
         705.49,
-        706.42,
+        706.41,
         706.99,
         707.12,
-        706.56,
+        706.57,
         705.73,
         705.37,
         705.29
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.13,
+        641.12,
         640.48,
         640.43,
         639.23,
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.75,
+        439.78,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.42,
+        127.44,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.5,
+        687.48,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.29,
+        26.3,
         26.28
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "ts": "2026-12-14T12:46:19Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
       "summary": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
       "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
@@ -1028,13 +1035,6 @@
       "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
       "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
       "ts": "2026-12-14T10:45:51Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-      "summary": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
-      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-      "ts": "2026-12-14T10:25:06Z"
     }
   ],
   "calendar": [
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46841,
+    "last": 46782,
     "high_24h": 48096,
     "low_24h": 46723,
-    "chg_pct": -1.72
+    "chg_pct": -1.93
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.78,
-    "WTI": 77.92,
-    "VIX": 23.63,
-    "asof": "2026-12-14T12:32:53Z"
+    "DXY": 105.77,
+    "WTI": 77.99,
+    "VIX": 23.69,
+    "asof": "2026-12-14T12:47:56Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T12:32:53Z",
+  "board_asof": "2026-12-14T12:47:56Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
