@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T05:46:54Z",
+  "generated_at": "2026-12-14T06:01:57Z",
   "session": {
-    "day_label": "SUN",
-    "market_state": "WEEKEND",
-    "next_open": "MON 8:30 CT",
+    "day_label": "MON",
+    "market_state": "CLOSED",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-14T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47356,
-      "chg_pct": -2.3,
+      "last": 47466,
+      "chg_pct": -2.01,
       "history": [
-        47870,
         47976,
         47977,
         47969,
@@ -89,16 +88,16 @@
         47276,
         47298,
         47295,
-        47356
+        47356,
+        47466
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1474.95,
-      "chg_pct": -0.9,
+      "last": 1478.5,
+      "chg_pct": -0.66,
       "history": [
-        1473.31,
         1477.39,
         1477.77,
         1478.57,
@@ -137,16 +136,16 @@
         1472.56,
         1473.95,
         1474.72,
-        1474.95
+        1474.95,
+        1478.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.75,
-      "chg_pct": -0.66,
+      "last": 57.97,
+      "chg_pct": -0.14,
       "history": [
-        57.64,
         57.99,
         57.95,
         58.0,
@@ -185,7 +184,8 @@
         57.92,
         57.88,
         57.93,
-        57.75
+        57.75,
+        57.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
+      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "ts": "2026-12-14T05:46:19Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
       "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
       "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
@@ -1028,13 +1035,6 @@
       "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
       "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
       "ts": "2026-12-14T03:17:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-      "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
-      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "ts": "2026-12-14T03:13:05Z"
     }
   ],
   "calendar": [
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47316,
+    "last": 47415,
     "high_24h": 48652,
     "low_24h": 47134,
-    "chg_pct": -2.38
+    "chg_pct": -2.08
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.48,
-    "WTI": 77.91,
+    "DXY": 105.52,
+    "WTI": 77.89,
     "VIX": 23.25,
-    "asof": "2026-12-14T05:46:54Z"
+    "asof": "2026-12-14T06:01:57Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T05:46:54Z",
+  "board_asof": "2026-12-14T06:01:57Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
