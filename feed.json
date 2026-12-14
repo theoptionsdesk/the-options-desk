@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:30:02Z",
+  "generated_at": "2026-12-14T23:44:56Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45567,
-      "chg_pct": -4.48,
+      "last": 45684,
+      "chg_pct": -4.16,
       "history": [
-        46983,
         46873,
         46825,
         46518,
@@ -89,16 +88,16 @@
         45667,
         45158,
         45372,
-        45567
+        45567,
+        45684
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1381.36,
-      "chg_pct": -6.17,
+      "last": 1383.34,
+      "chg_pct": -5.91,
       "history": [
-        1454.74,
         1449.11,
         1449.11,
         1437.98,
@@ -137,16 +136,16 @@
         1387.94,
         1371.35,
         1377.55,
-        1381.36
+        1381.36,
+        1383.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.46,
-      "chg_pct": -3.58,
+      "last": 55.66,
+      "chg_pct": -3.04,
       "history": [
-        57.54,
         57.2,
         57.2,
         56.67,
@@ -185,7 +184,8 @@
         55.31,
         54.95,
         55.29,
-        55.46
+        55.46,
+        55.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.9,
+        701.93,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.04,
+        636.05,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.51,
+        636.52,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.28,
+        635.27,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.08,
+        659.06,
         659.14
       ],
       "status": "watching",
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as \u201cpotential risks to physical security.\u201d",
+      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T23:39:02Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "ts": "2026-12-14T23:29:10Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
       "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
@@ -1049,20 +1063,6 @@
       "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
       "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T21:51:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-      "summary": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
-      "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-      "ts": "2026-12-14T21:28:44Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-      "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
-      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T21:27:06Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45567,
+    "last": 45684,
     "high_24h": 47976,
     "low_24h": 45141,
-    "chg_pct": -4.48
+    "chg_pct": -4.16
   },
   "macro": {
     "10Y": 4.86,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T23:30:02Z",
+  "board_asof": "2026-12-14T23:44:56Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
