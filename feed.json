@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:32:06Z",
+  "generated_at": "2026-12-14T07:47:15Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47290,
-      "chg_pct": -2.51,
+      "last": 47321,
+      "chg_pct": -2.65,
       "history": [
-        47860,
         47717,
         47692,
         47792,
@@ -89,16 +88,16 @@
         47489,
         47464,
         47514,
-        47290
+        47290,
+        47321
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1479.22,
-      "chg_pct": -0.85,
+      "last": 1481.49,
+      "chg_pct": -0.81,
       "history": [
-        1475.11,
         1469.31,
         1468.34,
         1471.81,
@@ -137,16 +136,16 @@
         1483.97,
         1483.67,
         1486.36,
-        1479.22
+        1479.22,
+        1481.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.71,
-      "chg_pct": -0.74,
+      "last": 57.72,
+      "chg_pct": -0.85,
       "history": [
-        57.7,
         57.43,
         57.37,
         57.55,
@@ -185,7 +184,8 @@
         58.05,
         57.9,
         58.06,
-        57.71
+        57.71,
+        57.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "ts": "2026-12-14T07:36:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
       "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
@@ -1028,13 +1035,6 @@
       "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
       "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "ts": "2026-12-14T06:41:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-      "summary": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
-      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-      "ts": "2026-12-14T06:27:40Z"
     }
   ],
   "calendar": [
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47243,
+    "last": 47336,
     "high_24h": 48627,
     "low_24h": 47134,
-    "chg_pct": -2.54
+    "chg_pct": -2.59
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.51,
-    "WTI": 77.75,
+    "DXY": 105.59,
+    "WTI": 77.79,
     "VIX": 23.25,
-    "asof": "2026-12-14T07:32:06Z"
+    "asof": "2026-12-14T07:47:15Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T07:32:06Z",
+  "board_asof": "2026-12-14T07:47:15Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
