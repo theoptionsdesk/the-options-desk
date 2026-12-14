@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:02:16Z",
+  "generated_at": "2026-12-14T09:17:17Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47014,
-      "chg_pct": -2.5,
+      "last": 46945,
+      "chg_pct": -2.58,
       "history": [
-        47701,
         47651,
         47621,
         47592,
@@ -89,16 +88,16 @@
         47302,
         47085,
         46941,
-        47014
+        47014,
+        46945
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1471.54,
-      "chg_pct": -0.83,
+      "last": 1467.86,
+      "chg_pct": -1.13,
       "history": [
-        1472.22,
         1469.9,
         1470.11,
         1470.07,
@@ -137,16 +136,16 @@
         1485.74,
         1477.47,
         1472.58,
-        1471.54
+        1471.54,
+        1467.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.36,
-      "chg_pct": -0.84,
+      "last": 57.34,
+      "chg_pct": -0.93,
       "history": [
-        57.51,
         57.41,
         57.47,
         57.47,
@@ -185,7 +184,8 @@
         57.76,
         57.53,
         57.29,
-        57.36
+        57.36,
+        57.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
+      "summary": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "ts": "2026-12-14T09:16:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
       "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
       "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
@@ -1021,13 +1028,6 @@
       "summary": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
       "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
       "ts": "2026-12-14T08:51:26Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "UK says it's \u2018almost certain\u2019 Russia was behind energy cyberattack",
-      "summary": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
-      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-      "ts": "2026-12-14T08:22:43Z"
     },
     {
       "tag": "MARKETS",
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47014,
+    "last": 46945,
     "high_24h": 48198,
-    "low_24h": 47134,
-    "chg_pct": -2.46
+    "low_24h": 46872,
+    "chg_pct": -2.56
   },
   "macro": {
     "10Y": 4.88,
     "DXY": 105.7,
-    "WTI": 77.8,
-    "VIX": 22.92,
-    "asof": "2026-12-14T09:02:16Z"
+    "WTI": 78.13,
+    "VIX": 23.1,
+    "asof": "2026-12-14T09:17:17Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T09:02:16Z",
+  "board_asof": "2026-12-14T09:17:17Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
