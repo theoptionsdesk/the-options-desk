@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:17:26Z",
+  "generated_at": "2026-12-14T10:32:29Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46864,
-      "chg_pct": -2.43,
+      "last": 46813,
+      "chg_pct": -2.11,
       "history": [
-        47731,
         47892,
         47706,
         47704,
@@ -89,16 +88,16 @@
         46945,
         46877,
         46802,
-        46864
+        46864,
+        46813
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1458.1,
-      "chg_pct": -1.71,
+      "last": 1455.21,
+      "chg_pct": -1.48,
       "history": [
-        1472.61,
         1480.59,
         1475.49,
         1475.89,
@@ -137,16 +136,16 @@
         1467.86,
         1463.42,
         1461.36,
-        1458.1
+        1458.1,
+        1455.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.34,
-      "chg_pct": -1.13,
+      "last": 57.26,
+      "chg_pct": -0.6,
       "history": [
-        57.53,
         57.85,
         57.55,
         57.56,
@@ -185,7 +184,8 @@
         57.34,
         57.22,
         57.24,
-        57.34
+        57.34,
+        57.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,24 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
+      "summary": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
+      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "ts": "2026-12-14T10:25:06Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+      "ts": "2026-12-14T10:18:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
       "summary": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
       "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
       "ts": "2026-12-14T10:08:57Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. Treasurys edge higher as investors weigh further rates hikes",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-      "ts": "2026-12-14T10:07:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Last minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-      "summary": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
-      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-      "ts": "2026-12-14T10:00:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46882,
+    "last": 46813,
     "high_24h": 48096,
     "low_24h": 46770,
-    "chg_pct": -2.39
+    "chg_pct": -2.08
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.73,
-    "WTI": 78.23,
-    "VIX": 22.97,
-    "asof": "2026-12-14T10:17:26Z"
+    "DXY": 105.76,
+    "WTI": 78.3,
+    "VIX": 23.23,
+    "asof": "2026-12-14T10:32:29Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T10:17:26Z",
+  "board_asof": "2026-12-14T10:32:29Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
