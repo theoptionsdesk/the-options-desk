@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:33:20Z",
+  "generated_at": "2026-12-14T14:43:29Z",
   "session": {
     "day_label": "MON",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46814,
-      "chg_pct": -2.09,
+      "last": 46921,
+      "chg_pct": -2.06,
       "history": [
-        47356,
         47466,
         47588,
         47474,
@@ -89,16 +88,16 @@
         46845,
         46900,
         46824,
-        46814
+        46814,
+        46921
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1456.93,
+      "last": 1458.97,
       "chg_pct": -1.53,
       "history": [
-        1474.95,
         1478.5,
         1486.12,
         1483.42,
@@ -137,16 +136,16 @@
         1451.47,
         1453.7,
         1455.83,
-        1456.93
+        1456.93,
+        1458.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.47,
-      "chg_pct": 0.05,
+      "last": 57.6,
+      "chg_pct": 0.18,
       "history": [
-        57.75,
         57.97,
         58.19,
         58.05,
@@ -185,183 +184,232 @@
         57.56,
         57.6,
         57.61,
-        57.47
+        57.47,
+        57.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 707.88,
-      "chg_pct": 0.36,
+      "last": 710.24,
+      "chg_pct": 0.69,
       "history": [
-        707.88,
-        707.88
+        708.75,
+        710.51,
+        710.61,
+        710.24
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 643.96,
-      "chg_pct": 0.53,
+      "last": 648.56,
+      "chg_pct": 1.25,
       "history": [
-        643.89,
-        643.96
+        645.21,
+        648.5,
+        649.01,
+        648.56
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 489.71,
-      "chg_pct": -0.1,
+      "last": 490.76,
+      "chg_pct": 0.12,
       "history": [
-        489.71,
-        489.71
+        490.33,
+        490.46,
+        490.65,
+        490.76
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 264.47,
-      "chg_pct": 0.44,
+      "last": 265.5,
+      "chg_pct": 0.84,
       "history": [
-        264.5,
-        264.47
+        264.6,
+        264.94,
+        265.56,
+        265.51
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 20.96,
-      "chg_pct": -1.67,
+      "last": 20.74,
+      "chg_pct": -2.7,
       "history": [
-        20.91,
-        20.96
+        20.85,
+        20.72,
+        20.72,
+        20.74
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "AAPL": {
-      "last": 338.19,
-      "chg_pct": -0.14,
+      "last": 339.63,
+      "chg_pct": 0.29,
       "history": [
-        338.05,
-        338.19
+        337.93,
+        339.28,
+        339.68,
+        339.64
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSFT": {
-      "last": 438.26,
-      "chg_pct": -0.38,
+      "last": 442.15,
+      "chg_pct": 0.51,
       "history": [
-        438.24,
-        438.26
+        438.56,
+        441.32,
+        441.99,
+        442.15
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "NVDA": {
-      "last": 128.23,
-      "chg_pct": 0.55,
+      "last": 128.97,
+      "chg_pct": 1.13,
       "history": [
-        128.14,
-        128.23
+        128.59,
+        129.17,
+        129.21,
+        128.97
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "AMZN": {
-      "last": 251.91,
-      "chg_pct": -0.19,
+      "last": 253.77,
+      "chg_pct": 0.55,
       "history": [
-        252.57,
-        251.91
+        251.95,
+        253.41,
+        253.88,
+        253.77
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "META": {
-      "last": 688.24,
-      "chg_pct": 0.21,
+      "last": 686.52,
+      "chg_pct": -0.04,
       "history": [
-        687.54,
-        688.24
+        686.22,
+        687.57,
+        687.21,
+        686.52
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "GOOGL": {
-      "last": 271.52,
-      "chg_pct": 0.99,
+      "last": 274.68,
+      "chg_pct": 2.17,
       "history": [
-        271.54,
-        271.52
+        271.87,
+        274.39,
+        275.13,
+        274.68
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "TSLA": {
-      "last": 361.82,
-      "chg_pct": 3.62,
+      "last": 367.51,
+      "chg_pct": 5.25,
       "history": [
-        360.59,
-        361.82
+        365.21,
+        369.41,
+        367.68,
+        367.51
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSTR": {
-      "last": 61.36,
-      "chg_pct": 1.99,
+      "last": 62.18,
+      "chg_pct": 3.36,
       "history": [
-        61.15,
-        61.36
+        61.34,
+        62.52,
+        62.46,
+        62.18
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "COIN": {
-      "last": 98.36,
-      "chg_pct": 0.85,
+      "last": 99.13,
+      "chg_pct": 1.64,
       "history": [
-        98.21,
-        98.36
+        98.63,
+        99.21,
+        99.38,
+        99.13
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "IBIT": {
-      "last": 26.52,
-      "chg_pct": 0.91,
+      "last": 26.46,
+      "chg_pct": 0.68,
       "history": [
-        26.52,
-        26.52
+        26.48,
+        26.57,
+        26.47,
+        26.46
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "IREN": {
-      "last": 12.22,
-      "chg_pct": 1.33,
+      "last": 12.43,
+      "chg_pct": 3.07,
       "history": [
-        12.2,
-        12.22
+        12.25,
+        12.43,
+        12.45,
+        12.43
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "XLE": {
-      "last": 58.99,
-      "chg_pct": 0.29,
+      "last": 59.09,
+      "chg_pct": 0.47,
       "history": [
-        59.01,
-        58.99
+        59.18,
+        59.19,
+        59.06,
+        59.1
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+      "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "ts": "2026-12-14T14:40:55Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "ts": "2026-12-14T14:35:08Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
@@ -375,20 +423,6 @@
       "summary": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
       "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
       "ts": "2026-12-14T14:15:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "summary": "JPMorgan global M&A chief Charlie Bouckaert says AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "ts": "2026-12-14T14:15:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Should you add gold to your portfolio in 2027?",
-      "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here\u2019s what investors should consider before adding gold to their portfolios.",
-      "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-      "ts": "2026-12-14T14:01:20Z"
     },
     {
       "tag": "CRYPTO",
@@ -446,17 +480,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46846,
+    "last": 46921,
     "high_24h": 48096,
     "low_24h": 46679,
-    "chg_pct": -1.99
+    "chg_pct": -2.23
   },
   "macro": {
-    "10Y": 4.88,
-    "DXY": 105.73,
-    "WTI": 77.7,
-    "VIX": 23.3,
-    "asof": "2026-12-14T14:33:17Z"
+    "10Y": 4.87,
+    "DXY": 105.75,
+    "WTI": 78.06,
+    "VIX": 23.24,
+    "asof": "2026-12-14T14:43:27Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -464,99 +498,99 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T14:33:17Z",
+  "board_asof": "2026-12-14T14:43:27Z",
   "desk_tracker": {
     "date": "2026-12-14",
-    "phase": "premarket",
-    "asof": "8:30 AM CT (premarket)",
+    "phase": "session",
+    "asof": "8:40 AM CT (5-minute bars)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 707.48,
-        "chg_pct": 0.3,
-        "ref": 705.37,
-        "ref_name": "prior close",
+        "price": 710.51,
+        "chg_pct": 0.73,
+        "ref": 709.02,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 641.63,
-        "chg_pct": 0.19,
-        "ref": 640.41,
-        "ref_name": "prior close",
+        "price": 648.5,
+        "chg_pct": 1.26,
+        "ref": 645.53,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 127.29,
-        "chg_pct": -0.12,
-        "ref": 127.44,
-        "ref_name": "prior close",
-        "state": "below"
+        "price": 129.17,
+        "chg_pct": 1.36,
+        "ref": 128.43,
+        "ref_name": "VWAP",
+        "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 339.78,
-        "chg_pct": 0.39,
-        "ref": 338.45,
-        "ref_name": "prior close",
+        "price": 339.28,
+        "chg_pct": 0.25,
+        "ref": 338.64,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 440.4,
-        "chg_pct": 0.14,
-        "ref": 439.78,
-        "ref_name": "prior close",
+        "price": 441.32,
+        "chg_pct": 0.35,
+        "ref": 439.29,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 253.19,
-        "chg_pct": 0.38,
-        "ref": 252.22,
-        "ref_name": "prior close",
+        "price": 253.41,
+        "chg_pct": 0.47,
+        "ref": 252.53,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 688.0,
-        "chg_pct": 0.08,
-        "ref": 687.48,
-        "ref_name": "prior close",
+        "price": 687.57,
+        "chg_pct": 0.01,
+        "ref": 685.07,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 269.96,
-        "chg_pct": 0.44,
-        "ref": 268.78,
-        "ref_name": "prior close",
+        "price": 274.39,
+        "chg_pct": 2.09,
+        "ref": 271.55,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 353.01,
-        "chg_pct": 0.63,
-        "ref": 350.8,
-        "ref_name": "prior close",
+        "price": 365.81,
+        "chg_pct": 4.28,
+        "ref": 362.22,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 357.22,
-        "chg_pct": 2.31,
-        "ref": 349.17,
-        "ref_name": "prior close",
+        "price": 369.41,
+        "chg_pct": 5.8,
+        "ref": 363.96,
+        "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 425.64,
-        "chg_pct": -0.39,
-        "ref": 427.32,
-        "ref_name": "prior close",
-        "state": "below"
+        "price": 432.18,
+        "chg_pct": 1.14,
+        "ref": 429.84,
+        "ref_name": "VWAP",
+        "state": "above"
       }
     ],
     "levels": {
@@ -565,31 +599,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 711.43,
-          "dist": 3.95
+          "dist": 0.92
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 710.38,
-          "dist": 2.9
+          "dist": -0.13
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 706.08,
-          "dist": -1.4
+          "dist": -4.43
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 705.37,
-          "dist": -2.11
+          "dist": -5.14
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 701.8,
-          "dist": -5.68
+          "dist": -8.71
         }
       ],
       "QQQ": [
@@ -597,31 +631,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 645.28,
-          "dist": 3.65
+          "dist": -3.22
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 644.3,
-          "dist": 2.67
+          "dist": -4.2
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 640.41,
-          "dist": -1.22
+          "dist": -8.09
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.76,
-          "dist": -2.87
+          "dist": -9.74
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.67,
-          "dist": -9.96
+          "dist": -16.83
         }
       ]
     },
@@ -693,182 +727,29 @@
   },
   "desk_notes": {
     "date": "2026-12-14",
-    "phase": "premarket",
-    "asof": "8:30 AM CT",
+    "asof": "8:40 AM CT",
     "notes": [
       {
         "t": "8:30 AM CT",
-        "iso": "",
+        "iso": "2026-12-14T14:30:00Z",
         "sym": "",
-        "kind": "premarket",
+        "kind": "open",
         "tone": "good",
-        "text": "Premarket: SPY 707.48 (+0.30%), QQQ 641.63 (+0.19%) vs yesterday's close. Range so far: SPY 706.08-710.38, QQQ 638.76-644.30. Leaders: 7 of 9 green; up most TSLA +2.31%, AVGO +0.63%; down most SMH -0.39%, NVDA -0.12%."
+        "text": "Open: SPY 707.55 (+0.31%), QQQ 641.58 (+0.18%) vs yesterday's close."
       }
     ]
   },
   "desk_commentary": {
-    "date": "2026-12-11",
-    "asof": "3:00 PM CT",
+    "date": "2026-12-14",
+    "asof": "8:40 AM CT",
     "lines": [
       {
-        "t": "11:45 CT",
-        "text": "A firmer bar, with SPY up to 709.41 and QQQ to 643.33. Seven of the nine leaders rise, NVDA the most at 0.33%, while AVGO and TSLA slip."
+        "t": "8:35 CT",
+        "text": "QQQ opens with a 0.57% gain to 645.21 and SPY adds 0.17% to 708.75, both above VWAP. AVGO jumps 2.37% and TSLA 2.24% on the first bar, while AAPL gives back 0.54%."
       },
       {
-        "t": "11:50 CT",
-        "text": "A slight giveback, with SPY at 709.17 and QQQ at 642.93, each down a few hundredths of a percent. Six of the nine leaders fall, AAPL the most at 0.18%, while NVDA rises 0.14%."
-      },
-      {
-        "t": "11:55 CT",
-        "text": "A broad up bar, with SPY at 709.75 and QQQ at 643.70. All nine leaders close the bar higher, AVGO the most at 0.55%."
-      },
-      {
-        "t": "12:00 CT",
-        "text": "A flat bar, with SPY at 709.72 and QQQ at 643.67, each down about 0.01%. Only AVGO and TSLA rise among the leaders, while NVDA falls 0.15%, the most of the group."
-      },
-      {
-        "t": "12:05 CT",
-        "text": "A mild dip, with SPY at 709.47 and QQQ at 643.25. Six of the nine leaders fall, META the most at 0.23%, while NVDA, AVGO and SMH rise."
-      },
-      {
-        "t": "12:10 CT",
-        "text": "A small rebound, with SPY at 709.72 and QQQ at 643.51, each up a few hundredths of a percent. Seven of the nine leaders rise, NVDA the most at 0.32%, while AAPL and AMZN are about unchanged."
-      },
-      {
-        "t": "12:15 CT",
-        "text": "A modest up bar, with SPY at 709.96 and QQQ at 644.10. Seven of the nine leaders rise, AVGO the most at 0.46%, while GOOGL falls 0.19%."
-      },
-      {
-        "t": "12:20 CT",
-        "text": "A small pullback, with SPY at 709.37 and QQQ at 643.19, each down about 0.1%. Six of the nine leaders fall, AMZN the most at 0.33%, while META, AVGO and TSLA rise."
-      },
-      {
-        "t": "12:25 CT",
-        "text": "A quiet bar, with SPY at 709.50 and QQQ at 643.28, both up about 0.01% to 0.02%. Eight of the nine leaders edge higher, MSFT the most at 0.15%, while GOOGL is down 0.01%."
-      },
-      {
-        "t": "12:30 CT",
-        "text": "A flat bar, with SPY at 709.41 and QQQ at 643.23, both essentially unchanged. The leaders split, five up and four down, AVGO the strongest at 0.12% and AAPL the weakest at 0.11%."
-      },
-      {
-        "t": "12:35 CT",
-        "text": "A broad up bar, with SPY at 709.85 and QQQ at 643.93. All nine leaders close the bar higher, NVDA the most at 0.22%."
-      },
-      {
-        "t": "12:40 CT",
-        "text": "A flat bar, with SPY at 709.77 and QQQ at 643.78, each down about 0.01%. The leaders are mixed, TSLA the strongest at 0.32% and NVDA the weakest at 0.16%."
-      },
-      {
-        "t": "12:45 CT",
-        "text": "A mild up bar, with SPY at 710.10 and QQQ at 643.98. Seven of the nine leaders rise, TSLA the most at 0.48%, while AVGO and SMH slip."
-      },
-      {
-        "t": "12:50 CT",
-        "text": "A flat bar, with SPY at 710.04 and QQQ at 643.97, both unchanged to within a hundredth of a percent. Five of the nine leaders rise, AVGO the most at 0.23%, while NVDA, META and GOOGL slip."
-      },
-      {
-        "t": "12:55 CT",
-        "text": "A small pullback, with SPY at 709.47 and QQQ at 643.38, each down about 0.1%. Seven of the nine leaders fall, AAPL, MSFT and TSLA each by about 0.12%, while NVDA and AVGO edge up."
-      },
-      {
-        "t": "13:00 CT",
-        "text": "A quiet bar for the indexes, SPY and QQQ essentially unchanged. META slips 0.38% on the bar, the biggest decline of the group, while TSLA edges up 0.17%."
-      },
-      {
-        "t": "13:05 CT",
-        "text": "The indexes ease, SPY down 0.09% and QQQ down 0.06% on the bar. AVGO adds 0.21%, the strongest of the leaders, while MSFT and AMZN each slip 0.13%."
-      },
-      {
-        "t": "13:10 CT",
-        "text": "Another small step lower for the indexes, SPY down 0.06% and QQQ down 0.10% on the bar. All nine leaders are lower on the bar, TSLA the most at 0.22%."
-      },
-      {
-        "t": "13:15 CT",
-        "text": "SPY and QQQ finish the bar essentially flat after QQQ dipped to 641.46 and came back. TSLA gains 0.32%, while AVGO falls 0.36%, the only leader lower on the bar."
-      },
-      {
-        "t": "13:20 CT",
-        "text": "The indexes tick slightly lower again, SPY down 0.03% and QQQ down 0.02%. TSLA slips 0.21% and AMZN 0.18%, while AVGO adds 0.10%."
-      },
-      {
-        "t": "13:25 CT",
-        "text": "A broader step down, SPY off 0.10% and QQQ off 0.17% on the bar, with QQQ reaching 640.71. All nine leaders are lower, AVGO the most at 0.43%, and SPY is now 0.30 above VWAP."
-      },
-      {
-        "t": "13:30 CT",
-        "text": "The indexes recover, SPY up 0.09% and QQQ up 0.14% on the bar, with all nine leaders higher. NVDA leads at 0.59% on the bar on 1.37 million shares."
-      },
-      {
-        "t": "13:35 CT",
-        "text": "A small further gain, SPY up 0.04% and QQQ up 0.09% on the bar. GOOGL leads the group at 0.20%, with NVDA and META each up 0.18%."
-      },
-      {
-        "t": "13:40 CT",
-        "text": "SPY slips 0.04% and QQQ 0.06% on the bar, with both dipping below recent lows before closing back above them. NVDA gives back 0.26%, the most among the leaders, and AMZN is the only one clearly higher at 0.05%."
-      },
-      {
-        "t": "13:45 CT",
-        "text": "The indexes hold nearly flat, SPY down 0.02% and QQQ up 0.01% on the bar. NVDA is the strongest leader at 0.17% and AMZN the weakest at down 0.10%."
-      },
-      {
-        "t": "13:50 CT",
-        "text": "SPY and QQQ close the bar slightly lower, down 0.03% and 0.05%. META gives back 0.21% and GOOGL 0.15%, the largest declines among the leaders."
-      },
-      {
-        "t": "13:55 CT",
-        "text": "The indexes edge lower again, SPY down 0.05% and QQQ down 0.07% on the bar, with SPY now just 0.16 above VWAP. AVGO gives back 0.20% and AMZN 0.14%, the largest declines among the leaders."
-      },
-      {
-        "t": "14:00 CT",
-        "text": "SPY and QQQ are each down 0.02% on the bar, with SPY now sitting 0.05 above VWAP. AVGO gives back 0.26%, the most among the leaders, while META is the strongest at 0.07%."
-      },
-      {
-        "t": "14:05 CT",
-        "text": "SPY slips 0.09% to 706.62 and closes the bar 0.62 below VWAP, while QQQ drops 0.10% to 640.48 and stays 0.90 above. META gives back 0.20% and AVGO 0.14%, while MSFT is the strongest leader at 0.11%."
-      },
-      {
-        "t": "14:10 CT",
-        "text": "SPY and QQQ finish the bar nearly unchanged after dipping to 705.78 and 639.51 and recovering, with SPY still 0.72 below VWAP. GOOGL is the strongest leader at 0.19%, while AAPL and AVGO each slip 0.09%."
-      },
-      {
-        "t": "14:15 CT",
-        "text": "The indexes move lower, SPY down 0.14% to 705.53 and QQQ down 0.19% to 639.23, both now below VWAP. NVDA falls 0.57% on 1.37 million shares and AVGO 0.38%, with eight of the nine leaders lower and TSLA flat."
-      },
-      {
-        "t": "14:20 CT",
-        "text": "A partial bounce, SPY up 0.08% to 706.03 and still 1.15 below VWAP, QQQ up 0.10% to 639.92 and back 0.33 above its VWAP. NVDA and AMZN each gain 0.21%, with TSLA the only leader lower on the bar, down 0.08%."
-      },
-      {
-        "t": "14:25 CT",
-        "text": "The indexes give back part of the last bar's gain, SPY down 0.04% to 705.73 and QQQ down 0.07% to 639.51, which is 0.08 below its VWAP. AVGO falls 0.31% and NVDA 0.23%, while META is the strongest leader at 0.11%."
-      },
-      {
-        "t": "14:30 CT",
-        "text": "A slow drift lower, SPY down 0.03% to 705.49 and QQQ down 0.07% to 639.08, both below VWAP. All nine leaders are lower on the bar, META the most at 0.19%, and 0DTE QQQ put volume jumps by 45,252 contracts, 40,395 of them at the 640 strike."
-      },
-      {
-        "t": "14:35 CT",
-        "text": "A bounce, SPY up 0.13% to 706.41 and QQQ up 0.19% to 640.28, with QQQ back above VWAP and SPY still 0.72 below. All nine leaders are higher on the bar, SMH the most at 0.38%."
-      },
-      {
-        "t": "14:40 CT",
-        "text": "The bounce continues, SPY up 0.08% to 706.99, now just 0.13 below VWAP, and QQQ up 0.10% to 640.89, 1.28 above. SMH is the strongest leader at 0.16%, while AMZN and AAPL slip 0.07% and 0.06%."
-      },
-      {
-        "t": "14:45 CT",
-        "text": "SPY edges up 0.02% to 707.12, right at its VWAP, while QQQ is unchanged at 640.85, 1.22 above. AVGO is the strongest leader at 0.18% and NVDA the weakest at down 0.12%."
-      },
-      {
-        "t": "14:50 CT",
-        "text": "The indexes slip, SPY down 0.08% to 706.57, 0.55 below VWAP, and QQQ down 0.07% to 640.43, 0.79 above. NVDA and META each gain 0.11% while MSFT gives back 0.13%."
-      },
-      {
-        "t": "14:55 CT",
-        "text": "SPY falls 0.13% to 705.74 on 584,487 shares and sits 1.35 below VWAP, while QQQ drops 0.10% to 639.78, just 0.13 above. TSLA gives back 0.25% and NVDA 0.23%, with AVGO the strongest leader at 0.09%."
-      },
-      {
-        "t": "15:00 CT",
-        "text": "The final bar of the session is the heaviest of the afternoon, SPY down 0.05% to 705.37 on 1.26 million shares and QQQ up 0.08% to 640.39 on 1.60 million. AVGO jumps 0.79% and META 0.54%, while NVDA gives back 0.29% on 6.4 million shares."
+        "t": "8:40 CT",
+        "text": "The rally extends, SPY up 0.25% to 710.51 and QQQ up 0.51% to 648.50, both setting new highs for the session. All nine leaders are higher on the bar, AVGO +1.24%, TSLA +1.13% and GOOGL +0.91%, while GLD and SLV slip."
       }
     ]
   }
