@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:23:12Z",
+  "generated_at": "2026-12-14T13:26:40Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46788,
-      "chg_pct": -2.01,
+      "last": 46811,
+      "chg_pct": -1.97,
       "history": [
-        47295,
         47397,
         47400,
         47295,
@@ -89,16 +88,16 @@
         46787,
         46819,
         46710,
-        46788
+        46788,
+        46811
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1448.26,
-      "chg_pct": -1.72,
+      "last": 1449.39,
+      "chg_pct": -1.67,
       "history": [
-        1469.45,
         1470.49,
         1471.75,
         1471.45,
@@ -137,16 +136,16 @@
         1450.4,
         1449.98,
         1445.92,
-        1448.26
+        1448.26,
+        1449.39
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.27,
-      "chg_pct": -0.27,
+      "last": 57.36,
+      "chg_pct": -0.09,
       "history": [
-        57.39,
         57.57,
         57.69,
         57.73,
@@ -185,7 +184,8 @@
         57.2,
         57.19,
         57.07,
-        57.27
+        57.27,
+        57.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+      "summary": "Michael Saylor\u2019s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
+      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T13:22:54Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+      "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+      "ts": "2026-12-14T13:14:07Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
       "summary": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
@@ -1030,11 +1044,25 @@
       "ts": "2026-12-14T13:01:33Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-      "summary": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
-      "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-      "ts": "2026-12-14T12:13:32Z"
+      "tag": "CRYPTO",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T13:00:03Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+      "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
+      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T11:49:54Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market",
+      "summary": "Bitwise\u2019s planned listings coincide with Borsa Italiana\u2019s opening of crypto-linked investment products to retail investors on Jan. 11.",
+      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T10:50:07Z"
     }
   ],
   "calendar": [
@@ -1064,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46753,
+    "last": 46819,
     "high_24h": 48096,
     "low_24h": 46723,
-    "chg_pct": -2.03
+    "chg_pct": -1.96
   },
   "macro": {
     "10Y": 4.88,
     "DXY": 105.8,
-    "WTI": 77.68,
-    "VIX": 23.65,
-    "asof": "2026-12-14T13:23:12Z"
+    "WTI": 77.82,
+    "VIX": 23.67,
+    "asof": "2026-12-14T13:26:40Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1082,96 +1110,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T13:23:12Z",
+  "board_asof": "2026-12-14T13:26:40Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "premarket",
-    "asof": "7:20 AM CT (premarket)",
+    "asof": "7:25 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 706.45,
-        "chg_pct": 0.15,
+        "price": 706.82,
+        "chg_pct": 0.21,
         "ref": 705.37,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 640.23,
-        "chg_pct": -0.03,
+        "price": 640.65,
+        "chg_pct": 0.04,
         "ref": 640.41,
         "ref_name": "prior close",
         "state": "at"
       },
       {
         "sym": "NVDA",
-        "price": 127.0,
-        "chg_pct": -0.35,
+        "price": 127.14,
+        "chg_pct": -0.24,
         "ref": 127.44,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 339.5,
-        "chg_pct": 0.31,
+        "price": 339.8,
+        "chg_pct": 0.4,
         "ref": 338.45,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 438.32,
-        "chg_pct": -0.33,
+        "price": 438.26,
+        "chg_pct": -0.35,
         "ref": 439.78,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 252.93,
-        "chg_pct": 0.28,
+        "price": 253.22,
+        "chg_pct": 0.4,
         "ref": 252.22,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 683.41,
-        "chg_pct": -0.59,
+        "price": 684.07,
+        "chg_pct": -0.5,
         "ref": 687.48,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 269.32,
-        "chg_pct": 0.2,
+        "price": 269.3,
+        "chg_pct": 0.19,
         "ref": 268.78,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 350.3,
-        "chg_pct": -0.14,
+        "price": 350.48,
+        "chg_pct": -0.09,
         "ref": 350.8,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 353.42,
-        "chg_pct": 1.22,
+        "price": 354.0,
+        "chg_pct": 1.38,
         "ref": 349.17,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 425.1,
-        "chg_pct": -0.52,
+        "price": 424.65,
+        "chg_pct": -0.62,
         "ref": 427.32,
         "ref_name": "prior close",
         "state": "below"
@@ -1183,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 711.43,
-          "dist": 4.98
+          "dist": 4.61
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 710.38,
-          "dist": 3.93
+          "dist": 3.56
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 706.08,
-          "dist": -0.37
+          "dist": -0.74
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 705.37,
-          "dist": -1.08
+          "dist": -1.45
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 701.8,
-          "dist": -4.65
+          "dist": -5.02
         }
       ],
       "QQQ": [
@@ -1215,49 +1243,112 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 645.28,
-          "dist": 5.05
+          "dist": 4.63
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 644.3,
-          "dist": 4.07
+          "dist": 3.65
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 640.41,
-          "dist": 0.18
+          "dist": -0.24
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.76,
-          "dist": -1.47
+          "dist": -1.89
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.67,
-          "dist": -8.56
+          "dist": -8.98
         }
       ]
     },
-    "oi": {},
-    "oi_asof": null
+    "oi": {
+      "SPY": {
+        "rows": [
+          {
+            "strike": "715",
+            "call": 5772,
+            "put": 2860
+          },
+          {
+            "strike": "710",
+            "call": 8095,
+            "put": 3565
+          },
+          {
+            "strike": "705",
+            "call": 2951,
+            "put": 4864
+          },
+          {
+            "strike": "700",
+            "call": 821,
+            "put": 9953
+          },
+          {
+            "strike": "695",
+            "call": 235,
+            "put": 7845
+          }
+        ],
+        "top_call": "710",
+        "top_put": "700"
+      },
+      "QQQ": {
+        "rows": [
+          {
+            "strike": "650",
+            "call": 9698,
+            "put": 1702
+          },
+          {
+            "strike": "645",
+            "call": 2503,
+            "put": 2844
+          },
+          {
+            "strike": "640",
+            "call": 2557,
+            "put": 4530
+          },
+          {
+            "strike": "635",
+            "call": 874,
+            "put": 5368
+          },
+          {
+            "strike": "630",
+            "call": 329,
+            "put": 4485
+          }
+        ],
+        "top_call": "650",
+        "top_put": "635"
+      }
+    },
+    "oi_asof": "12/11 close (OI for 12/14 expiry)"
   },
   "desk_notes": {
     "date": "2026-12-14",
     "phase": "premarket",
-    "asof": "7:20 AM CT",
+    "asof": "7:25 AM CT",
     "notes": [
       {
-        "t": "7:20 AM CT",
+        "t": "7:25 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
-        "tone": "neutral",
-        "text": "Premarket: SPY 706.45 (+0.15%), QQQ 640.23 (-0.03%) vs yesterday's close. Range so far: SPY 706.08-710.38, QQQ 638.76-644.30. Leaders: 4 of 9 green; up most TSLA +1.22%, AAPL +0.31%; down most META -0.59%, SMH -0.52%."
+        "tone": "good",
+        "text": "Premarket: SPY 706.82 (+0.21%), QQQ 640.65 (+0.04%) vs yesterday's close. Range so far: SPY 706.08-710.38, QQQ 638.76-644.30. Leaders: 4 of 9 green; up most TSLA +1.38%, AAPL +0.40%; down most SMH -0.62%, META -0.50%."
       }
     ]
   },
