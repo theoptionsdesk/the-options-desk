@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:46:38Z",
+  "generated_at": "2026-12-14T05:01:39Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47183,
-      "chg_pct": -1.68,
+      "last": 47276,
+      "chg_pct": -1.74,
       "history": [
-        47951,
         47940,
         47944,
         47958,
@@ -89,16 +88,16 @@
         47400,
         47295,
         47249,
-        47183
+        47183,
+        47276
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1468.59,
-      "chg_pct": -0.34,
+      "last": 1472.56,
+      "chg_pct": -0.16,
       "history": [
-        1476.09,
         1475.68,
         1477.79,
         1476.92,
@@ -137,16 +136,16 @@
         1471.75,
         1471.45,
         1470.5,
-        1468.59
+        1468.59,
+        1472.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.78,
-      "chg_pct": -0.05,
+      "last": 57.92,
+      "chg_pct": 0.09,
       "history": [
-        57.9,
         57.79,
         57.87,
         57.84,
@@ -185,7 +184,8 @@
         57.69,
         57.73,
         57.83,
-        57.78
+        57.78,
+        57.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1035,13 +1035,6 @@
       "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
       "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
       "ts": "2026-12-14T03:13:05Z"
-    },
-    {
-      "tag": "OPTIONS",
-      "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
-      "summary": "If you felt a bit of whiplash in the market this week, you\u2019re probably not alone. Traders had plenty thrown at them, from the Fed\u2019s more hawkish outlook amid stubborn inflation to the growing concerns about who\u2019s going to foot the artificia",
-      "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
-      "ts": "2026-12-11T05:00:00Z"
     }
   ],
   "calendar": [
@@ -1076,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47188,
+    "last": 47279,
     "high_24h": 48652,
     "low_24h": 47134,
-    "chg_pct": -1.69
+    "chg_pct": -1.74
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.46,
-    "WTI": 77.89,
+    "DXY": 105.49,
+    "WTI": 77.93,
     "VIX": 23.25,
-    "asof": "2026-12-14T04:46:38Z"
+    "asof": "2026-12-14T05:01:39Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1094,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T04:46:38Z",
+  "board_asof": "2026-12-14T05:01:39Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
