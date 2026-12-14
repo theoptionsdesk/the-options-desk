@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:44:44Z",
+  "generated_at": "2026-12-14T21:59:46Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46329,
-      "chg_pct": -3.29,
+      "last": 46405,
+      "chg_pct": -3.04,
       "history": [
-        46873,
         47076,
         47121,
         47075,
@@ -89,16 +88,16 @@
         46274,
         46393,
         46325,
-        46329
+        46329,
+        46405
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1423.19,
-      "chg_pct": -3.68,
+      "last": 1424.05,
+      "chg_pct": -3.46,
       "history": [
-        1462.94,
         1468.58,
         1466.64,
         1463.53,
@@ -137,16 +136,16 @@
         1418.76,
         1423.81,
         1421.04,
-        1423.19
+        1423.19,
+        1424.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.39,
-      "chg_pct": -2.44,
+      "last": 56.56,
+      "chg_pct": -1.97,
       "history": [
-        57.9,
         57.88,
         57.79,
         57.8,
@@ -185,7 +184,8 @@
         56.12,
         56.4,
         56.35,
-        56.39
+        56.39,
+        56.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1013,7 +1013,14 @@
       "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
       "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "ts": "2026-12-14T21:36:24Z"
+      "ts": "2026-12-14T21:56:04Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+      "ts": "2026-12-14T21:45:50Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,13 +1028,6 @@
       "summary": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
       "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
       "ts": "2026-12-14T21:28:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Judge dismisses criminal leak case against James Comey",
-      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "ts": "2026-12-14T21:27:42Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46334,
+    "last": 46402,
     "high_24h": 47976,
     "low_24h": 46264,
-    "chg_pct": -3.27
+    "chg_pct": -3.04
   },
   "macro": {
     "10Y": 4.86,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T21:44:44Z",
+  "board_asof": "2026-12-14T21:59:46Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
