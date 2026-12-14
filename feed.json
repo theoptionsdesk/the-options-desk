@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:29:44Z",
+  "generated_at": "2026-12-14T21:44:44Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46325,
-      "chg_pct": -3.34,
+      "last": 46329,
+      "chg_pct": -3.29,
       "history": [
-        46652,
         46873,
         47076,
         47121,
@@ -89,16 +88,16 @@
         46563,
         46274,
         46393,
-        46325
+        46325,
+        46329
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1421.04,
-      "chg_pct": -3.81,
+      "last": 1423.19,
+      "chg_pct": -3.68,
       "history": [
-        1453.62,
         1462.94,
         1468.58,
         1466.64,
@@ -137,16 +136,16 @@
         1435.04,
         1418.76,
         1423.81,
-        1421.04
+        1421.04,
+        1423.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.35,
-      "chg_pct": -2.56,
+      "last": 56.39,
+      "chg_pct": -2.44,
       "history": [
-        57.6,
         57.9,
         57.88,
         57.79,
@@ -185,14 +184,15 @@
         56.49,
         56.12,
         56.4,
-        56.35
+        56.35,
+        56.39
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 697.33,
-      "chg_pct": -1.13,
+      "last": 697.43,
+      "chg_pct": -1.11,
       "history": [
         701.82,
         700.96,
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.9,
+        701.93,
         702.86,
         703.19,
         703.81,
@@ -233,7 +233,7 @@
         700.16,
         699.79,
         697.39,
-        697.33
+        697.43
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.04,
+        636.05,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.51,
+        636.52,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.28,
+        635.27,
         635.71,
         635.52,
         635.57,
@@ -335,8 +335,8 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 260.86,
-      "chg_pct": -0.91,
+      "last": 260.92,
+      "chg_pct": -0.89,
       "history": [
         262.21,
         261.84,
@@ -377,7 +377,7 @@
         261.82,
         261.73,
         260.9,
-        260.86
+        260.92
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.08,
+        659.06,
         659.14
       ],
       "status": "watching",
@@ -959,8 +959,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 58.29,
-      "chg_pct": -0.9,
+      "last": 58.28,
+      "chg_pct": -0.92,
       "history": [
         58.62,
         58.51,
@@ -1001,13 +1001,20 @@
         58.45,
         58.42,
         58.29,
-        58.29
+        58.28
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "ts": "2026-12-14T21:36:24Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
@@ -1023,11 +1030,11 @@
       "ts": "2026-12-14T21:27:42Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "ts": "2026-12-14T21:27:25Z"
+      "tag": "CRYPTO",
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether.",
+      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T21:27:06Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
       "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T17:27:42Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "summary": "Michael Saylor\u2019s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T13:22:54Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46329,
+    "last": 46334,
     "high_24h": 47976,
     "low_24h": 46264,
-    "chg_pct": -3.34
+    "chg_pct": -3.27
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.92,
-    "WTI": 77.57,
-    "VIX": 24.58,
-    "asof": "2026-12-14T21:29:44Z"
+    "WTI": 77.46,
+    "VIX": 24.61,
+    "asof": "2026-12-14T21:44:44Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T21:29:44Z",
+  "board_asof": "2026-12-14T21:44:44Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
