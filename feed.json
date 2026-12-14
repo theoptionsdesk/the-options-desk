@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:17:00Z",
+  "generated_at": "2026-12-14T06:32:00Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47588,
-      "chg_pct": -1.97,
+      "last": 47474,
+      "chg_pct": -2.26,
       "history": [
-        47977,
         47969,
         47961,
         47926,
@@ -89,16 +88,16 @@
         47295,
         47356,
         47466,
-        47588
+        47588,
+        47474
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1486.12,
-      "chg_pct": -0.29,
+      "last": 1483.42,
+      "chg_pct": -0.54,
       "history": [
-        1477.77,
         1478.57,
         1479.08,
         1477.45,
@@ -137,16 +136,16 @@
         1474.72,
         1474.95,
         1478.5,
-        1486.12
+        1486.12,
+        1483.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.19,
-      "chg_pct": 0.16,
+      "last": 58.05,
+      "chg_pct": -0.1,
       "history": [
-        57.95,
         58.0,
         57.96,
         57.84,
@@ -185,7 +184,8 @@
         57.93,
         57.75,
         57.97,
-        58.19
+        58.19,
+        58.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,21 @@
       "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay\u2019s Aadil Ebrahim says",
       "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
       "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "ts": "2026-12-14T05:46:19Z"
+      "ts": "2026-12-14T06:28:19Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "summary": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
+      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "ts": "2026-12-14T06:27:40Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "ts": "2026-12-14T06:25:38Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,20 +1035,6 @@
       "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
       "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
       "ts": "2026-12-14T04:25:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
-      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-      "ts": "2026-12-14T03:39:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-      "ts": "2026-12-14T03:17:35Z"
     }
   ],
   "calendar": [
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47584,
+    "last": 47475,
     "high_24h": 48652,
     "low_24h": 47134,
-    "chg_pct": -1.97
+    "chg_pct": -2.26
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.53,
-    "WTI": 77.81,
+    "DXY": 105.56,
+    "WTI": 77.87,
     "VIX": 23.25,
-    "asof": "2026-12-14T06:17:00Z"
+    "asof": "2026-12-14T06:32:00Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T06:17:00Z",
+  "board_asof": "2026-12-14T06:32:00Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
