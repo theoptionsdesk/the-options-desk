@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:59:46Z",
+  "generated_at": "2026-12-14T22:14:39Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46405,
-      "chg_pct": -3.04,
+      "last": 46383,
+      "chg_pct": -2.8,
       "history": [
-        47076,
         47121,
         47075,
         47043,
@@ -89,16 +88,16 @@
         46393,
         46325,
         46329,
-        46405
+        46405,
+        46383
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1424.05,
-      "chg_pct": -3.46,
+      "last": 1424.64,
+      "chg_pct": -3.06,
       "history": [
-        1468.58,
         1466.64,
         1463.53,
         1461.38,
@@ -137,16 +136,16 @@
         1423.81,
         1421.04,
         1423.19,
-        1424.05
+        1424.05,
+        1424.64
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 56.56,
-      "chg_pct": -1.97,
+      "chg_pct": -1.54,
       "history": [
-        57.88,
         57.79,
         57.8,
         57.78,
@@ -185,6 +184,7 @@
         56.4,
         56.35,
         56.39,
+        56.56,
         56.56
       ],
       "status": "tracked",
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.9,
+        701.93,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.04,
+        636.05,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.51,
+        636.52,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.28,
+        635.27,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.08,
+        659.06,
         659.14
       ],
       "status": "watching",
@@ -1016,6 +1016,13 @@
       "ts": "2026-12-14T21:56:04Z"
     },
     {
+      "tag": "CRYPTO",
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T21:51:41Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Judge dismisses criminal leak case against James Comey",
       "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
@@ -1056,13 +1063,6 @@
       "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
       "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T18:18:19Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-      "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T17:27:42Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46402,
+    "last": 46407,
     "high_24h": 47976,
-    "low_24h": 46264,
-    "chg_pct": -3.04
+    "low_24h": 46192,
+    "chg_pct": -2.75
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.92,
-    "WTI": 77.46,
+    "DXY": 105.91,
+    "WTI": 77.31,
     "VIX": 24.61,
-    "asof": "2026-12-14T21:44:44Z"
+    "asof": "2026-12-14T22:14:39Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T21:59:46Z",
+  "board_asof": "2026-12-14T22:14:39Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
