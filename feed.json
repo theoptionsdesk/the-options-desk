@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:29:47Z",
+  "generated_at": "2026-12-14T22:44:49Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46270,
-      "chg_pct": -3.01,
+      "last": 45667,
+      "chg_pct": -4.44,
       "history": [
-        47043,
         46963,
         47107,
         47144,
@@ -89,16 +88,16 @@
         46405,
         46383,
         46383,
-        46270
+        46270,
+        45667
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1419.51,
-      "chg_pct": -3.34,
+      "last": 1387.94,
+      "chg_pct": -5.69,
       "history": [
-        1461.38,
         1457.23,
         1461.98,
         1461.9,
@@ -137,16 +136,16 @@
         1424.05,
         1424.64,
         1424.64,
-        1419.51
+        1419.51,
+        1387.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.23,
-      "chg_pct": -2.0,
+      "last": 55.31,
+      "chg_pct": -3.89,
       "history": [
-        57.78,
         57.57,
         57.57,
         57.72,
@@ -185,7 +184,8 @@
         56.56,
         56.56,
         56.55,
-        56.23
+        56.23,
+        55.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,24 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+      "ts": "2026-12-14T22:42:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "ts": "2026-12-14T22:31:57Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
+      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-14T22:29:25Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
       "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
       "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
       "ts": "2026-12-14T22:27:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "ts": "2026-12-14T22:22:17Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Judge dismisses criminal leak case against James Comey",
-      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "ts": "2026-12-14T22:20:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised.",
       "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T20:08:57Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down",
-      "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners.",
-      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T18:18:19Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46261,
+    "last": 45688,
     "high_24h": 47976,
     "low_24h": 46192,
-    "chg_pct": -3.0
+    "chg_pct": -4.39
   },
   "macro": {
     "10Y": 4.86,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T22:29:47Z",
+  "board_asof": "2026-12-14T22:44:49Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
