@@ -299,7 +299,12 @@ NEWS_FEEDS = [
     # all since the Fed itself already scopes it.
     ("FED", "https://www.federalreserve.gov/feeds/press_monetary.xml", None),
     ("OPTIONS", "https://www.cboe.com/insights/rss/", None),
-    ("CRYPTO", "https://www.coindesk.com/arc/outboundfeeds/rss/", None),
+    # 12/14: CoinDesk has answered GitHub's runners with 429 on every run
+    # since at least 12/7, so the crypto slot was empty all week. A tuple is
+    # a list of fallbacks: the first one that returns fresh items is used.
+    ("CRYPTO", ("https://www.coindesk.com/arc/outboundfeeds/rss/",
+                "https://cointelegraph.com/rss",
+                "https://decrypt.co/feed"), None),
     # Added 12/4 (user: "make sure news is always up to date"): the list had
     # no stock-market source at all, so a days-old Cboe post could lead it.
     # Probed from GitHub's runners 12/4: CNBC Top News returned 30 items, all
@@ -427,8 +432,15 @@ def fetch_news(limit=10):
     """
     seen_urls = set()
     pool = []
-    for tag, url, cat in NEWS_FEEDS:
-        items = sorted(_fetch_one_feed(tag, url, cat), key=lambda i: i["ts"], reverse=True)
+    for tag, urls, cat in NEWS_FEEDS:
+        urls = urls if isinstance(urls, tuple) else (urls,)
+        items = []
+        for url in urls:
+            items = sorted(_fetch_one_feed(tag, url, cat), key=lambda i: i["ts"], reverse=True)
+            if items:
+                if len(urls) > 1:
+                    print(f"[tape_update] news {tag}: using {url.split('/')[2]}")
+                break
         kept = []
         for item in items:
             if item["url"] in seen_urls:
