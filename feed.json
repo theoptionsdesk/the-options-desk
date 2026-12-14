@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:33:12Z",
+  "generated_at": "2026-12-14T13:43:03Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46931,
-      "chg_pct": -1.67,
+      "last": 46903,
+      "chg_pct": -2.05,
       "history": [
-        47400,
         47295,
         47249,
         47183,
@@ -89,16 +88,16 @@
         46710,
         46788,
         46811,
-        46931
+        46931,
+        46903
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1452.2,
-      "chg_pct": -1.43,
+      "last": 1452.36,
+      "chg_pct": -1.79,
       "history": [
-        1471.75,
         1471.45,
         1470.5,
         1468.59,
@@ -137,16 +136,16 @@
         1445.92,
         1448.26,
         1449.39,
-        1452.2
+        1452.2,
+        1452.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 57.48,
-      "chg_pct": 0.25,
+      "chg_pct": -0.03,
       "history": [
-        57.69,
         57.73,
         57.83,
         57.78,
@@ -185,6 +184,7 @@
         57.07,
         57.27,
         57.36,
+        57.48,
         57.48
       ],
       "status": "tracked",
@@ -227,10 +227,10 @@
         706.03,
         705.73,
         705.49,
-        706.41,
+        706.42,
         706.99,
         707.12,
-        706.57,
+        706.56,
         705.73,
         705.37,
         705.29
@@ -268,7 +268,7 @@
         642.01,
         641.69,
         641.23,
-        641.12,
+        641.13,
         640.48,
         640.43,
         639.23,
@@ -520,7 +520,7 @@
         441.16,
         440.56,
         439.99,
-        439.78,
+        439.75,
         439.91
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         127.93,
         128.07,
         127.79,
-        127.44,
+        127.42,
         127.53
       ],
       "status": "watching",
@@ -664,7 +664,7 @@
         683.03,
         683.76,
         683.53,
-        687.48,
+        687.5,
         687.34
       ],
       "status": "watching",
@@ -904,7 +904,7 @@
         26.33,
         26.33,
         26.31,
-        26.3,
+        26.29,
         26.28
       ],
       "status": "watching",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46888,
+    "last": 46903,
     "high_24h": 48096,
     "low_24h": 46723,
-    "chg_pct": -1.77
+    "chg_pct": -2.05
   },
   "macro": {
-    "10Y": 4.88,
-    "DXY": 105.79,
-    "WTI": 77.79,
-    "VIX": 23.75,
-    "asof": "2026-12-14T13:33:12Z"
+    "10Y": 4.89,
+    "DXY": 105.84,
+    "WTI": 77.93,
+    "VIX": 23.67,
+    "asof": "2026-12-14T13:43:03Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,96 +1110,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T13:33:12Z",
+  "board_asof": "2026-12-14T13:43:03Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "premarket",
-    "asof": "7:30 AM CT (premarket)",
+    "asof": "7:40 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 706.47,
-        "chg_pct": 0.16,
+        "price": 706.98,
+        "chg_pct": 0.23,
         "ref": 705.37,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 640.33,
-        "chg_pct": -0.01,
+        "price": 640.9,
+        "chg_pct": 0.08,
         "ref": 640.41,
+        "ref_name": "prior close",
+        "state": "above"
+      },
+      {
+        "sym": "NVDA",
+        "price": 127.38,
+        "chg_pct": -0.03,
+        "ref": 127.42,
         "ref_name": "prior close",
         "state": "at"
       },
       {
-        "sym": "NVDA",
-        "price": 127.04,
-        "chg_pct": -0.31,
-        "ref": 127.44,
-        "ref_name": "prior close",
-        "state": "below"
-      },
-      {
         "sym": "AAPL",
-        "price": 339.69,
-        "chg_pct": 0.37,
+        "price": 339.5,
+        "chg_pct": 0.31,
         "ref": 338.45,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 438.56,
-        "chg_pct": -0.28,
-        "ref": 439.78,
+        "price": 438.81,
+        "chg_pct": -0.21,
+        "ref": 439.75,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 252.94,
-        "chg_pct": 0.29,
+        "price": 253.11,
+        "chg_pct": 0.35,
         "ref": 252.22,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 684.5,
-        "chg_pct": -0.43,
-        "ref": 687.48,
+        "price": 682.15,
+        "chg_pct": -0.78,
+        "ref": 687.5,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 269.33,
-        "chg_pct": 0.2,
+        "price": 269.36,
+        "chg_pct": 0.22,
         "ref": 268.78,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 350.19,
-        "chg_pct": -0.17,
-        "ref": 350.8,
+        "price": 351.15,
+        "chg_pct": 0.08,
+        "ref": 350.87,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 354.01,
-        "chg_pct": 1.39,
+        "price": 355.59,
+        "chg_pct": 1.84,
         "ref": 349.17,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 425.42,
-        "chg_pct": -0.44,
+        "price": 425.84,
+        "chg_pct": -0.35,
         "ref": 427.32,
         "ref_name": "prior close",
         "state": "below"
@@ -1211,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 711.43,
-          "dist": 4.96
+          "dist": 4.45
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 710.38,
-          "dist": 3.91
+          "dist": 3.4
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 706.08,
-          "dist": -0.39
+          "dist": -0.9
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 705.37,
-          "dist": -1.1
+          "dist": -1.61
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 701.8,
-          "dist": -4.67
+          "dist": -5.18
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 645.28,
-          "dist": 4.95
+          "dist": 4.38
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 644.3,
-          "dist": 3.97
+          "dist": 3.4
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 640.41,
-          "dist": 0.08
+          "dist": -0.49
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.76,
-          "dist": -1.57
+          "dist": -2.14
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.67,
-          "dist": -8.66
+          "dist": -9.23
         }
       ]
     },
@@ -1340,15 +1340,15 @@
   "desk_notes": {
     "date": "2026-12-14",
     "phase": "premarket",
-    "asof": "7:30 AM CT",
+    "asof": "7:40 AM CT",
     "notes": [
       {
-        "t": "7:30 AM CT",
+        "t": "7:40 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
-        "tone": "neutral",
-        "text": "Premarket: SPY 706.47 (+0.16%), QQQ 640.33 (-0.01%) vs yesterday's close. Range so far: SPY 706.08-710.38, QQQ 638.76-644.30. Leaders: 4 of 9 green; up most TSLA +1.39%, AAPL +0.37%; down most SMH -0.44%, META -0.43%."
+        "tone": "good",
+        "text": "Premarket: SPY 706.98 (+0.23%), QQQ 640.90 (+0.08%) vs yesterday's close. Range so far: SPY 706.08-710.38, QQQ 638.76-644.30. Leaders: 5 of 9 green; up most TSLA +1.84%, AMZN +0.35%; down most META -0.78%, SMH -0.35%."
       }
     ]
   },
