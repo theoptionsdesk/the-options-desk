@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:01:28Z",
+  "generated_at": "2026-12-14T03:16:29Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47664,
-      "chg_pct": -0.62,
+      "last": 47545,
+      "chg_pct": -0.95,
       "history": [
-        47818,
         47886,
         47896,
         47911,
@@ -89,16 +88,16 @@
         47354,
         47622,
         47805,
-        47664
+        47664,
+        47545
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1481.22,
-      "chg_pct": 0.66,
+      "last": 1476.82,
+      "chg_pct": 0.32,
       "history": [
-        1475.26,
         1475.71,
         1476.06,
         1476.14,
@@ -137,16 +136,16 @@
         1465.5,
         1474.78,
         1483.72,
-        1481.22
+        1481.22,
+        1476.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 57.72,
-      "chg_pct": 0.08,
+      "chg_pct": 0.04,
       "history": [
-        57.77,
         57.58,
         57.77,
         57.8,
@@ -185,6 +184,7 @@
         57.17,
         57.61,
         57.84,
+        57.72,
         57.72
       ],
       "status": "tracked",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "ts": "2026-12-14T03:13:05Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "ts": "2026-12-14T03:10:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "South Korea\u2019s president tells CNBC now may be the \u2018cheapest time\u2019 to buy the country\u2019s stocks",
       "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the \u201cKorea discount.\u201d",
       "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
@@ -1021,20 +1035,6 @@
       "summary": "In an exclusive interview with CNBC\u2019s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
       "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
       "ts": "2026-12-13T23:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "ts": "2026-12-13T22:47:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "ts": "2026-12-13T21:13:06Z"
     },
     {
       "tag": "OPTIONS",
@@ -1076,17 +1076,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47677,
+    "last": 47557,
     "high_24h": 48652,
-    "low_24h": 47163,
-    "chg_pct": -0.48
+    "low_24h": 47134,
+    "chg_pct": -0.95
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.54,
-    "WTI": 77.7,
+    "DXY": 105.55,
+    "WTI": 77.6,
     "VIX": 23.25,
-    "asof": "2026-12-14T03:01:28Z"
+    "asof": "2026-12-14T03:16:29Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1094,7 +1094,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T03:01:28Z",
+  "board_asof": "2026-12-14T03:16:29Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
