@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:04:31Z",
+  "generated_at": "2026-12-14T21:14:41Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46274,
-      "chg_pct": -3.49,
+      "last": 46393,
+      "chg_pct": -3.27,
       "history": [
-        46921,
         46769,
         46652,
         46873,
@@ -89,16 +88,16 @@
         46564,
         46573,
         46563,
-        46274
+        46274,
+        46393
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1418.76,
-      "chg_pct": -4.02,
+      "last": 1423.81,
+      "chg_pct": -3.74,
       "history": [
-        1458.97,
         1455.91,
         1453.62,
         1462.94,
@@ -137,16 +136,16 @@
         1436.44,
         1435.48,
         1435.04,
-        1418.76
+        1418.76,
+        1423.81
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.12,
-      "chg_pct": -3.18,
+      "last": 56.4,
+      "chg_pct": -2.68,
       "history": [
-        57.6,
         57.62,
         57.6,
         57.9,
@@ -185,14 +184,15 @@
         56.51,
         56.49,
         56.49,
-        56.12
+        56.12,
+        56.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 697.37,
-      "chg_pct": -1.12,
+      "last": 697.33,
+      "chg_pct": -1.13,
       "history": [
         701.82,
         700.96,
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -233,7 +233,7 @@
         700.16,
         699.79,
         697.37,
-        697.37
+        697.33
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -326,7 +326,7 @@
         486.45,
         486.72,
         486.56,
-        486.8,
+        486.76,
         486.36,
         485.33,
         485.26
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Judge dismisses criminal leak case against James Comey",
-      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "ts": "2026-12-14T21:01:34Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
       "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
       "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-      "ts": "2026-12-14T20:13:44Z"
+      "ts": "2026-12-14T21:13:44Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "ts": "2026-12-14T21:12:59Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+      "ts": "2026-12-14T21:11:35Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
       "ts": "2026-12-14T20:12:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-      "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-      "ts": "2026-12-14T20:12:47Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46264,
+    "last": 46392,
     "high_24h": 47976,
-    "low_24h": 46457,
-    "chg_pct": -3.49
+    "low_24h": 46264,
+    "chg_pct": -3.26
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.91,
-    "WTI": 77.52,
-    "VIX": 24.19,
-    "asof": "2026-12-14T21:04:31Z"
+    "DXY": 105.92,
+    "WTI": 77.5,
+    "VIX": 24.62,
+    "asof": "2026-12-14T21:14:41Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T21:04:31Z",
+  "board_asof": "2026-12-14T21:14:41Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
@@ -1135,8 +1135,8 @@
       {
         "sym": "NVDA",
         "price": 123.55,
-        "chg_pct": -3.04,
-        "ref": 126.8,
+        "chg_pct": -3.05,
+        "ref": 126.96,
         "ref_name": "VWAP",
         "state": "below"
       },
@@ -1144,15 +1144,15 @@
         "sym": "AAPL",
         "price": 332.6,
         "chg_pct": -1.73,
-        "ref": 334.33,
+        "ref": 336.11,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "MSFT",
         "price": 428.23,
-        "chg_pct": -2.62,
-        "ref": 432.36,
+        "chg_pct": -2.63,
+        "ref": 434.45,
         "ref_name": "VWAP",
         "state": "below"
       },
@@ -1160,15 +1160,15 @@
         "sym": "AMZN",
         "price": 253.26,
         "chg_pct": 0.41,
-        "ref": 254.28,
+        "ref": 254.03,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 659.06,
-        "chg_pct": -4.14,
-        "ref": 669.11,
+        "price": 659.08,
+        "chg_pct": -4.13,
+        "ref": 666.2,
         "ref_name": "VWAP",
         "state": "below"
       },
@@ -1176,15 +1176,15 @@
         "sym": "GOOGL",
         "price": 266.6,
         "chg_pct": -0.81,
-        "ref": 270.29,
+        "ref": 269.03,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AVGO",
         "price": 348.11,
-        "chg_pct": -0.79,
-        "ref": 357.4,
+        "chg_pct": -0.77,
+        "ref": 358.22,
         "ref_name": "VWAP",
         "state": "below"
       },
@@ -1192,15 +1192,15 @@
         "sym": "TSLA",
         "price": 362.44,
         "chg_pct": 3.8,
-        "ref": 364.77,
+        "ref": 364.31,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 414.73,
+        "price": 414.69,
         "chg_pct": -2.95,
-        "ref": 423.78,
+        "ref": 424.39,
         "ref_name": "VWAP",
         "state": "below"
       }
@@ -1395,7 +1395,7 @@
         "sym": "",
         "kind": "breadth",
         "tone": "bad",
-        "text": "Leaders: 1 of 9 above their VWAP. Strongest TSLA +4.56%, weakest META -1.56% on the day."
+        "text": "Leaders: 0 of 9 above their VWAP. Strongest TSLA +4.56%, weakest META -1.55% on the day."
       },
       {
         "t": "10:35 AM CT",
@@ -1459,7 +1459,7 @@
         "sym": "",
         "kind": "breadth",
         "tone": "bad",
-        "text": "Leaders: 0 of 9 above their VWAP. Strongest TSLA +3.91%, weakest META -2.24% on the day."
+        "text": "Leaders: 0 of 9 above their VWAP. Strongest TSLA +3.91%, weakest META -2.23% on the day."
       },
       {
         "t": "11:25 AM CT",
@@ -1499,7 +1499,7 @@
         "sym": "",
         "kind": "breadth",
         "tone": "bad",
-        "text": "Leaders: 0 of 9 above their VWAP. Strongest TSLA +3.76%, weakest META -3.97% on the day."
+        "text": "Leaders: 0 of 9 above their VWAP. Strongest TSLA +3.76%, weakest META -3.96% on the day."
       },
       {
         "t": "12:40 PM CT",
@@ -1523,7 +1523,7 @@
         "sym": "",
         "kind": "breadth",
         "tone": "bad",
-        "text": "Leaders: 1 of 9 above their VWAP. Strongest TSLA +4.76%, weakest META -3.53% on the day."
+        "text": "Leaders: 2 of 9 above their VWAP. Strongest TSLA +4.76%, weakest META -3.52% on the day."
       },
       {
         "t": "1:05 PM CT",
