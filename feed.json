@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:47:30Z",
+  "generated_at": "2026-12-14T11:02:31Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46929,
-      "chg_pct": -1.61,
+      "last": 46844,
+      "chg_pct": -1.87,
       "history": [
-        47706,
         47704,
         47526,
         47606,
@@ -89,16 +88,16 @@
         46802,
         46864,
         46813,
-        46929
+        46929,
+        46844
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1458.1,
-      "chg_pct": -1.03,
+      "last": 1454.46,
+      "chg_pct": -1.29,
       "history": [
-        1475.49,
         1475.89,
         1469.93,
         1472.98,
@@ -137,16 +136,16 @@
         1461.36,
         1458.1,
         1455.21,
-        1458.1
+        1458.1,
+        1454.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.34,
-      "chg_pct": -0.36,
+      "last": 57.27,
+      "chg_pct": -0.4,
       "history": [
-        57.55,
         57.56,
         57.4,
         57.53,
@@ -185,7 +184,8 @@
         57.24,
         57.34,
         57.26,
-        57.34
+        57.34,
+        57.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+      "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
+      "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "ts": "2026-12-14T10:45:51Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
       "summary": "The deal comes ahead of BP\u2019s Strategy Day, where investors will look for clues on how CEO Meg O\u2019Neill plans to invest the company\u2019s Iran war windfall.",
       "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
@@ -1021,13 +1028,6 @@
       "summary": "The Justice Department is slated to be at Lisa Cook\u2019s hearing Monday. But it isn\u2019t pursuing a case against her.",
       "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
       "ts": "2026-12-14T10:25:06Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
-      "ts": "2026-12-14T10:18:26Z"
     },
     {
       "tag": "MARKETS",
@@ -1069,17 +1069,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46915,
+    "last": 46861,
     "high_24h": 48096,
     "low_24h": 46770,
-    "chg_pct": -1.57
+    "chg_pct": -1.76
   },
   "macro": {
     "10Y": 4.88,
-    "DXY": 105.73,
-    "WTI": 78.28,
-    "VIX": 23.87,
-    "asof": "2026-12-14T10:47:30Z"
+    "DXY": 105.71,
+    "WTI": 78.36,
+    "VIX": 23.82,
+    "asof": "2026-12-14T11:02:31Z"
   },
   "pulse": null,
   "today_label": "Fri 12/11",
@@ -1087,7 +1087,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T10:47:30Z",
+  "board_asof": "2026-12-14T11:02:31Z",
   "desk_tracker": {
     "date": "2026-12-11",
     "phase": "session",
