@@ -22,18 +22,25 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python3 scripts/tape_update.py
-      - name: Commit and push if changed
+      - name: Refresh, commit and push if changed
         run: |
           git config user.name "tape-bot"
           git config user.email "actions@users.noreply.github.com"
-          if ! git diff --quiet feed.json; then
+          # 12/14: a run checks out main as it was when it was dispatched, so
+          # the second of two back-to-back runs (every keeper hand-off) built
+          # on a stale main and its push was rejected (19 failed runs 12/7-12/14).
+          # Build on the newest main, and rebuild if a push is still rejected.
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/tape_update.py
+            if git diff --quiet feed.json; then echo "No changes -- skipping commit."; exit 0; fi
             git add feed.json
-            git commit -m "24/7 tape refresh $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
-            git push
-          else
-            echo "No changes -- skipping commit."
-          fi
+            git commit -q -m "24/7 tape refresh $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "push rejected (attempt $attempt) -- rebuilding on the new main"
+            sleep 5
+          done
+          exit 1
       - name: Make sure a keeper is running
         if: always()
         env:
