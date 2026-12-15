@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:28:41Z",
+  "generated_at": "2026-12-15T22:43:33Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45289,
-      "chg_pct": -2.11,
+      "last": 44984,
+      "chg_pct": -1.55,
       "history": [
-        44951,
         45032,
         45029,
         44970,
@@ -89,16 +88,16 @@
         45190,
         45220,
         45141,
-        45289
+        45289,
+        44984
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1404.52,
-      "chg_pct": -1.05,
+      "last": 1398.91,
+      "chg_pct": 0.72,
       "history": [
-        1381.08,
         1383.38,
         1384.29,
         1382.46,
@@ -137,16 +136,16 @@
         1403.63,
         1400.93,
         1398.69,
-        1404.52
+        1404.52,
+        1398.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.69,
-      "chg_pct": -0.95,
+      "last": 55.56,
+      "chg_pct": 0.42,
       "history": [
-        55.27,
         55.38,
         55.32,
         55.25,
@@ -185,7 +184,8 @@
         55.68,
         55.56,
         55.42,
-        55.69
+        55.69,
+        55.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T22:31:49Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
       "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
@@ -1056,13 +1063,6 @@
       "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
       "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T21:10:26Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bank of England lays out final terms for sterling stablecoins",
-      "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
-      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T20:44:48Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45306,
+    "last": 44966,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.11
+    "chg_pct": -1.55
   },
   "macro": {
     "10Y": 4.84,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T22:28:41Z",
+  "board_asof": "2026-12-15T22:43:33Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
