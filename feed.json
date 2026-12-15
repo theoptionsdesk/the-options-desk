@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:51:52Z",
+  "generated_at": "2026-12-15T14:01:51Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45842,
-      "chg_pct": -2.53,
+      "last": 45780,
+      "chg_pct": -2.27,
       "history": [
-        44698,
         44746,
         44559,
         44398,
@@ -89,16 +88,16 @@
         45792,
         45805,
         45712,
-        45842
+        45842,
+        45780
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1397.7,
-      "chg_pct": -3.87,
+      "last": 1397.53,
+      "chg_pct": -3.72,
       "history": [
-        1378.21,
         1381.03,
         1375.55,
         1372.91,
@@ -137,16 +136,16 @@
         1402.11,
         1402.69,
         1394.33,
-        1397.7
+        1397.7,
+        1397.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.26,
-      "chg_pct": -2.42,
+      "last": 56.28,
+      "chg_pct": -2.22,
       "history": [
-        55.38,
         55.36,
         55.15,
         55.05,
@@ -185,7 +184,8 @@
         56.35,
         56.34,
         56.21,
-        56.26
+        56.26,
+        56.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1011,9 +1011,16 @@
     {
       "tag": "MARKETS",
       "title": "Principal says core systems restored after outage",
-      "summary": "",
+      "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
       "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "ts": "2026-12-15T13:50:49Z"
+      "ts": "2026-12-15T13:59:44Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "summary": "The market is coming to its senses on Oracle's strong quarter.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "ts": "2026-12-15T13:51:08Z"
     },
     {
       "tag": "MARKETS",
@@ -1023,18 +1030,18 @@
       "ts": "2026-12-15T13:50:28Z"
     },
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T13:46:23Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
       "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
       "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
       "ts": "2026-12-15T13:46:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-      "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
-      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-      "ts": "2026-12-15T13:40:37Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
       "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T12:49:58Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T11:39:06Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45826,
+    "last": 45788,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -2.42
+    "chg_pct": -2.29
   },
   "macro": {
     "10Y": 4.87,
     "DXY": 106.02,
-    "WTI": 77.12,
-    "VIX": 23.6,
-    "asof": "2026-12-15T13:51:52Z"
+    "WTI": 76.91,
+    "VIX": 23.54,
+    "asof": "2026-12-15T14:01:51Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,32 +1110,32 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T13:51:52Z",
+  "board_asof": "2026-12-15T14:01:51Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "7:50 AM CT (premarket)",
+    "asof": "8:00 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 701.81,
-        "chg_pct": 0.63,
+        "price": 702.02,
+        "chg_pct": 0.66,
         "ref": 697.39,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 637.04,
-        "chg_pct": 0.84,
+        "price": 637.96,
+        "chg_pct": 0.98,
         "ref": 631.76,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 123.92,
-        "chg_pct": 0.3,
+        "price": 124.05,
+        "chg_pct": 0.4,
         "ref": 123.55,
         "ref_name": "prior close",
         "state": "above"
@@ -1150,56 +1150,56 @@
       },
       {
         "sym": "MSFT",
-        "price": 433.93,
-        "chg_pct": 1.33,
+        "price": 434.8,
+        "chg_pct": 1.53,
         "ref": 428.23,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 257.64,
-        "chg_pct": 1.73,
+        "price": 258.0,
+        "chg_pct": 1.87,
         "ref": 253.26,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 672.0,
-        "chg_pct": 1.96,
+        "price": 672.7,
+        "chg_pct": 2.07,
         "ref": 659.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 268.59,
-        "chg_pct": 0.75,
+        "price": 268.67,
+        "chg_pct": 0.78,
         "ref": 266.6,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 354.0,
-        "chg_pct": 1.69,
+        "price": 355.0,
+        "chg_pct": 1.98,
         "ref": 348.11,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 372.04,
-        "chg_pct": 2.65,
+        "price": 372.34,
+        "chg_pct": 2.73,
         "ref": 362.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 418.1,
-        "chg_pct": 0.81,
+        "price": 418.34,
+        "chg_pct": 0.87,
         "ref": 414.73,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 711.64,
-          "dist": 9.83
+          "dist": 9.62
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 704.37,
-          "dist": 2.56
+          "dist": 2.35
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 700.29,
-          "dist": -1.52
+          "dist": -1.73
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 697.39,
-          "dist": -4.42
+          "dist": -4.63
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 697.35,
-          "dist": -4.46
+          "dist": -4.67
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 650.15,
-          "dist": 13.11
+          "dist": 12.19
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 640.03,
-          "dist": 2.99
+          "dist": 2.07
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 631.76,
-          "dist": -5.28
+          "dist": -6.2
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.76,
-          "dist": -5.28
+          "dist": -6.2
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 631.33,
-          "dist": -5.71
+          "dist": -6.63
         }
       ]
     },
@@ -1340,15 +1340,15 @@
   "desk_notes": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "7:50 AM CT",
+    "asof": "8:00 AM CT",
     "notes": [
       {
-        "t": "7:50 AM CT",
+        "t": "8:00 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 701.81 (+0.63%), QQQ 637.04 (+0.84%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +2.65%, META +1.96%; down most AAPL -0.30%."
+        "text": "Premarket: SPY 702.02 (+0.66%), QQQ 637.96 (+0.98%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +2.73%, META +2.07%; down most AAPL -0.30%."
       }
     ]
   },
