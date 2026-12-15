@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:13:37Z",
+  "generated_at": "2026-12-15T23:28:38Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44873,
-      "chg_pct": -1.09,
+      "last": 44452,
+      "chg_pct": -2.46,
       "history": [
-        44970,
         45066,
         44844,
         44881,
@@ -89,16 +88,16 @@
         45289,
         44984,
         45039,
-        44873
+        44873,
+        44452
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1398.22,
-      "chg_pct": 1.5,
+      "last": 1386.23,
+      "chg_pct": 0.35,
       "history": [
-        1382.46,
         1387.29,
         1384.09,
         1381.46,
@@ -137,16 +136,16 @@
         1404.52,
         1398.91,
         1401.71,
-        1398.22
+        1398.22,
+        1386.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.61,
-      "chg_pct": 0.58,
+      "last": 55.06,
+      "chg_pct": -0.73,
       "history": [
-        55.25,
         55.43,
         55.33,
         55.23,
@@ -185,7 +184,8 @@
         55.69,
         55.56,
         55.72,
-        55.61
+        55.61,
+        55.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "ts": "2026-12-15T23:16:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+      "ts": "2026-12-15T23:05:19Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1024,13 +1038,6 @@
     },
     {
       "tag": "MARKETS",
-      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "ts": "2026-12-15T22:17:06Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
       "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
       "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
@@ -1042,13 +1049,6 @@
       "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T22:02:20Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-      "ts": "2026-12-15T21:55:43Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44873,
+    "last": 44452,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -1.09
+    "chg_pct": -2.46
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.8,
-    "WTI": 76.18,
+    "DXY": 105.81,
+    "WTI": 76.08,
     "VIX": 25.4,
-    "asof": "2026-12-15T23:13:37Z"
+    "asof": "2026-12-15T23:28:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T23:13:37Z",
+  "board_asof": "2026-12-15T23:28:38Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
