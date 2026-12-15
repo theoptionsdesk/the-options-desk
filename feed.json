@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:30:43Z",
+  "generated_at": "2026-12-15T05:45:41Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44559,
-      "chg_pct": -5.79,
+      "last": 44398,
+      "chg_pct": -6.22,
       "history": [
-        46564,
         46573,
         46563,
         46274,
@@ -89,16 +88,16 @@
         44841,
         44698,
         44746,
-        44559
+        44559,
+        44398
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1375.55,
-      "chg_pct": -6.73,
+      "last": 1372.91,
+      "chg_pct": -6.89,
       "history": [
-        1436.44,
         1435.48,
         1435.04,
         1418.76,
@@ -137,16 +136,16 @@
         1378.67,
         1378.21,
         1381.03,
-        1375.55
+        1375.55,
+        1372.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.15,
-      "chg_pct": -4.76,
+      "last": 55.05,
+      "chg_pct": -4.66,
       "history": [
-        56.51,
         56.49,
         56.49,
         56.12,
@@ -185,7 +184,8 @@
         55.33,
         55.38,
         55.36,
-        55.15
+        55.15,
+        55.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,27 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
+      "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T05:38:11Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "ts": "2026-12-15T05:37:05Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+      "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+      "ts": "2026-12-15T05:34:32Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
       "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
@@ -1021,20 +1042,6 @@
       "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
       "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
       "ts": "2026-12-15T04:43:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "ts": "2026-12-15T04:29:26Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "ts": "2026-12-15T03:30:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T22:52:54Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
-      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T22:29:25Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44579,
+    "last": 44394,
     "high_24h": 47608,
     "low_24h": 44578,
-    "chg_pct": -5.83
+    "chg_pct": -6.21
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.96,
-    "WTI": 78.01,
+    "DXY": 105.99,
+    "WTI": 77.83,
     "VIX": 24.61,
-    "asof": "2026-12-15T05:30:43Z"
+    "asof": "2026-12-15T05:45:41Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T05:30:43Z",
+  "board_asof": "2026-12-15T05:45:41Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
