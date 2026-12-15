@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:28:38Z",
+  "generated_at": "2026-12-15T23:43:47Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44452,
-      "chg_pct": -2.46,
+      "last": 44300,
+      "chg_pct": -3.03,
       "history": [
-        45066,
         44844,
         44881,
         44970,
@@ -89,16 +88,16 @@
         44984,
         45039,
         44873,
-        44452
+        44452,
+        44300
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1386.23,
-      "chg_pct": 0.35,
+      "last": 1380.99,
+      "chg_pct": -0.17,
       "history": [
-        1387.29,
         1384.09,
         1381.46,
         1384.32,
@@ -137,16 +136,16 @@
         1398.91,
         1401.71,
         1398.22,
-        1386.23
+        1386.23,
+        1380.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.06,
-      "chg_pct": -0.73,
+      "last": 54.93,
+      "chg_pct": -1.31,
       "history": [
-        55.43,
         55.33,
         55.23,
         55.53,
@@ -185,7 +184,8 @@
         55.56,
         55.72,
         55.61,
-        55.06
+        55.06,
+        54.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "ts": "2026-12-15T23:41:39Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
       "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
       "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
@@ -1035,13 +1042,6 @@
       "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
       "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
       "ts": "2026-12-15T22:25:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-      "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
-      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-      "ts": "2026-12-15T22:12:47Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44452,
+    "last": 44300,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.46
+    "chg_pct": -3.01
   },
   "macro": {
     "10Y": 4.84,
     "DXY": 105.81,
-    "WTI": 76.08,
+    "WTI": 75.9,
     "VIX": 25.4,
-    "asof": "2026-12-15T23:28:38Z"
+    "asof": "2026-12-15T23:43:47Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T23:28:38Z",
+  "board_asof": "2026-12-15T23:43:47Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
