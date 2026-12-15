@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:15:19Z",
+  "generated_at": "2026-12-15T03:30:20Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45388,
-      "chg_pct": -4.54,
+      "last": 45315,
+      "chg_pct": -4.2,
       "history": [
-        46702,
         46728,
         46631,
         46677,
@@ -89,16 +88,16 @@
         45589,
         45439,
         45283,
-        45388
+        45388,
+        45315
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1383.72,
-      "chg_pct": -6.31,
+      "last": 1383.05,
+      "chg_pct": -5.88,
       "history": [
-        1445.32,
         1447.41,
         1444.3,
         1445.32,
@@ -137,16 +136,16 @@
         1391.36,
         1386.32,
         1382.98,
-        1383.72
+        1383.72,
+        1383.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.42,
-      "chg_pct": -3.98,
+      "last": 55.4,
+      "chg_pct": -3.5,
       "history": [
-        57.05,
         57.14,
         56.95,
         57.02,
@@ -185,7 +184,8 @@
         55.56,
         55.43,
         55.39,
-        55.42
+        55.42,
+        55.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,14 @@
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "ts": "2026-12-15T03:06:55Z"
+      "ts": "2026-12-15T03:30:00Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Read the email threatening to end the Lakers' TV deal",
+      "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+      "ts": "2026-12-15T03:17:51Z"
     },
     {
       "tag": "CRYPTO",
@@ -1035,13 +1042,6 @@
       "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
       "ts": "2026-12-14T23:51:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "ts": "2026-12-14T23:41:35Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45388,
+    "last": 45351,
     "high_24h": 47608,
     "low_24h": 45101,
-    "chg_pct": -4.57
+    "chg_pct": -4.1
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.98,
-    "WTI": 77.44,
+    "DXY": 105.92,
+    "WTI": 77.39,
     "VIX": 24.61,
-    "asof": "2026-12-15T03:15:19Z"
+    "asof": "2026-12-15T03:30:20Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T03:15:19Z",
+  "board_asof": "2026-12-15T03:30:20Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
