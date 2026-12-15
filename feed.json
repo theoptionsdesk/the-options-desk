@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:15:11Z",
+  "generated_at": "2026-12-15T02:30:12Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45550,
-      "chg_pct": -3.82,
+      "last": 45589,
+      "chg_pct": -4.29,
       "history": [
-        46494,
         46511,
         46652,
         46753,
@@ -89,16 +88,16 @@
         45586,
         45588,
         45543,
-        45550
+        45550,
+        45589
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1389.95,
-      "chg_pct": -5.16,
+      "last": 1391.36,
+      "chg_pct": -5.67,
       "history": [
-        1438.49,
         1438.03,
         1443.5,
         1447.72,
@@ -137,16 +136,16 @@
         1390.49,
         1390.3,
         1389.04,
-        1389.95
+        1389.95,
+        1391.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.61,
-      "chg_pct": -2.73,
+      "last": 55.56,
+      "chg_pct": -3.65,
       "history": [
-        56.71,
         56.64,
         56.91,
         57.05,
@@ -185,7 +184,8 @@
         55.62,
         55.48,
         55.58,
-        55.61
+        55.61,
+        55.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "ts": "2026-12-15T02:04:25Z"
+      "ts": "2026-12-15T02:20:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45560,
+    "last": 45588,
     "high_24h": 47656,
     "low_24h": 45101,
-    "chg_pct": -3.8
+    "chg_pct": -4.27
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.94,
-    "WTI": 77.32,
+    "DXY": 105.95,
+    "WTI": 77.4,
     "VIX": 24.61,
-    "asof": "2026-12-15T02:15:11Z"
+    "asof": "2026-12-15T02:30:12Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T02:15:11Z",
+  "board_asof": "2026-12-15T02:30:12Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
