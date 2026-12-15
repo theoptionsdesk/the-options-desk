@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:31:31Z",
+  "generated_at": "2026-12-15T11:46:40Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45358,
-      "chg_pct": -3.27,
+      "last": 45366,
+      "chg_pct": -3.08,
       "history": [
-        45589,
         45439,
         45283,
         45388,
@@ -89,16 +88,16 @@
         45288,
         45380,
         45314,
-        45358
+        45358,
+        45366
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1384.28,
-      "chg_pct": -4.92,
+      "last": 1386.34,
+      "chg_pct": -4.52,
       "history": [
-        1391.36,
         1386.32,
         1382.98,
         1383.72,
@@ -137,16 +136,16 @@
         1384.92,
         1385.98,
         1384.75,
-        1384.28
+        1384.28,
+        1386.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.73,
-      "chg_pct": -2.78,
+      "last": 55.78,
+      "chg_pct": -2.46,
       "history": [
-        55.56,
         55.43,
         55.39,
         55.42,
@@ -185,7 +184,8 @@
         55.71,
         55.78,
         55.72,
-        55.73
+        55.73,
+        55.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1009,11 +1009,25 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T11:39:06Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "summary": "",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
       "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "ts": "2026-12-15T11:20:30Z"
+      "ts": "2026-12-15T11:35:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "summary": "The company\u2019s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
+      "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T11:30:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1049,20 +1063,6 @@
       "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
       "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T09:48:27Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
-      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T07:49:13Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T05:43:28Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45358,
+    "last": 45371,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -3.24
+    "chg_pct": -3.08
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.98,
-    "WTI": 76.99,
-    "VIX": 24.07,
-    "asof": "2026-12-15T11:31:31Z"
+    "DXY": 106.02,
+    "WTI": 76.94,
+    "VIX": 23.99,
+    "asof": "2026-12-15T11:46:40Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T11:31:31Z",
+  "board_asof": "2026-12-15T11:46:40Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
