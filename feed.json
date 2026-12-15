@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:58:30Z",
+  "generated_at": "2026-12-15T22:13:30Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45220,
-      "chg_pct": -2.56,
+      "last": 45141,
+      "chg_pct": -2.67,
       "history": [
-        44821,
         44845,
         44951,
         45032,
@@ -89,16 +88,16 @@
         45337,
         45260,
         45190,
-        45220
+        45220,
+        45141
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1400.93,
-      "chg_pct": -1.63,
+      "last": 1398.69,
+      "chg_pct": -1.82,
       "history": [
-        1376.74,
         1380.12,
         1381.08,
         1383.38,
@@ -137,16 +136,16 @@
         1402.2,
         1404.92,
         1403.63,
-        1400.93
+        1400.93,
+        1398.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.56,
-      "chg_pct": -1.76,
+      "last": 55.42,
+      "chg_pct": -1.99,
       "history": [
-        55.05,
         55.23,
         55.27,
         55.38,
@@ -185,7 +184,8 @@
         55.77,
         55.87,
         55.68,
-        55.56
+        55.56,
+        55.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "ts": "2026-12-15T22:12:47Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T22:02:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
       "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
       "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-15T21:46:32Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "ts": "2026-12-15T21:23:39Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
@@ -1056,13 +1063,6 @@
       "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
       "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T20:44:48Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price.",
-      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T19:10:43Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45224,
-    "high_24h": 46412,
+    "last": 45121,
+    "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.52
+    "chg_pct": -2.72
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.81,
-    "WTI": 76.05,
+    "DXY": 105.8,
+    "WTI": 76.12,
     "VIX": 25.4,
-    "asof": "2026-12-15T21:58:30Z"
+    "asof": "2026-12-15T22:13:30Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T21:58:30Z",
+  "board_asof": "2026-12-15T22:13:30Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
