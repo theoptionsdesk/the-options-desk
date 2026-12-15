@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:13:30Z",
+  "generated_at": "2026-12-15T22:28:41Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45141,
-      "chg_pct": -2.67,
+      "last": 45289,
+      "chg_pct": -2.11,
       "history": [
-        44845,
         44951,
         45032,
         45029,
@@ -89,16 +88,16 @@
         45260,
         45190,
         45220,
-        45141
+        45141,
+        45289
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1398.69,
-      "chg_pct": -1.82,
+      "last": 1404.52,
+      "chg_pct": -1.05,
       "history": [
-        1380.12,
         1381.08,
         1383.38,
         1384.29,
@@ -137,16 +136,16 @@
         1404.92,
         1403.63,
         1400.93,
-        1398.69
+        1398.69,
+        1404.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.42,
-      "chg_pct": -1.99,
+      "last": 55.69,
+      "chg_pct": -0.95,
       "history": [
-        55.23,
         55.27,
         55.38,
         55.32,
@@ -185,7 +184,8 @@
         55.87,
         55.68,
         55.56,
-        55.42
+        55.42,
+        55.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+      "ts": "2026-12-15T22:25:03Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "ts": "2026-12-15T22:17:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
       "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
       "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
@@ -1030,25 +1044,11 @@
       "ts": "2026-12-15T21:55:43Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-      "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
-      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-      "ts": "2026-12-15T21:48:51Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
       "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
       "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T21:47:40Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-      "summary": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
-      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-      "ts": "2026-12-15T21:46:32Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45121,
+    "last": 45306,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.72
+    "chg_pct": -2.11
   },
   "macro": {
     "10Y": 4.84,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T22:13:30Z",
+  "board_asof": "2026-12-15T22:28:41Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
