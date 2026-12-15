@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:15:48Z",
+  "generated_at": "2026-12-15T07:30:51Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44231,
-      "chg_pct": -6.91,
+      "last": 44152,
+      "chg_pct": -6.63,
       "history": [
-        46405,
         46383,
         46383,
         46270,
@@ -89,16 +88,16 @@
         44072,
         43869,
         43691,
-        44231
+        44231,
+        44152
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1366.39,
-      "chg_pct": -8.06,
+      "last": 1366.55,
+      "chg_pct": -7.61,
       "history": [
-        1424.05,
         1424.64,
         1424.64,
         1419.51,
@@ -137,16 +136,16 @@
         1369.3,
         1359.7,
         1356.39,
-        1366.39
+        1366.39,
+        1366.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.35,
-      "chg_pct": -4.66,
+      "last": 55.17,
+      "chg_pct": -4.36,
       "history": [
-        56.56,
         56.56,
         56.55,
         56.23,
@@ -185,7 +184,8 @@
         54.98,
         54.9,
         54.78,
-        55.35
+        55.35,
+        55.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Treasury yields steady as traders brace for wholesale inflation data",
+      "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
+      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "ts": "2026-12-15T07:26:04Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1042,13 +1049,6 @@
       "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
       "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
       "ts": "2026-12-15T05:03:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "ts": "2026-12-15T04:43:03Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44197,
+    "last": 44102,
     "high_24h": 47354,
     "low_24h": 43666,
-    "chg_pct": -7.0
+    "chg_pct": -6.67
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 106.04,
-    "WTI": 77.7,
+    "DXY": 106.0,
+    "WTI": 77.74,
     "VIX": 24.61,
-    "asof": "2026-12-15T07:15:48Z"
+    "asof": "2026-12-15T07:30:51Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T07:15:48Z",
+  "board_asof": "2026-12-15T07:30:51Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
