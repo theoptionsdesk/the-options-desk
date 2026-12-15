@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:59:58Z",
+  "generated_at": "2026-12-15T00:15:11Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45721,
-      "chg_pct": -4.0,
+      "last": 45775,
+      "chg_pct": -4.1,
       "history": [
-        46825,
         46518,
         46797,
         46676,
@@ -89,16 +88,16 @@
         45372,
         45567,
         45684,
-        45721
+        45721,
+        45775
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1384.1,
-      "chg_pct": -5.85,
+      "last": 1387.7,
+      "chg_pct": -5.77,
       "history": [
-        1449.11,
         1437.98,
         1447.64,
         1444.3,
@@ -137,16 +136,16 @@
         1377.55,
         1381.36,
         1383.34,
-        1384.1
+        1384.1,
+        1387.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.82,
-      "chg_pct": -2.87,
+      "last": 55.86,
+      "chg_pct": -2.89,
       "history": [
-        57.2,
         56.67,
         57.17,
         56.92,
@@ -185,7 +184,8 @@
         55.29,
         55.46,
         55.66,
-        55.82
+        55.82,
+        55.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1023,6 +1023,13 @@
       "ts": "2026-12-14T23:41:35Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
+      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "ts": "2026-12-14T23:41:07Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as \u201cpotential risks to physical security.\u201d",
@@ -1042,13 +1049,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T22:52:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Judge dismisses criminal leak case against James Comey",
-      "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "ts": "2026-12-14T22:42:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45721,
-    "high_24h": 47976,
-    "low_24h": 45141,
-    "chg_pct": -4.0
+    "last": 45755,
+    "high_24h": 47842,
+    "low_24h": 45101,
+    "chg_pct": -4.1
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.93,
-    "WTI": 77.27,
+    "WTI": 77.2,
     "VIX": 24.61,
-    "asof": "2026-12-14T23:59:58Z"
+    "asof": "2026-12-15T00:15:11Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T23:59:58Z",
+  "board_asof": "2026-12-15T00:15:11Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
