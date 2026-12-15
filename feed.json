@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:30:58Z",
+  "generated_at": "2026-12-15T08:45:57Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43908,
-      "chg_pct": -6.71,
+      "last": 44308,
+      "chg_pct": -5.63,
       "history": [
-        45158,
         45372,
         45567,
         45684,
@@ -89,16 +88,16 @@
         44340,
         44129,
         44057,
-        43908
+        43908,
+        44308
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1355.74,
-      "chg_pct": -8.21,
+      "last": 1363.62,
+      "chg_pct": -7.44,
       "history": [
-        1371.35,
         1377.55,
         1381.36,
         1383.34,
@@ -137,16 +136,16 @@
         1369.67,
         1365.59,
         1364.42,
-        1355.74
+        1355.74,
+        1363.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.93,
-      "chg_pct": -4.46,
+      "last": 55.07,
+      "chg_pct": -3.95,
       "history": [
-        54.95,
         55.29,
         55.46,
         55.66,
@@ -185,7 +184,8 @@
         55.17,
         55.08,
         55.07,
-        54.93
+        54.93,
+        55.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.9,
+        701.93,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.04,
+        636.05,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.51,
+        636.52,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.28,
+        635.27,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.08,
+        659.06,
         659.14
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "ts": "2026-12-15T08:33:48Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-15T05:34:32Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-      "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
-      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-      "ts": "2026-12-15T05:03:54Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "US states sue to block CFTC\u2019s new prediction market rule",
       "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43910,
+    "last": 44341,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -6.72
+    "chg_pct": -5.55
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.93,
-    "WTI": 77.63,
-    "VIX": 23.71,
-    "asof": "2026-12-15T08:30:58Z"
+    "DXY": 105.94,
+    "WTI": 77.39,
+    "VIX": 23.68,
+    "asof": "2026-12-15T08:45:57Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T08:30:58Z",
+  "board_asof": "2026-12-15T08:45:57Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
