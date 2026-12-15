@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:16:22Z",
+  "generated_at": "2026-12-15T10:31:25Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45042,
-      "chg_pct": -3.92,
+      "last": 45206,
+      "chg_pct": -3.45,
       "history": [
-        45670,
         45595,
         45586,
         45588,
@@ -89,16 +88,16 @@
         44629,
         44699,
         44886,
-        45042
+        45042,
+        45206
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1378.53,
-      "chg_pct": -5.51,
+      "last": 1383.4,
+      "chg_pct": -4.9,
       "history": [
-        1389.32,
         1389.61,
         1390.49,
         1390.3,
@@ -137,16 +136,16 @@
         1372.09,
         1368.7,
         1373.16,
-        1378.53
+        1378.53,
+        1383.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.45,
-      "chg_pct": -3.33,
+      "last": 55.55,
+      "chg_pct": -2.92,
       "history": [
-        55.8,
         55.7,
         55.62,
         55.48,
@@ -185,7 +184,8 @@
         55.68,
         55.57,
         55.51,
-        55.45
+        55.45,
+        55.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Read the email threatening to end the Lakers' TV deal",
+      "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+      "ts": "2026-12-15T10:29:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
       "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
       "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
@@ -1035,13 +1042,6 @@
       "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
       "ts": "2026-12-15T09:10:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-      "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-      "ts": "2026-12-15T08:58:13Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45042,
+    "last": 45206,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -3.93
+    "chg_pct": -3.43
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.96,
-    "WTI": 76.9,
-    "VIX": 23.6,
-    "asof": "2026-12-15T10:16:22Z"
+    "WTI": 76.69,
+    "VIX": 23.94,
+    "asof": "2026-12-15T10:31:25Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T10:16:22Z",
+  "board_asof": "2026-12-15T10:31:25Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
