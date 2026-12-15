@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:11:52Z",
+  "generated_at": "2026-12-15T14:21:59Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45622,
-      "chg_pct": -2.71,
+      "last": 45299,
+      "chg_pct": -3.25,
       "history": [
-        44559,
         44398,
         44397,
         44321,
@@ -89,16 +88,16 @@
         45712,
         45842,
         45780,
-        45622
+        45622,
+        45299
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1394.69,
-      "chg_pct": -4.06,
+      "last": 1390.94,
+      "chg_pct": -4.44,
       "history": [
-        1375.55,
         1372.91,
         1373.75,
         1372.53,
@@ -137,16 +136,16 @@
         1394.33,
         1397.7,
         1397.53,
-        1394.69
+        1394.69,
+        1390.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.09,
-      "chg_pct": -2.61,
+      "last": 56.01,
+      "chg_pct": -2.82,
       "history": [
-        55.15,
         55.05,
         55.04,
         55.04,
@@ -185,7 +184,8 @@
         56.21,
         56.26,
         56.28,
-        56.09
+        56.09,
+        56.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "The economy isn't doing Main Street many favors",
-      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "ts": "2026-12-15T14:11:07Z"
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "ts": "2026-12-15T14:20:51Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-      "summary": "The Trump administration\u2019s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "ts": "2026-12-15T14:07:49Z"
+      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "summary": "The market is coming to its senses on Oracle's strong quarter.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "ts": "2026-12-15T14:20:35Z"
     },
     {
       "tag": "MARKETS",
       "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
       "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
       "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "ts": "2026-12-15T14:07:43Z"
+      "ts": "2026-12-15T14:11:38Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "ts": "2026-12-15T14:06:56Z"
+      "title": "The economy isn't doing Main Street many favors",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "ts": "2026-12-15T14:11:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45691,
+    "last": 45305,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -2.55
+    "chg_pct": -3.26
   },
   "macro": {
     "10Y": 4.87,
     "DXY": 106.0,
-    "WTI": 76.55,
-    "VIX": 23.52,
-    "asof": "2026-12-15T14:11:52Z"
+    "WTI": 76.69,
+    "VIX": 23.63,
+    "asof": "2026-12-15T14:21:59Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,96 +1110,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T14:11:52Z",
+  "board_asof": "2026-12-15T14:21:59Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "8:10 AM CT (premarket)",
+    "asof": "8:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 702.02,
-        "chg_pct": 0.66,
+        "price": 702.67,
+        "chg_pct": 0.76,
         "ref": 697.39,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 637.67,
-        "chg_pct": 0.94,
+        "price": 638.73,
+        "chg_pct": 1.1,
         "ref": 631.76,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 124.0,
-        "chg_pct": 0.36,
+        "price": 124.21,
+        "chg_pct": 0.53,
         "ref": 123.55,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 331.67,
-        "chg_pct": -0.28,
+        "price": 332.0,
+        "chg_pct": -0.18,
         "ref": 332.6,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 435.17,
-        "chg_pct": 1.62,
+        "price": 436.03,
+        "chg_pct": 1.82,
         "ref": 428.23,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 257.42,
-        "chg_pct": 1.64,
+        "price": 258.12,
+        "chg_pct": 1.92,
         "ref": 253.26,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 671.15,
-        "chg_pct": 1.83,
+        "price": 673.0,
+        "chg_pct": 2.12,
         "ref": 659.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 268.68,
-        "chg_pct": 0.78,
+        "price": 268.88,
+        "chg_pct": 0.86,
         "ref": 266.6,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 353.74,
-        "chg_pct": 1.62,
+        "price": 354.27,
+        "chg_pct": 1.77,
         "ref": 348.11,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 372.24,
-        "chg_pct": 2.7,
+        "price": 373.95,
+        "chg_pct": 3.18,
         "ref": 362.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 418.15,
-        "chg_pct": 0.82,
+        "price": 419.0,
+        "chg_pct": 1.03,
         "ref": 414.73,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 711.64,
-          "dist": 9.62
+          "dist": 8.97
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 704.37,
-          "dist": 2.35
+          "dist": 1.7
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 700.29,
-          "dist": -1.73
+          "dist": -2.38
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 697.39,
-          "dist": -4.63
+          "dist": -5.28
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 697.35,
-          "dist": -4.67
+          "dist": -5.32
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 650.15,
-          "dist": 12.48
+          "dist": 11.42
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 640.03,
-          "dist": 2.36
+          "dist": 1.3
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 631.76,
-          "dist": -5.91
+          "dist": -6.97
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.76,
-          "dist": -5.91
+          "dist": -6.97
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 631.33,
-          "dist": -6.34
+          "dist": -7.4
         }
       ]
     },
@@ -1340,15 +1340,15 @@
   "desk_notes": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "8:10 AM CT",
+    "asof": "8:20 AM CT",
     "notes": [
       {
-        "t": "8:10 AM CT",
+        "t": "8:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 702.02 (+0.66%), QQQ 637.67 (+0.94%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +2.70%, META +1.83%; down most AAPL -0.28%."
+        "text": "Premarket: SPY 702.67 (+0.76%), QQQ 638.73 (+1.10%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +3.18%, META +2.12%; down most AAPL -0.18%."
       }
     ]
   },
