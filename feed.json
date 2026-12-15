@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:16:35Z",
+  "generated_at": "2026-12-15T12:31:36Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45458,
-      "chg_pct": -2.83,
+      "last": 45525,
+      "chg_pct": -2.82,
       "history": [
-        45388,
         45315,
         45179,
         45179,
@@ -89,16 +88,16 @@
         45358,
         45366,
         45321,
-        45458
+        45458,
+        45525
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1389.88,
-      "chg_pct": -4.12,
+      "last": 1391.93,
+      "chg_pct": -4.1,
       "history": [
-        1383.72,
         1383.05,
         1380.17,
         1380.17,
@@ -137,16 +136,16 @@
         1384.28,
         1386.34,
         1386.05,
-        1389.88
+        1389.88,
+        1391.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.82,
-      "chg_pct": -2.2,
+      "last": 55.91,
+      "chg_pct": -2.38,
       "history": [
-        55.42,
         55.4,
         55.31,
         55.31,
@@ -185,7 +184,8 @@
         55.73,
         55.78,
         55.66,
-        55.82
+        55.82,
+        55.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+      "summary": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
+      "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+      "ts": "2026-12-15T12:26:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "summary": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "ts": "2026-12-15T12:24:43Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
       "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
       "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
@@ -1021,13 +1035,6 @@
       "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
       "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
       "ts": "2026-12-15T12:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "ts": "2026-12-15T11:56:54Z"
     },
     {
       "tag": "CRYPTO",
@@ -1042,13 +1049,6 @@
       "summary": "The company\u2019s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
       "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T11:30:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-      "summary": "The Trump administration\u2019s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "ts": "2026-12-15T11:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45463,
+    "last": 45513,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -2.74
+    "chg_pct": -2.82
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 106.09,
-    "WTI": 76.88,
-    "VIX": 23.89,
-    "asof": "2026-12-15T12:16:35Z"
+    "DXY": 106.1,
+    "WTI": 77.04,
+    "VIX": 23.84,
+    "asof": "2026-12-15T12:31:36Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T12:16:35Z",
+  "board_asof": "2026-12-15T12:31:36Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
