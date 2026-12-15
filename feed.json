@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:43:27Z",
+  "generated_at": "2026-12-15T21:58:30Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45190,
-      "chg_pct": -2.46,
+      "last": 45220,
+      "chg_pct": -2.56,
       "history": [
-        44877,
         44821,
         44845,
         44951,
@@ -89,16 +88,16 @@
         45348,
         45337,
         45260,
-        45190
+        45190,
+        45220
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1403.63,
-      "chg_pct": -1.38,
+      "last": 1400.93,
+      "chg_pct": -1.63,
       "history": [
-        1380.89,
         1376.74,
         1380.12,
         1381.08,
@@ -137,16 +136,16 @@
         1402.58,
         1402.2,
         1404.92,
-        1403.63
+        1403.63,
+        1400.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.68,
-      "chg_pct": -1.27,
+      "last": 55.56,
+      "chg_pct": -1.76,
       "history": [
-        55.25,
         55.05,
         55.23,
         55.27,
@@ -185,7 +184,8 @@
         55.81,
         55.77,
         55.87,
-        55.68
+        55.68,
+        55.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,34 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "ts": "2026-12-15T21:55:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+      "ts": "2026-12-15T21:48:51Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T21:47:40Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+      "summary": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
+      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+      "ts": "2026-12-15T21:46:32Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
       "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
       "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
@@ -1023,13 +1051,6 @@
       "ts": "2026-12-15T21:10:26Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-      "ts": "2026-12-15T20:49:39Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Bank of England lays out final terms for sterling stablecoins",
       "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves.",
@@ -1037,32 +1058,11 @@
       "ts": "2026-12-15T20:44:48Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "ts": "2026-12-15T20:34:26Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-      "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
-      "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-      "ts": "2026-12-15T20:28:45Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price.",
       "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T19:10:43Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-      "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi\u2019s competitive advantages as a bank.",
-      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T18:19:39Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45199,
+    "last": 45224,
     "high_24h": 46412,
     "low_24h": 43666,
-    "chg_pct": -2.48
+    "chg_pct": -2.52
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.76,
-    "WTI": 76.04,
+    "DXY": 105.81,
+    "WTI": 76.05,
     "VIX": 25.4,
-    "asof": "2026-12-15T21:43:27Z"
+    "asof": "2026-12-15T21:58:30Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T21:43:27Z",
+  "board_asof": "2026-12-15T21:58:30Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
