@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:16:28Z",
+  "generated_at": "2026-12-15T11:23:01Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45380,
-      "chg_pct": -3.17,
+      "last": 45314,
+      "chg_pct": -3.25,
       "history": [
-        45543,
         45550,
         45589,
         45439,
@@ -89,16 +88,16 @@
         45206,
         45339,
         45288,
-        45380
+        45380,
+        45314
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1385.98,
-      "chg_pct": -4.67,
+      "last": 1384.75,
+      "chg_pct": -4.79,
       "history": [
-        1389.04,
         1389.95,
         1391.36,
         1386.32,
@@ -137,16 +136,16 @@
         1383.4,
         1386.58,
         1384.92,
-        1385.98
+        1385.98,
+        1384.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.78,
-      "chg_pct": -2.51,
+      "last": 55.72,
+      "chg_pct": -2.53,
       "history": [
-        55.58,
         55.61,
         55.56,
         55.43,
@@ -185,7 +184,8 @@
         55.55,
         55.66,
         55.71,
-        55.78
+        55.78,
+        55.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "ts": "2026-12-15T11:20:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
       "summary": "The Trump administration\u2019s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
       "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
@@ -1035,13 +1042,6 @@
       "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
       "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
       "ts": "2026-12-15T10:15:42Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "summary": "CNBC reviewed six oil companies\u2019 replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
-      "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "ts": "2026-12-15T10:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45379,
+    "last": 45334,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -3.17
+    "chg_pct": -3.19
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.97,
-    "WTI": 76.79,
-    "VIX": 23.9,
-    "asof": "2026-12-15T11:16:28Z"
+    "WTI": 76.93,
+    "VIX": 23.86,
+    "asof": "2026-12-15T11:23:01Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T11:16:28Z",
+  "board_asof": "2026-12-15T11:23:01Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
