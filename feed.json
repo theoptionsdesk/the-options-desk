@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:01:51Z",
+  "generated_at": "2026-12-15T14:11:52Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45780,
-      "chg_pct": -2.27,
+      "last": 45622,
+      "chg_pct": -2.71,
       "history": [
-        44746,
         44559,
         44398,
         44397,
@@ -89,16 +88,16 @@
         45805,
         45712,
         45842,
-        45780
+        45780,
+        45622
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1397.53,
-      "chg_pct": -3.72,
+      "last": 1394.69,
+      "chg_pct": -4.06,
       "history": [
-        1381.03,
         1375.55,
         1372.91,
         1373.75,
@@ -137,16 +136,16 @@
         1402.69,
         1394.33,
         1397.7,
-        1397.53
+        1397.53,
+        1394.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.28,
-      "chg_pct": -2.22,
+      "last": 56.09,
+      "chg_pct": -2.61,
       "history": [
-        55.36,
         55.15,
         55.05,
         55.04,
@@ -185,7 +184,8 @@
         56.34,
         56.21,
         56.26,
-        56.28
+        56.28,
+        56.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,24 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Principal says core systems restored after outage",
-      "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
-      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "ts": "2026-12-15T13:59:44Z"
+      "title": "The economy isn't doing Main Street many favors",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "ts": "2026-12-15T14:11:07Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-      "summary": "The market is coming to its senses on Oracle's strong quarter.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "ts": "2026-12-15T13:51:08Z"
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "summary": "The Trump administration\u2019s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "ts": "2026-12-15T14:07:49Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "ts": "2026-12-15T14:07:43Z"
     },
     {
       "tag": "MARKETS",
       "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
       "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "ts": "2026-12-15T13:50:28Z"
+      "ts": "2026-12-15T14:06:56Z"
     },
     {
       "tag": "CRYPTO",
@@ -1035,13 +1042,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T13:46:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-      "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
-      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "ts": "2026-12-15T13:46:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45788,
+    "last": 45691,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -2.29
+    "chg_pct": -2.55
   },
   "macro": {
     "10Y": 4.87,
-    "DXY": 106.02,
-    "WTI": 76.91,
-    "VIX": 23.54,
-    "asof": "2026-12-15T14:01:51Z"
+    "DXY": 106.0,
+    "WTI": 76.55,
+    "VIX": 23.52,
+    "asof": "2026-12-15T14:11:52Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,11 +1110,11 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T14:01:51Z",
+  "board_asof": "2026-12-15T14:11:52Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "8:00 AM CT (premarket)",
+    "asof": "8:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
@@ -1126,55 +1126,55 @@
       },
       {
         "sym": "QQQ",
-        "price": 637.96,
-        "chg_pct": 0.98,
+        "price": 637.67,
+        "chg_pct": 0.94,
         "ref": 631.76,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 124.05,
-        "chg_pct": 0.4,
+        "price": 124.0,
+        "chg_pct": 0.36,
         "ref": 123.55,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 331.59,
-        "chg_pct": -0.3,
+        "price": 331.67,
+        "chg_pct": -0.28,
         "ref": 332.6,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 434.8,
-        "chg_pct": 1.53,
+        "price": 435.17,
+        "chg_pct": 1.62,
         "ref": 428.23,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 258.0,
-        "chg_pct": 1.87,
+        "price": 257.42,
+        "chg_pct": 1.64,
         "ref": 253.26,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 672.7,
-        "chg_pct": 2.07,
+        "price": 671.15,
+        "chg_pct": 1.83,
         "ref": 659.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 268.67,
+        "price": 268.68,
         "chg_pct": 0.78,
         "ref": 266.6,
         "ref_name": "prior close",
@@ -1182,24 +1182,24 @@
       },
       {
         "sym": "AVGO",
-        "price": 355.0,
-        "chg_pct": 1.98,
+        "price": 353.74,
+        "chg_pct": 1.62,
         "ref": 348.11,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 372.34,
-        "chg_pct": 2.73,
+        "price": 372.24,
+        "chg_pct": 2.7,
         "ref": 362.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 418.34,
-        "chg_pct": 0.87,
+        "price": 418.15,
+        "chg_pct": 0.82,
         "ref": 414.73,
         "ref_name": "prior close",
         "state": "above"
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 650.15,
-          "dist": 12.19
+          "dist": 12.48
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 640.03,
-          "dist": 2.07
+          "dist": 2.36
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 631.76,
-          "dist": -6.2
+          "dist": -5.91
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 631.76,
-          "dist": -6.2
+          "dist": -5.91
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 631.33,
-          "dist": -6.63
+          "dist": -6.34
         }
       ]
     },
@@ -1340,15 +1340,15 @@
   "desk_notes": {
     "date": "2026-12-15",
     "phase": "premarket",
-    "asof": "8:00 AM CT",
+    "asof": "8:10 AM CT",
     "notes": [
       {
-        "t": "8:00 AM CT",
+        "t": "8:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 702.02 (+0.66%), QQQ 637.96 (+0.98%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +2.73%, META +2.07%; down most AAPL -0.30%."
+        "text": "Premarket: SPY 702.02 (+0.66%), QQQ 637.67 (+0.94%) vs yesterday's close. Range so far: SPY 700.29-704.37, QQQ 631.33-640.03. Leaders: 8 of 9 green; up most TSLA +2.70%, META +1.83%; down most AAPL -0.28%."
       }
     ]
   },
