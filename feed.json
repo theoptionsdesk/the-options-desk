@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:30:01Z",
+  "generated_at": "2026-12-15T00:45:02Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45700,
-      "chg_pct": -4.57,
+      "last": 45722,
+      "chg_pct": -4.14,
       "history": [
-        46797,
         46676,
         46720,
         46648,
@@ -89,16 +88,16 @@
         45684,
         45721,
         45775,
-        45700
+        45700,
+        45722
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1384.98,
-      "chg_pct": -6.46,
+      "last": 1389.26,
+      "chg_pct": -5.83,
       "history": [
-        1447.64,
         1444.3,
         1444.21,
         1441.51,
@@ -137,16 +136,16 @@
         1383.34,
         1384.1,
         1387.7,
-        1384.98
+        1384.98,
+        1389.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.64,
-      "chg_pct": -3.82,
+      "last": 55.77,
+      "chg_pct": -3.09,
       "history": [
-        57.17,
         56.92,
         56.96,
         56.78,
@@ -185,7 +184,8 @@
         55.66,
         55.82,
         55.86,
-        55.64
+        55.64,
+        55.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "summary": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
+      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "ts": "2026-12-15T00:30:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
       "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
@@ -1021,13 +1028,6 @@
       "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
       "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
       "ts": "2026-12-14T23:41:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-      "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
-      "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-      "ts": "2026-12-14T23:41:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45657,
+    "last": 45761,
     "high_24h": 47842,
     "low_24h": 45101,
-    "chg_pct": -4.7
+    "chg_pct": -4.05
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.93,
-    "WTI": 77.33,
+    "WTI": 77.48,
     "VIX": 24.61,
-    "asof": "2026-12-15T00:30:01Z"
+    "asof": "2026-12-15T00:45:02Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T00:30:01Z",
+  "board_asof": "2026-12-15T00:45:02Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
