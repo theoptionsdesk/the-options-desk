@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:45:21Z",
+  "generated_at": "2026-12-15T03:45:35Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -50,7 +50,6 @@
       "last": 45179,
       "chg_pct": -4.66,
       "history": [
-        46631,
         46677,
         46721,
         46771,
@@ -89,6 +88,7 @@
         45283,
         45388,
         45315,
+        45179,
         45179
       ],
       "status": "tracked",
@@ -98,7 +98,6 @@
       "last": 1380.17,
       "chg_pct": -6.14,
       "history": [
-        1444.3,
         1445.32,
         1445.49,
         1447.85,
@@ -137,6 +136,7 @@
         1382.98,
         1383.72,
         1383.05,
+        1380.17,
         1380.17
       ],
       "status": "tracked",
@@ -146,7 +146,6 @@
       "last": 55.31,
       "chg_pct": -3.88,
       "history": [
-        56.95,
         57.02,
         57.05,
         57.0,
@@ -185,6 +184,7 @@
         55.39,
         55.42,
         55.4,
+        55.31,
         55.31
       ],
       "status": "tracked",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45170,
+    "last": 45179,
     "high_24h": 47608,
     "low_24h": 45101,
-    "chg_pct": -4.71
+    "chg_pct": -4.66
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.94,
-    "WTI": 77.35,
+    "WTI": 77.34,
     "VIX": 24.61,
-    "asof": "2026-12-15T03:45:21Z"
+    "asof": "2026-12-15T03:45:35Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T03:45:21Z",
+  "board_asof": "2026-12-15T03:45:35Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
