@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:46:04Z",
+  "generated_at": "2026-12-15T08:01:02Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44340,
-      "chg_pct": -6.31,
+      "last": 44129,
+      "chg_pct": -6.71,
       "history": [
-        46383,
         46270,
         45667,
         45158,
@@ -89,16 +88,16 @@
         43691,
         44231,
         44152,
-        44340
+        44340,
+        44129
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1369.67,
-      "chg_pct": -7.57,
+      "last": 1365.59,
+      "chg_pct": -8.03,
       "history": [
-        1424.64,
         1419.51,
         1387.94,
         1371.35,
@@ -137,16 +136,16 @@
         1356.39,
         1366.39,
         1366.55,
-        1369.67
+        1369.67,
+        1365.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.17,
-      "chg_pct": -4.44,
+      "last": 55.08,
+      "chg_pct": -4.68,
       "history": [
-        56.55,
         56.23,
         55.31,
         54.95,
@@ -185,7 +184,8 @@
         54.78,
         55.35,
         55.17,
-        55.17
+        55.17,
+        55.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T07:49:13Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Treasury yields steady as traders brace for wholesale inflation data",
       "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
@@ -1056,13 +1063,6 @@
       "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
       "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T01:43:07Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as \u201cpotential risks to physical security.\u201d",
-      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T23:39:02Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44341,
+    "last": 44125,
     "high_24h": 47354,
     "low_24h": 43666,
-    "chg_pct": -6.33
+    "chg_pct": -6.71
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 106.0,
+    "DXY": 105.97,
     "WTI": 77.82,
     "VIX": 24.61,
-    "asof": "2026-12-15T07:46:04Z"
+    "asof": "2026-12-15T08:01:02Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T07:46:04Z",
+  "board_asof": "2026-12-15T08:01:02Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
