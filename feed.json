@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:28:24Z",
+  "generated_at": "2026-12-15T21:43:27Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45260,
-      "chg_pct": -2.3,
+      "last": 45190,
+      "chg_pct": -2.46,
       "history": [
-        45006,
         44877,
         44821,
         44845,
@@ -89,16 +88,16 @@
         45340,
         45348,
         45337,
-        45260
+        45260,
+        45190
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1404.92,
-      "chg_pct": -1.15,
+      "last": 1403.63,
+      "chg_pct": -1.38,
       "history": [
-        1388.58,
         1380.89,
         1376.74,
         1380.12,
@@ -137,16 +136,16 @@
         1404.31,
         1402.58,
         1402.2,
-        1404.92
+        1404.92,
+        1403.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.87,
-      "chg_pct": -0.85,
+      "last": 55.68,
+      "chg_pct": -1.27,
       "history": [
-        55.69,
         55.25,
         55.05,
         55.23,
@@ -185,7 +184,8 @@
         55.97,
         55.81,
         55.77,
-        55.87
+        55.87,
+        55.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -287,8 +287,8 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 477.59,
-      "chg_pct": -1.59,
+      "last": 477.56,
+      "chg_pct": -1.6,
       "history": [
         479.02,
         478.73,
@@ -329,7 +329,7 @@
         479.0,
         478.44,
         477.55,
-        477.59
+        477.56
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -959,8 +959,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 56.94,
-      "chg_pct": -2.3,
+      "last": 56.96,
+      "chg_pct": -2.26,
       "history": [
         57.36,
         57.28,
@@ -1001,7 +1001,7 @@
         56.92,
         56.97,
         56.94,
-        56.94
+        56.96
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1024,13 +1024,6 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Oracle pops 10% as analysts applaud earnings momentum",
-      "summary": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
-      "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-      "ts": "2026-12-15T21:01:02Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
       "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
       "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
@@ -1049,6 +1042,13 @@
       "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
       "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
       "ts": "2026-12-15T20:34:26Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+      "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
+      "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+      "ts": "2026-12-15T20:28:45Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45257,
+    "last": 45199,
     "high_24h": 46412,
     "low_24h": 43666,
-    "chg_pct": -2.33
+    "chg_pct": -2.48
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.73,
-    "WTI": 75.95,
-    "VIX": 25.41,
-    "asof": "2026-12-15T21:28:24Z"
+    "DXY": 105.76,
+    "WTI": 76.04,
+    "VIX": 25.4,
+    "asof": "2026-12-15T21:43:27Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T21:28:24Z",
+  "board_asof": "2026-12-15T21:43:27Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
