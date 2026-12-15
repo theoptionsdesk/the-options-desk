@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:31:17Z",
+  "generated_at": "2026-12-15T09:46:19Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44629,
-      "chg_pct": -4.73,
+      "last": 44699,
+      "chg_pct": -4.49,
       "history": [
-        45775,
         45700,
         45722,
         45670,
@@ -89,16 +88,16 @@
         44554,
         44661,
         44650,
-        44629
+        44629,
+        44699
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1372.09,
-      "chg_pct": -6.19,
+      "last": 1368.7,
+      "chg_pct": -6.3,
       "history": [
-        1387.7,
         1384.98,
         1389.26,
         1389.32,
@@ -137,16 +136,16 @@
         1367.65,
         1372.53,
         1373.05,
-        1372.09
+        1372.09,
+        1368.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.68,
-      "chg_pct": -2.67,
+      "last": 55.57,
+      "chg_pct": -2.88,
       "history": [
-        55.86,
         55.64,
         55.77,
         55.8,
@@ -185,7 +184,8 @@
         55.42,
         55.73,
         55.73,
-        55.68
+        55.68,
+        55.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
+      "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+      "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+      "ts": "2026-12-15T09:41:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
       "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
@@ -1035,13 +1042,6 @@
       "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
       "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T07:49:13Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Treasury yields steady as traders brace for wholesale inflation data",
-      "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-      "ts": "2026-12-15T07:26:04Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44618,
+    "last": 44707,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -4.79
+    "chg_pct": -4.49
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.99,
-    "WTI": 77.21,
-    "VIX": 23.61,
-    "asof": "2026-12-15T09:31:17Z"
+    "DXY": 106.01,
+    "WTI": 77.14,
+    "VIX": 23.73,
+    "asof": "2026-12-15T09:46:19Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T09:31:17Z",
+  "board_asof": "2026-12-15T09:46:19Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
