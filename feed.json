@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:30:41Z",
+  "generated_at": "2026-12-15T04:45:38Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44764,
-      "chg_pct": -5.26,
+      "last": 44841,
+      "chg_pct": -4.97,
       "history": [
-        46736,
         46807,
         46587,
         46522,
@@ -89,16 +88,16 @@
         45179,
         45140,
         44686,
-        44764
+        44764,
+        44841
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1375.08,
-      "chg_pct": -6.5,
+      "last": 1378.67,
+      "chg_pct": -6.12,
       "history": [
-        1445.75,
         1447.7,
         1442.23,
         1436.04,
@@ -137,16 +136,16 @@
         1380.17,
         1379.42,
         1371.96,
-        1375.08
+        1375.08,
+        1378.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.02,
-      "chg_pct": -4.85,
+      "last": 55.33,
+      "chg_pct": -4.24,
       "history": [
-        56.99,
         57.12,
         56.93,
         56.63,
@@ -185,7 +184,8 @@
         55.31,
         55.22,
         54.91,
-        55.02
+        55.02,
+        55.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "ts": "2026-12-15T04:43:03Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "ts": "2026-12-15T04:29:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -1028,20 +1042,6 @@
       "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
       "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T01:43:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-      "summary": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
-      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-      "ts": "2026-12-15T00:30:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "ts": "2026-12-14T23:51:05Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44750,
+    "last": 44841,
     "high_24h": 47608,
     "low_24h": 45101,
-    "chg_pct": -5.29
+    "chg_pct": -4.96
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.95,
-    "WTI": 77.52,
+    "DXY": 105.96,
+    "WTI": 77.81,
     "VIX": 24.61,
-    "asof": "2026-12-15T04:30:41Z"
+    "asof": "2026-12-15T04:45:38Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T04:30:41Z",
+  "board_asof": "2026-12-15T04:45:38Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
