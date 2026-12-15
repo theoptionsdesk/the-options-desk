@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:46:40Z",
+  "generated_at": "2026-12-15T12:01:35Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45366,
-      "chg_pct": -3.08,
+      "last": 45321,
+      "chg_pct": -3.22,
       "history": [
-        45439,
         45283,
         45388,
         45315,
@@ -89,16 +88,16 @@
         45380,
         45314,
         45358,
-        45366
+        45366,
+        45321
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1386.34,
-      "chg_pct": -4.52,
+      "last": 1386.05,
+      "chg_pct": -4.44,
       "history": [
-        1386.32,
         1382.98,
         1383.72,
         1383.05,
@@ -137,16 +136,16 @@
         1385.98,
         1384.75,
         1384.28,
-        1386.34
+        1386.34,
+        1386.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.78,
-      "chg_pct": -2.46,
+      "last": 55.66,
+      "chg_pct": -2.51,
       "history": [
-        55.43,
         55.39,
         55.42,
         55.4,
@@ -185,7 +184,8 @@
         55.78,
         55.72,
         55.73,
-        55.78
+        55.78,
+        55.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.9,
+        701.93,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.04,
+        636.05,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.51,
+        636.52,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.28,
+        635.27,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.08,
+        659.06,
         659.14
       ],
       "status": "watching",
@@ -1009,18 +1009,25 @@
   },
   "news": [
     {
-      "tag": "CRYPTO",
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T11:39:06Z"
+      "tag": "MARKETS",
+      "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+      "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "ts": "2026-12-15T12:00:01Z"
     },
     {
       "tag": "MARKETS",
       "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
       "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
       "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "ts": "2026-12-15T11:35:01Z"
+      "ts": "2026-12-15T11:56:54Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "summary": "France\u2019s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T11:39:06Z"
     },
     {
       "tag": "CRYPTO",
@@ -1049,13 +1056,6 @@
       "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
       "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
       "ts": "2026-12-15T10:29:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
-      "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-      "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-      "ts": "2026-12-15T10:15:42Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45371,
+    "last": 45318,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -3.08
+    "chg_pct": -3.22
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 106.02,
-    "WTI": 76.94,
-    "VIX": 23.99,
-    "asof": "2026-12-15T11:46:40Z"
+    "DXY": 106.04,
+    "WTI": 77.01,
+    "VIX": 23.92,
+    "asof": "2026-12-15T12:01:35Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T11:46:40Z",
+  "board_asof": "2026-12-15T12:01:35Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
