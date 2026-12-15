@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:01:10Z",
+  "generated_at": "2026-12-15T09:16:02Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44554,
-      "chg_pct": -5.23,
+      "last": 44661,
+      "chg_pct": -4.84,
       "history": [
-        45567,
         45684,
         45721,
         45775,
@@ -89,16 +88,16 @@
         44057,
         43908,
         44308,
-        44554
+        44554,
+        44661
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1367.65,
-      "chg_pct": -6.99,
+      "last": 1372.53,
+      "chg_pct": -6.49,
       "history": [
-        1381.36,
         1383.34,
         1384.1,
         1387.7,
@@ -137,16 +136,16 @@
         1364.42,
         1355.74,
         1363.62,
-        1367.65
+        1367.65,
+        1372.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.42,
-      "chg_pct": -3.29,
+      "last": 55.73,
+      "chg_pct": -2.8,
       "history": [
-        55.46,
         55.66,
         55.82,
         55.86,
@@ -185,7 +184,8 @@
         55.07,
         54.93,
         55.07,
-        55.42
+        55.42,
+        55.73
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "ts": "2026-12-15T09:10:31Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
       "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
       "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-15T05:38:11Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang\u2019s return as CEO.",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "ts": "2026-12-15T05:37:05Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "US states sue to block CFTC\u2019s new prediction market rule",
       "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44554,
+    "last": 44657,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -5.24
+    "chg_pct": -4.93
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.93,
-    "WTI": 77.49,
-    "VIX": 23.64,
-    "asof": "2026-12-15T09:01:10Z"
+    "DXY": 105.97,
+    "WTI": 77.4,
+    "VIX": 23.61,
+    "asof": "2026-12-15T09:16:02Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T09:01:10Z",
+  "board_asof": "2026-12-15T09:16:02Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
