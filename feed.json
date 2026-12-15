@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:45:09Z",
+  "generated_at": "2026-12-15T02:00:12Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45588,
-      "chg_pct": -4.06,
+      "last": 45543,
+      "chg_pct": -3.58,
       "history": [
-        46697,
         46503,
         46494,
         46511,
@@ -89,16 +88,16 @@
         45670,
         45595,
         45586,
-        45588
+        45588,
+        45543
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1390.3,
-      "chg_pct": -5.38,
+      "last": 1389.04,
+      "chg_pct": -4.97,
       "history": [
-        1442.96,
         1435.01,
         1438.49,
         1438.03,
@@ -137,16 +136,16 @@
         1389.32,
         1389.61,
         1390.49,
-        1390.3
+        1390.3,
+        1389.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.48,
-      "chg_pct": -3.43,
+      "last": 55.58,
+      "chg_pct": -2.53,
       "history": [
-        56.88,
         56.62,
         56.71,
         56.64,
@@ -185,7 +184,8 @@
         55.8,
         55.7,
         55.62,
-        55.48
+        55.48,
+        55.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "US states sue to block CFTC\u2019s new prediction market rule",
+      "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T01:43:07Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
       "summary": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
@@ -1056,13 +1063,6 @@
       "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
       "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T22:29:25Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18.",
-      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-14T21:51:41Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45603,
+    "last": 45543,
     "high_24h": 47842,
     "low_24h": 45101,
-    "chg_pct": -4.03
+    "chg_pct": -3.52
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.9,
-    "WTI": 77.45,
+    "DXY": 105.92,
+    "WTI": 77.63,
     "VIX": 24.61,
-    "asof": "2026-12-15T01:45:09Z"
+    "asof": "2026-12-15T02:00:12Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T01:45:09Z",
+  "board_asof": "2026-12-15T02:00:12Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
