@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:13:25Z",
+  "generated_at": "2026-12-15T21:28:24Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45337,
-      "chg_pct": -2.32,
+      "last": 45260,
+      "chg_pct": -2.3,
       "history": [
-        45089,
         45006,
         44877,
         44821,
@@ -89,16 +88,16 @@
         45477,
         45340,
         45348,
-        45337
+        45337,
+        45260
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1402.2,
-      "chg_pct": -1.52,
+      "last": 1404.92,
+      "chg_pct": -1.15,
       "history": [
-        1389.2,
         1388.58,
         1380.89,
         1376.74,
@@ -137,16 +136,16 @@
         1407.28,
         1404.31,
         1402.58,
-        1402.2
+        1402.2,
+        1404.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.77,
-      "chg_pct": -1.13,
+      "last": 55.87,
+      "chg_pct": -0.85,
       "history": [
-        55.84,
         55.69,
         55.25,
         55.05,
@@ -185,14 +184,15 @@
         56.04,
         55.97,
         55.81,
-        55.77
+        55.77,
+        55.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 688.69,
-      "chg_pct": -1.25,
+      "last": 688.57,
+      "chg_pct": -1.27,
       "history": [
         692.83,
         692.05,
@@ -233,7 +233,7 @@
         691.46,
         690.67,
         688.53,
-        688.69
+        688.57
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -335,10 +335,9 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 256.56,
+      "last": 256.57,
       "chg_pct": -1.27,
       "history": [
-        258.69,
         258.7,
         258.62,
         258.79,
@@ -377,14 +376,15 @@
         257.37,
         256.89,
         256.7,
-        256.56
+        256.56,
+        256.57
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 22.33,
-      "chg_pct": 2.29,
+      "last": 22.32,
+      "chg_pct": 2.24,
       "history": [
         22.03,
         22.11,
@@ -424,8 +424,8 @@
         21.91,
         22.01,
         22.07,
-        22.35,
-        22.33
+        22.38,
+        22.32
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "ts": "2026-12-15T21:23:39Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-15T21:10:26Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oracle pops 10% as analysts applaud earnings momentum",
       "summary": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
       "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-15T20:34:26Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-      "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
-      "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
-      "ts": "2026-12-15T20:28:45Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether\u2019s price.",
@@ -1056,13 +1063,6 @@
       "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi\u2019s competitive advantages as a bank.",
       "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T18:19:39Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-      "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T18:03:32Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45337,
+    "last": 45257,
     "high_24h": 46412,
     "low_24h": 43666,
-    "chg_pct": -2.3
+    "chg_pct": -2.33
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.76,
-    "WTI": 75.9,
-    "VIX": 25.31,
-    "asof": "2026-12-15T21:13:25Z"
+    "DXY": 105.73,
+    "WTI": 75.95,
+    "VIX": 25.41,
+    "asof": "2026-12-15T21:28:24Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T21:13:25Z",
+  "board_asof": "2026-12-15T21:28:24Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
