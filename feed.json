@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:00:48Z",
+  "generated_at": "2026-12-15T05:15:41Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44698,
-      "chg_pct": -5.45,
+      "last": 44746,
+      "chg_pct": -5.39,
       "history": [
-        46587,
         46522,
         46564,
         46573,
@@ -89,16 +88,16 @@
         44686,
         44764,
         44841,
-        44698
+        44698,
+        44746
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1378.21,
-      "chg_pct": -6.41,
+      "last": 1381.03,
+      "chg_pct": -6.29,
       "history": [
-        1442.23,
         1436.04,
         1436.44,
         1435.48,
@@ -137,16 +136,16 @@
         1371.96,
         1375.08,
         1378.67,
-        1378.21
+        1378.21,
+        1381.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.38,
-      "chg_pct": -4.39,
+      "last": 55.36,
+      "chg_pct": -4.34,
       "history": [
-        56.93,
         56.63,
         56.51,
         56.49,
@@ -185,7 +184,8 @@
         54.91,
         55.02,
         55.33,
-        55.38
+        55.38,
+        55.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -202,7 +202,7 @@
         701.59,
         700.87,
         701.26,
-        701.93,
+        701.9,
         702.86,
         703.19,
         703.81,
@@ -244,7 +244,7 @@
       "history": [
         637.63,
         636.62,
-        636.05,
+        636.04,
         635.78,
         636.82,
         637.04,
@@ -270,12 +270,12 @@
         637.39,
         637.41,
         637.14,
-        636.52,
+        636.51,
         635.63,
         635.97,
         635.53,
         636.35,
-        635.27,
+        635.28,
         635.71,
         635.52,
         635.57,
@@ -664,7 +664,7 @@
         660.73,
         660.93,
         662.29,
-        659.06,
+        659.08,
         659.14
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "ts": "2026-12-15T05:03:54Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
       "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
       "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
@@ -1028,13 +1035,6 @@
       "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
       "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
       "ts": "2026-12-15T03:30:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Read the email threatening to end the Lakers' TV deal",
-      "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
-      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-      "ts": "2026-12-15T03:17:51Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44690,
+    "last": 44746,
     "high_24h": 47608,
-    "low_24h": 45101,
-    "chg_pct": -5.47
+    "low_24h": 44578,
+    "chg_pct": -5.41
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.96,
-    "WTI": 77.79,
+    "DXY": 105.97,
+    "WTI": 77.92,
     "VIX": 24.61,
-    "asof": "2026-12-15T05:00:48Z"
+    "asof": "2026-12-15T05:15:41Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T05:00:48Z",
+  "board_asof": "2026-12-15T05:15:41Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
