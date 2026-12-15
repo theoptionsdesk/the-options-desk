@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:45:57Z",
+  "generated_at": "2026-12-15T09:01:10Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44308,
-      "chg_pct": -5.63,
+      "last": 44554,
+      "chg_pct": -5.23,
       "history": [
-        45372,
         45567,
         45684,
         45721,
@@ -89,16 +88,16 @@
         44129,
         44057,
         43908,
-        44308
+        44308,
+        44554
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1363.62,
-      "chg_pct": -7.44,
+      "last": 1367.65,
+      "chg_pct": -6.99,
       "history": [
-        1377.55,
         1381.36,
         1383.34,
         1384.1,
@@ -137,16 +136,16 @@
         1365.59,
         1364.42,
         1355.74,
-        1363.62
+        1363.62,
+        1367.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.07,
-      "chg_pct": -3.95,
+      "last": 55.42,
+      "chg_pct": -3.29,
       "history": [
-        55.29,
         55.46,
         55.66,
         55.82,
@@ -185,7 +184,8 @@
         55.08,
         55.07,
         54.93,
-        55.07
+        55.07,
+        55.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+      "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+      "ts": "2026-12-15T08:58:13Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
       "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
       "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-15T05:37:05Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-      "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-      "ts": "2026-12-15T05:34:32Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "US states sue to block CFTC\u2019s new prediction market rule",
       "summary": "A coalition of 24 US states warns the CFTC\u2019s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44341,
+    "last": 44554,
     "high_24h": 47205,
     "low_24h": 43666,
-    "chg_pct": -5.55
+    "chg_pct": -5.24
   },
   "macro": {
     "10Y": 4.86,
-    "DXY": 105.94,
-    "WTI": 77.39,
-    "VIX": 23.68,
-    "asof": "2026-12-15T08:45:57Z"
+    "DXY": 105.93,
+    "WTI": 77.49,
+    "VIX": 23.64,
+    "asof": "2026-12-15T09:01:10Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T08:45:57Z",
+  "board_asof": "2026-12-15T09:01:10Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
