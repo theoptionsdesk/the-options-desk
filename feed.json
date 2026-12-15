@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:44:56Z",
+  "generated_at": "2026-12-14T23:59:58Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45684,
-      "chg_pct": -4.16,
+      "last": 45721,
+      "chg_pct": -4.0,
       "history": [
-        46873,
         46825,
         46518,
         46797,
@@ -89,16 +88,16 @@
         45158,
         45372,
         45567,
-        45684
+        45684,
+        45721
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1383.34,
-      "chg_pct": -5.91,
+      "last": 1384.1,
+      "chg_pct": -5.85,
       "history": [
-        1449.11,
         1449.11,
         1437.98,
         1447.64,
@@ -137,16 +136,16 @@
         1371.35,
         1377.55,
         1381.36,
-        1383.34
+        1383.34,
+        1384.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.66,
-      "chg_pct": -3.04,
+      "last": 55.82,
+      "chg_pct": -2.87,
       "history": [
-        57.2,
         57.2,
         56.67,
         57.17,
@@ -185,7 +184,8 @@
         54.95,
         55.29,
         55.46,
-        55.66
+        55.66,
+        55.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "ts": "2026-12-14T23:51:05Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "ts": "2026-12-14T23:41:35Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as \u201cpotential risks to physical security.\u201d",
@@ -1021,13 +1035,6 @@
       "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
       "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
       "ts": "2026-12-14T23:29:10Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "ts": "2026-12-14T23:28:34Z"
     },
     {
       "tag": "CRYPTO",
@@ -1049,13 +1056,6 @@
       "summary": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
       "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-14T22:29:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "ts": "2026-12-14T22:27:41Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45684,
+    "last": 45721,
     "high_24h": 47976,
     "low_24h": 45141,
-    "chg_pct": -4.16
+    "chg_pct": -4.0
   },
   "macro": {
     "10Y": 4.86,
     "DXY": 105.93,
-    "WTI": 77.26,
+    "WTI": 77.27,
     "VIX": 24.61,
-    "asof": "2026-12-14T23:30:02Z"
+    "asof": "2026-12-14T23:59:58Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-14T23:44:56Z",
+  "board_asof": "2026-12-14T23:59:58Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
