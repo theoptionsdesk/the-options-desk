@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:16:02Z",
+  "generated_at": "2026-12-15T09:16:19Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44661,
-      "chg_pct": -4.84,
+      "last": 44650,
+      "chg_pct": -4.93,
       "history": [
-        45684,
         45721,
         45775,
         45700,
@@ -89,16 +88,16 @@
         43908,
         44308,
         44554,
-        44661
+        44661,
+        44650
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1372.53,
-      "chg_pct": -6.49,
+      "last": 1373.05,
+      "chg_pct": -6.48,
       "history": [
-        1383.34,
         1384.1,
         1387.7,
         1384.98,
@@ -137,16 +136,16 @@
         1355.74,
         1363.62,
         1367.65,
-        1372.53
+        1372.53,
+        1373.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 55.73,
-      "chg_pct": -2.8,
+      "chg_pct": -2.85,
       "history": [
-        55.66,
         55.82,
         55.86,
         55.64,
@@ -185,6 +184,7 @@
         54.93,
         55.07,
         55.42,
+        55.73,
         55.73
       ],
       "status": "tracked",
@@ -1100,9 +1100,9 @@
   "macro": {
     "10Y": 4.86,
     "DXY": 105.97,
-    "WTI": 77.4,
+    "WTI": 77.33,
     "VIX": 23.61,
-    "asof": "2026-12-15T09:16:02Z"
+    "asof": "2026-12-15T09:16:19Z"
   },
   "pulse": null,
   "today_label": "Mon 12/14",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-15T09:16:02Z",
+  "board_asof": "2026-12-15T09:16:19Z",
   "desk_tracker": {
     "date": "2026-12-14",
     "phase": "session",
