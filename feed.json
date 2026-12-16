@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:59:58Z",
+  "generated_at": "2026-12-16T09:14:56Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44232,
-      "chg_pct": -0.73,
+      "last": 44114,
+      "chg_pct": -1.21,
       "history": [
-        44320,
         44181,
         44390,
         44520,
@@ -89,16 +88,16 @@
         44378,
         44493,
         44379,
-        44232
+        44232,
+        44114
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1381.75,
-      "chg_pct": 1.05,
+      "last": 1376.35,
+      "chg_pct": 0.29,
       "history": [
-        1381.86,
         1376.95,
         1384.95,
         1390.55,
@@ -137,16 +136,16 @@
         1387.53,
         1385.53,
         1382.95,
-        1381.75
+        1381.75,
+        1376.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.52,
-      "chg_pct": 0.19,
+      "last": 55.42,
+      "chg_pct": -0.54,
       "history": [
-        54.91,
         54.8,
         55.12,
         55.24,
@@ -185,7 +184,8 @@
         55.61,
         55.71,
         55.63,
-        55.52
+        55.52,
+        55.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44285,
+    "last": 44125,
     "high_24h": 45936,
     "low_24h": 43935,
-    "chg_pct": -0.58
+    "chg_pct": -1.21
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.21,
-    "WTI": 76.55,
-    "VIX": 24.37,
-    "asof": "2026-12-16T08:59:58Z"
+    "DXY": 106.29,
+    "WTI": 76.39,
+    "VIX": 24.43,
+    "asof": "2026-12-16T09:14:56Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T08:59:58Z",
+  "board_asof": "2026-12-16T09:14:56Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
