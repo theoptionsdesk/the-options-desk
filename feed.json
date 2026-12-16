@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:44:08Z",
+  "generated_at": "2026-12-16T02:59:08Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44767,
-      "chg_pct": -1.46,
+      "last": 44802,
+      "chg_pct": -1.04,
       "history": [
-        45321,
         45285,
         45317,
         45486,
@@ -89,16 +88,16 @@
         44582,
         44582,
         44579,
-        44767
+        44767,
+        44802
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1393.31,
-      "chg_pct": 0.5,
+      "last": 1397.03,
+      "chg_pct": 1.05,
       "history": [
-        1402.09,
         1400.45,
         1402.1,
         1407.12,
@@ -137,16 +136,16 @@
         1385.92,
         1385.92,
         1386.27,
-        1393.31
+        1393.31,
+        1397.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.48,
-      "chg_pct": 0.11,
+      "last": 55.53,
+      "chg_pct": 0.25,
       "history": [
-        55.8,
         55.73,
         55.81,
         55.98,
@@ -185,7 +184,8 @@
         55.1,
         55.1,
         55.12,
-        55.48
+        55.48,
+        55.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "ts": "2026-12-16T02:54:29Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
       "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
@@ -1031,17 +1038,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "ts": "2026-12-16T01:14:13Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "ts": "2026-12-15T23:41:39Z"
+      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+      "ts": "2026-12-15T23:30:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44767,
+    "last": 44802,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -1.46
+    "chg_pct": -1.04
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.94,
-    "WTI": 76.37,
+    "DXY": 105.98,
+    "WTI": 76.5,
     "VIX": 25.4,
-    "asof": "2026-12-16T02:44:08Z"
+    "asof": "2026-12-16T02:59:08Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T02:44:08Z",
+  "board_asof": "2026-12-16T02:59:08Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
