@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:45:06Z",
+  "generated_at": "2026-12-16T11:00:17Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43682,
-      "chg_pct": -3.66,
+      "last": 43684,
+      "chg_pct": -3.55,
       "history": [
-        44426,
         44561,
         44582,
         44582,
@@ -89,16 +88,16 @@
         43819,
         44013,
         43795,
-        43682
+        43682,
+        43684
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1365.04,
-      "chg_pct": -1.55,
+      "last": 1366.26,
+      "chg_pct": -1.36,
       "history": [
-        1383.74,
         1388.14,
         1385.92,
         1385.92,
@@ -137,16 +136,16 @@
         1368.38,
         1372.16,
         1368.92,
-        1365.04
+        1365.04,
+        1366.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.16,
-      "chg_pct": -0.91,
+      "last": 55.21,
+      "chg_pct": -0.89,
       "history": [
-        54.92,
         55.1,
         55.1,
         55.1,
@@ -185,7 +184,8 @@
         55.16,
         55.41,
         55.24,
-        55.16
+        55.16,
+        55.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+      "summary": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
+      "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+      "ts": "2026-12-16T10:30:01Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
       "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
@@ -1056,13 +1063,6 @@
       "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
       "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
       "ts": "2026-12-16T07:58:06Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "\u2018Putin wants to make a deal,\u2019 Trump says, but Zelenskyy likely does not",
-      "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-      "ts": "2026-12-16T07:26:47Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43682,
+    "last": 43684,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -3.66
+    "chg_pct": -3.53
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.27,
-    "WTI": 76.75,
-    "VIX": 24.64,
-    "asof": "2026-12-16T10:45:06Z"
+    "DXY": 106.3,
+    "WTI": 76.76,
+    "VIX": 24.68,
+    "asof": "2026-12-16T11:00:17Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T10:45:06Z",
+  "board_asof": "2026-12-16T11:00:17Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
