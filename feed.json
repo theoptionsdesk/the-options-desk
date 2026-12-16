@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:28:51Z",
+  "generated_at": "2026-12-16T01:43:52Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44529,
-      "chg_pct": -2.3,
+      "last": 44426,
+      "chg_pct": -2.55,
       "history": [
-        44890,
         45100,
         45085,
         45620,
@@ -89,16 +88,16 @@
         44520,
         44371,
         44439,
-        44529
+        44529,
+        44426
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1389.03,
-      "chg_pct": -0.08,
+      "last": 1383.74,
+      "chg_pct": -0.47,
       "history": [
-        1388.41,
         1393.48,
         1393.25,
         1416.88,
@@ -137,16 +136,16 @@
         1390.55,
         1386.47,
         1387.02,
-        1389.03
+        1389.03,
+        1383.74
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.09,
-      "chg_pct": -0.93,
+      "last": 54.92,
+      "chg_pct": -1.01,
       "history": [
-        55.44,
         55.49,
         55.44,
         56.38,
@@ -185,7 +184,8 @@
         55.24,
         54.95,
         55.05,
-        55.09
+        55.09,
+        54.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1013,7 +1013,7 @@
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "ts": "2026-12-16T01:27:24Z"
+      "ts": "2026-12-16T01:30:39Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44539,
+    "last": 44491,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.31
+    "chg_pct": -2.54
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.81,
-    "WTI": 76.02,
+    "DXY": 105.84,
+    "WTI": 76.38,
     "VIX": 25.4,
-    "asof": "2026-12-16T01:28:51Z"
+    "asof": "2026-12-16T01:43:52Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T01:28:51Z",
+  "board_asof": "2026-12-16T01:43:52Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
