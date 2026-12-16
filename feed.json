@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:30:20Z",
+  "generated_at": "2026-12-16T12:45:25Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44001,
-      "chg_pct": -3.35,
+      "last": 44191,
+      "chg_pct": -3.5,
       "history": [
-        44771,
         44657,
         44751,
         44782,
@@ -89,16 +88,16 @@
         43904,
         43961,
         44027,
-        44001
+        44001,
+        44191
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1370.33,
-      "chg_pct": -1.55,
+      "last": 1374.04,
+      "chg_pct": -1.91,
       "history": [
-        1398.49,
         1396.82,
         1399.82,
         1400.86,
@@ -137,16 +136,16 @@
         1374.57,
         1375.02,
         1372.63,
-        1370.33
+        1370.33,
+        1374.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.22,
-      "chg_pct": -1.26,
+      "last": 55.37,
+      "chg_pct": -1.78,
       "history": [
-        55.67,
         55.64,
         55.79,
         55.77,
@@ -185,7 +184,8 @@
         55.42,
         55.34,
         55.26,
-        55.22
+        55.22,
+        55.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Four state attorneys general sue leading AI companies over safety concerns",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "ts": "2026-12-16T12:44:33Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
       "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
       "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "ts": "2026-12-16T12:25:32Z"
+      "ts": "2026-12-16T12:42:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
       "ts": "2026-12-16T12:09:42Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The mortgage market is 'frozen,' says MBA economist",
-      "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-      "ts": "2026-12-16T12:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44001,
+    "last": 44204,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -3.41
+    "chg_pct": -3.53
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.4,
-    "WTI": 77.21,
-    "VIX": 24.46,
-    "asof": "2026-12-16T12:30:20Z"
+    "DXY": 106.34,
+    "WTI": 77.31,
+    "VIX": 24.41,
+    "asof": "2026-12-16T12:45:25Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T12:30:20Z",
+  "board_asof": "2026-12-16T12:45:25Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
