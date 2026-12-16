@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:12:15Z",
+  "generated_at": "2026-12-16T22:27:13Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43967,
-      "chg_pct": -2.59,
+      "last": 43985,
+      "chg_pct": -2.85,
       "history": [
-        42829,
         42853,
         42801,
         42774,
@@ -89,16 +88,16 @@
         43863,
         43978,
         43998,
-        43967
+        43967,
+        43985
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1350.29,
-      "chg_pct": -3.47,
+      "last": 1350.99,
+      "chg_pct": -3.8,
       "history": [
-        1314.2,
         1319.99,
         1312.4,
         1315.11,
@@ -137,16 +136,16 @@
         1349.96,
         1351.31,
         1350.71,
-        1350.29
+        1350.29,
+        1350.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.18,
-      "chg_pct": -2.25,
+      "last": 54.23,
+      "chg_pct": -2.64,
       "history": [
-        54.01,
         53.79,
         53.59,
         53.66,
@@ -185,7 +184,8 @@
         53.93,
         54.08,
         54.12,
-        54.18
+        54.18,
+        54.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T22:18:37Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
       "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
@@ -1056,13 +1063,6 @@
       "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
       "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T20:20:56Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini\u2019s shares have fallen nearly 90% this year.",
-      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T18:54:11Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43966,
+    "last": 43980,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -2.59
+    "chg_pct": -2.91
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.58,
+    "DXY": 106.56,
     "WTI": 78.72,
     "VIX": 23.77,
-    "asof": "2026-12-16T22:12:15Z"
+    "asof": "2026-12-16T22:27:13Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T22:12:15Z",
+  "board_asof": "2026-12-16T22:27:13Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
