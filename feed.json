@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:12:08Z",
+  "generated_at": "2026-12-16T21:27:06Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43797,
-      "chg_pct": -3.38,
+      "last": 43863,
+      "chg_pct": -3.1,
       "history": [
-        43346,
         43171,
         43163,
         43087,
@@ -89,16 +88,16 @@
         43821,
         43786,
         43755,
-        43797
+        43797,
+        43863
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1350.77,
-      "chg_pct": -3.67,
+      "last": 1349.96,
+      "chg_pct": -3.93,
       "history": [
-        1337.58,
         1330.56,
         1328.28,
         1322.71,
@@ -137,16 +136,16 @@
         1351.4,
         1351.33,
         1351.34,
-        1350.77
+        1350.77,
+        1349.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 53.85,
-      "chg_pct": -3.44,
+      "last": 53.93,
+      "chg_pct": -3.48,
       "history": [
-        54.41,
         54.24,
         54.41,
         54.17,
@@ -185,14 +184,15 @@
         53.88,
         53.96,
         53.88,
-        53.85
+        53.85,
+        53.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 696.1,
-      "chg_pct": 1.09,
+      "last": 696.15,
+      "chg_pct": 1.1,
       "history": [
         693.99,
         693.86,
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -233,7 +233,7 @@
         696.46,
         697.66,
         696.09,
-        696.1
+        696.15
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -287,10 +287,9 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 479.49,
-      "chg_pct": 0.4,
+      "last": 479.43,
+      "chg_pct": 0.39,
       "history": [
-        479.53,
         479.52,
         479.35,
         479.34,
@@ -329,7 +328,8 @@
         479.91,
         479.4,
         480.11,
-        479.49
+        479.42,
+        479.43
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -376,15 +376,15 @@
         258.92,
         258.53,
         258.71,
-        258.47,
+        258.52,
         258.46
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 21.46,
-      "chg_pct": -3.85,
+      "last": 21.49,
+      "chg_pct": -3.72,
       "history": [
         21.55,
         21.63,
@@ -424,8 +424,8 @@
         21.3,
         21.38,
         21.3,
-        21.48,
-        21.46
+        21.49,
+        21.49
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -962,7 +962,6 @@
       "last": 57.19,
       "chg_pct": 0.4,
       "history": [
-        57.04,
         57.05,
         57.05,
         57.04,
@@ -1001,6 +1000,7 @@
         57.17,
         57.15,
         57.16,
+        57.2,
         57.19
       ],
       "status": "watching",
@@ -1008,6 +1008,20 @@
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "ts": "2026-12-16T21:18:51Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
+      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "ts": "2026-12-16T21:15:47Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
@@ -1021,20 +1035,6 @@
       "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
       "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
       "ts": "2026-12-16T21:00:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Options Action: A massive trade just happened in Anthropic",
-      "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "ts": "2026-12-16T20:56:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Apple announces $8.5 billion deal with Micron for memory",
-      "summary": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "ts": "2026-12-16T20:48:55Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43794,
+    "last": 43863,
     "high_24h": 45324,
     "low_24h": 42516,
-    "chg_pct": -3.38
+    "chg_pct": -3.04
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.59,
-    "WTI": 78.85,
-    "VIX": 23.45,
-    "asof": "2026-12-16T21:12:08Z"
+    "WTI": 78.84,
+    "VIX": 23.71,
+    "asof": "2026-12-16T21:27:06Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T21:12:08Z",
+  "board_asof": "2026-12-16T21:27:06Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
