@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:14:18Z",
+  "generated_at": "2026-12-16T04:29:20Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44948,
-      "chg_pct": 0.61,
+      "last": 45034,
+      "chg_pct": 0.63,
       "history": [
-        45564,
         45472,
         45464,
         45359,
@@ -89,16 +88,16 @@
         44657,
         44751,
         44782,
-        44948
+        44948,
+        45034
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1403.85,
-      "chg_pct": 2.36,
+      "last": 1406.91,
+      "chg_pct": 2.33,
       "history": [
-        1409.33,
         1408.14,
         1408.4,
         1406.54,
@@ -137,16 +136,16 @@
         1396.82,
         1399.82,
         1400.86,
-        1403.85
+        1403.85,
+        1406.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.82,
-      "chg_pct": 1.7,
+      "last": 55.92,
+      "chg_pct": 1.63,
       "history": [
-        56.28,
         56.23,
         56.14,
         56.1,
@@ -185,7 +184,8 @@
         55.64,
         55.79,
         55.77,
-        55.82
+        55.82,
+        55.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "ts": "2026-12-16T04:13:32Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
       "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
       "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
@@ -1042,13 +1049,6 @@
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
       "ts": "2026-12-16T01:30:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-      "ts": "2026-12-16T01:16:48Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44952,
+    "last": 45034,
     "high_24h": 45936,
     "low_24h": 43666,
     "chg_pct": 0.63
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.98,
-    "WTI": 76.61,
+    "DXY": 105.99,
+    "WTI": 76.66,
     "VIX": 25.4,
-    "asof": "2026-12-16T04:14:18Z"
+    "asof": "2026-12-16T04:29:20Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T04:14:18Z",
+  "board_asof": "2026-12-16T04:29:20Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
