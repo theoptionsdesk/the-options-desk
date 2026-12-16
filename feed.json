@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:12:23Z",
+  "generated_at": "2026-12-16T23:27:23Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43975,
-      "chg_pct": -2.0,
+      "last": 44090,
+      "chg_pct": -0.82,
       "history": [
-        42776,
         42638,
         42564,
         42762,
@@ -89,16 +88,16 @@
         44127,
         43856,
         43959,
-        43975
+        43975,
+        44090
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1356.0,
-      "chg_pct": -3.04,
+      "last": 1358.14,
+      "chg_pct": -2.03,
       "history": [
-        1316.46,
         1310.83,
         1304.79,
         1310.51,
@@ -137,16 +136,16 @@
         1357.28,
         1353.57,
         1355.4,
-        1356.0
+        1356.0,
+        1358.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.37,
-      "chg_pct": -2.26,
+      "last": 54.34,
+      "chg_pct": -1.3,
       "history": [
-        53.59,
         53.42,
         53.42,
         53.63,
@@ -185,7 +184,8 @@
         54.43,
         54.32,
         54.35,
-        54.37
+        54.37,
+        54.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "ts": "2026-12-16T23:11:24Z"
+      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
+      "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "ts": "2026-12-16T23:18:14Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
+      "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "ts": "2026-12-16T23:14:02Z"
     },
     {
       "tag": "MARKETS",
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
       "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "ts": "2026-12-16T23:11:22Z"
+      "ts": "2026-12-16T23:12:09Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "ts": "2026-12-16T23:10:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-      "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-      "ts": "2026-12-16T22:45:46Z"
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "ts": "2026-12-16T23:11:24Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43975,
+    "last": 44090,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -2.0
+    "chg_pct": -0.82
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.59,
-    "WTI": 78.79,
+    "WTI": 78.87,
     "VIX": 23.77,
-    "asof": "2026-12-16T23:12:23Z"
+    "asof": "2026-12-16T23:27:23Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T23:12:23Z",
+  "board_asof": "2026-12-16T23:27:23Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
