@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:28:44Z",
+  "generated_at": "2026-12-16T00:43:45Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44390,
-      "chg_pct": -2.81,
+      "last": 44520,
+      "chg_pct": -2.58,
       "history": [
-        45001,
         44930,
         44824,
         44874,
@@ -89,16 +88,16 @@
         44300,
         44320,
         44181,
-        44390
+        44390,
+        44520
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1384.95,
-      "chg_pct": -0.03,
+      "last": 1390.55,
+      "chg_pct": 0.12,
       "history": [
-        1385.11,
         1385.28,
         1383.8,
         1387.41,
@@ -137,16 +136,16 @@
         1380.99,
         1381.86,
         1376.95,
-        1384.95
+        1384.95,
+        1390.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.12,
+      "last": 55.24,
       "chg_pct": -0.94,
       "history": [
-        55.47,
         55.46,
         55.34,
         55.4,
@@ -185,7 +184,8 @@
         54.93,
         54.91,
         54.8,
-        55.12
+        55.12,
+        55.24
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "ts": "2026-12-16T00:28:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
       "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
@@ -1017,10 +1024,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "ts": "2026-12-15T23:16:17Z"
+      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+      "ts": "2026-12-15T23:30:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1035,13 +1042,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T22:31:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-      "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
-      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-      "ts": "2026-12-15T22:25:03Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44343,
+    "last": 44537,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.83
+    "chg_pct": -2.67
   },
   "macro": {
     "10Y": 4.84,
     "DXY": 105.81,
-    "WTI": 75.88,
+    "WTI": 75.93,
     "VIX": 25.4,
-    "asof": "2026-12-16T00:28:44Z"
+    "asof": "2026-12-16T00:43:45Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T00:28:44Z",
+  "board_asof": "2026-12-16T00:43:45Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
