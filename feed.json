@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:00:24Z",
+  "generated_at": "2026-12-16T13:10:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44102,
-      "chg_pct": -3.79,
+      "last": 44006,
+      "chg_pct": -3.89,
       "history": [
-        44751,
         44782,
         44948,
         45034,
@@ -89,16 +88,16 @@
         44027,
         44001,
         44191,
-        44102
+        44102,
+        44006
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1375.74,
+      "last": 1374.2,
       "chg_pct": -1.85,
       "history": [
-        1399.82,
         1400.86,
         1403.85,
         1406.91,
@@ -137,16 +136,16 @@
         1372.63,
         1370.33,
         1374.04,
-        1375.74
+        1375.74,
+        1374.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.22,
-      "chg_pct": -2.02,
+      "last": 55.19,
+      "chg_pct": -1.85,
       "history": [
-        55.79,
         55.77,
         55.82,
         55.92,
@@ -185,7 +184,8 @@
         55.26,
         55.22,
         55.37,
-        55.22
+        55.22,
+        55.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T13:05:34Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "ts": "2026-12-16T13:00:01Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
@@ -1030,13 +1044,6 @@
       "ts": "2026-12-16T12:48:14Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "ts": "2026-12-16T12:44:33Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
       "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
       "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T08:43:09Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-      "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday\u2019s NU8 upgrade, which will also halt new deposits into Sapling.",
-      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T08:07:29Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44099,
-    "high_24h": 45936,
+    "last": 43992,
+    "high_24h": 45788,
     "low_24h": 43560,
-    "chg_pct": -3.78
+    "chg_pct": -3.92
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.3,
-    "WTI": 77.46,
-    "VIX": 24.28,
-    "asof": "2026-12-16T13:00:24Z"
+    "DXY": 106.31,
+    "WTI": 77.6,
+    "VIX": 24.3,
+    "asof": "2026-12-16T13:10:24Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,64 +1110,64 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T13:00:24Z",
+  "board_asof": "2026-12-16T13:10:24Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "premarket",
-    "asof": "7:00 AM CT (premarket)",
+    "asof": "7:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 693.43,
-        "chg_pct": 0.71,
+        "price": 693.34,
+        "chg_pct": 0.7,
         "ref": 688.53,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 635.51,
-        "chg_pct": 1.46,
+        "price": 635.75,
+        "chg_pct": 1.5,
         "ref": 626.34,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 121.19,
-        "chg_pct": 1.73,
+        "price": 121.31,
+        "chg_pct": 1.83,
         "ref": 119.13,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 328.96,
-        "chg_pct": 0.41,
+        "price": 328.26,
+        "chg_pct": 0.19,
         "ref": 327.63,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 424.55,
-        "chg_pct": 0.53,
+        "price": 424.05,
+        "chg_pct": 0.41,
         "ref": 422.31,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 251.91,
-        "chg_pct": 0.42,
+        "price": 251.7,
+        "chg_pct": 0.33,
         "ref": 250.86,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 667.2,
-        "chg_pct": 1.43,
+        "price": 667.98,
+        "chg_pct": 1.54,
         "ref": 657.82,
         "ref_name": "prior close",
         "state": "above"
@@ -1182,24 +1182,24 @@
       },
       {
         "sym": "AVGO",
-        "price": 359.0,
-        "chg_pct": 2.61,
+        "price": 360.98,
+        "chg_pct": 3.17,
         "ref": 349.88,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 371.19,
-        "chg_pct": 1.35,
+        "price": 371.36,
+        "chg_pct": 1.4,
         "ref": 366.24,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 423.36,
-        "chg_pct": 3.4,
+        "price": 425.1,
+        "chg_pct": 3.82,
         "ref": 409.45,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 701.89,
-          "dist": 8.46
+          "dist": 8.55
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 694.47,
-          "dist": 1.04
+          "dist": 1.13
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 691.56,
-          "dist": -1.87
+          "dist": -1.78
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 688.53,
-          "dist": -4.9
+          "dist": -4.81
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 688.46,
-          "dist": -4.97
+          "dist": -4.88
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 639.23,
-          "dist": 3.72
+          "dist": 3.48
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 635.96,
-          "dist": 0.45
+          "dist": 0.21
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 626.34,
-          "dist": -9.17
+          "dist": -9.41
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 626.34,
-          "dist": -9.17
+          "dist": -9.41
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 626.06,
-          "dist": -9.45
+          "dist": -9.69
         }
       ]
     },
@@ -1277,15 +1277,15 @@
   "desk_notes": {
     "date": "2026-12-16",
     "phase": "premarket",
-    "asof": "7:00 AM CT",
+    "asof": "7:10 AM CT",
     "notes": [
       {
-        "t": "7:00 AM CT",
+        "t": "7:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 693.43 (+0.71%), QQQ 635.51 (+1.46%) vs yesterday's close. Range so far: SPY 691.56-694.47, QQQ 626.06-635.96. Leaders: 9 of 9 green; up most SMH +3.40%, AVGO +2.61%."
+        "text": "Premarket: SPY 693.34 (+0.70%), QQQ 635.75 (+1.50%) vs yesterday's close. Range so far: SPY 691.56-694.47, QQQ 626.06-635.96. Leaders: 9 of 9 green; up most SMH +3.82%, AVGO +3.17%."
       }
     ]
   },
