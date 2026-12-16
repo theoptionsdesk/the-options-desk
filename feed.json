@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:20:28Z",
+  "generated_at": "2026-12-16T13:21:08Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43899,
-      "chg_pct": -4.16,
+      "last": 43877,
+      "chg_pct": -4.17,
       "history": [
-        44948,
         45034,
         44961,
         44960,
@@ -89,16 +88,16 @@
         44191,
         44102,
         44006,
-        43899
+        43899,
+        43877
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1373.62,
-      "chg_pct": -2.03,
+      "last": 1372.99,
+      "chg_pct": -2.06,
       "history": [
-        1403.85,
         1406.91,
         1405.69,
         1406.95,
@@ -137,16 +136,16 @@
         1374.04,
         1375.74,
         1374.2,
-        1373.62
+        1373.62,
+        1372.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.09,
-      "chg_pct": -2.25,
+      "last": 55.03,
+      "chg_pct": -2.34,
       "history": [
-        55.82,
         55.92,
         55.87,
         55.89,
@@ -185,7 +184,8 @@
         55.37,
         55.22,
         55.19,
-        55.09
+        55.09,
+        55.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43899,
+    "last": 43887,
     "high_24h": 45788,
     "low_24h": 43560,
-    "chg_pct": -4.16
+    "chg_pct": -4.14
   },
   "macro": {
     "10Y": 4.84,
     "DXY": 106.31,
-    "WTI": 77.79,
+    "WTI": 77.86,
     "VIX": 24.23,
-    "asof": "2026-12-16T13:20:28Z"
+    "asof": "2026-12-16T13:21:08Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T13:20:28Z",
+  "board_asof": "2026-12-16T13:21:08Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "premarket",
@@ -1142,16 +1142,16 @@
       },
       {
         "sym": "AAPL",
-        "price": 327.75,
-        "chg_pct": 0.04,
+        "price": 327.95,
+        "chg_pct": 0.1,
         "ref": 327.63,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 423.26,
-        "chg_pct": 0.22,
+        "price": 423.1,
+        "chg_pct": 0.19,
         "ref": 422.31,
         "ref_name": "prior close",
         "state": "above"
