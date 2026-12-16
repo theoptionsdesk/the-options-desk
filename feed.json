@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:14:49Z",
+  "generated_at": "2026-12-16T08:29:51Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44378,
-      "chg_pct": 0.74,
+      "last": 44493,
+      "chg_pct": 1.34,
       "history": [
-        44873,
         44452,
         44300,
         44320,
@@ -89,16 +88,16 @@
         44306,
         44386,
         44513,
-        44378
+        44378,
+        44493
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1387.53,
-      "chg_pct": 1.71,
+      "last": 1385.53,
+      "chg_pct": 2.22,
       "history": [
-        1398.22,
         1386.23,
         1380.99,
         1381.86,
@@ -137,16 +136,16 @@
         1391.74,
         1393.58,
         1394.21,
-        1387.53
+        1387.53,
+        1385.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.61,
-      "chg_pct": 0.95,
+      "last": 55.71,
+      "chg_pct": 1.43,
       "history": [
-        55.61,
         55.06,
         54.93,
         54.91,
@@ -185,7 +184,8 @@
         55.44,
         55.52,
         55.63,
-        55.61
+        55.61,
+        55.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday\u2019s NU8 upgrade, which will also halt new deposits into Sapling.",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T08:07:29Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
       "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
@@ -1056,13 +1063,6 @@
       "summary": "Turkish news agency \u0130hlas Haber Ajans\u0131 listed Sirer\u2019s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
       "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T03:29:45Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T01:55:33Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44369,
+    "last": 44493,
     "high_24h": 45936,
     "low_24h": 43935,
-    "chg_pct": 0.71
+    "chg_pct": 1.34
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.08,
-    "WTI": 76.52,
+    "DXY": 106.13,
+    "WTI": 76.55,
     "VIX": 25.4,
-    "asof": "2026-12-16T08:14:49Z"
+    "asof": "2026-12-16T08:29:51Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T08:14:49Z",
+  "board_asof": "2026-12-16T08:29:51Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
