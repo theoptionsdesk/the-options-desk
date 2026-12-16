@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:44:57Z",
+  "generated_at": "2026-12-16T07:59:53Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44386,
-      "chg_pct": 0.12,
+      "last": 44513,
+      "chg_pct": 0.86,
       "history": [
-        44984,
         45039,
         44873,
         44452,
@@ -89,16 +88,16 @@
         43962,
         44228,
         44306,
-        44386
+        44386,
+        44513
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1393.58,
-      "chg_pct": 1.76,
+      "last": 1394.21,
+      "chg_pct": 2.09,
       "history": [
-        1398.91,
         1401.71,
         1398.22,
         1386.23,
@@ -137,16 +136,16 @@
         1385.17,
         1392.43,
         1391.74,
-        1393.58
+        1393.58,
+        1394.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.52,
-      "chg_pct": 0.63,
+      "last": 55.63,
+      "chg_pct": 1.01,
       "history": [
-        55.56,
         55.72,
         55.61,
         55.06,
@@ -185,7 +184,8 @@
         54.96,
         55.24,
         55.44,
-        55.52
+        55.52,
+        55.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "ts": "2026-12-16T07:58:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
       "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
       "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
@@ -1028,13 +1035,6 @@
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
       "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
       "ts": "2026-12-16T07:25:17Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "ts": "2026-12-16T07:10:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44345,
+    "last": 44504,
     "high_24h": 45936,
     "low_24h": 43793,
-    "chg_pct": -0.06
+    "chg_pct": 0.86
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.05,
-    "WTI": 76.41,
+    "DXY": 106.07,
+    "WTI": 76.51,
     "VIX": 25.4,
-    "asof": "2026-12-16T07:44:57Z"
+    "asof": "2026-12-16T07:59:53Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T07:44:57Z",
+  "board_asof": "2026-12-16T07:59:53Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
