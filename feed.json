@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:29:12Z",
+  "generated_at": "2026-12-16T03:44:23Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44657,
-      "chg_pct": -1.5,
+      "last": 44751,
+      "chg_pct": -0.93,
       "history": [
-        45486,
         45537,
         45661,
         45564,
@@ -89,16 +88,16 @@
         44767,
         44802,
         44771,
-        44657
+        44657,
+        44751
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1396.82,
-      "chg_pct": 0.97,
+      "last": 1399.82,
+      "chg_pct": 1.41,
       "history": [
-        1407.12,
         1409.69,
         1414.99,
         1409.33,
@@ -137,16 +136,16 @@
         1393.31,
         1397.03,
         1398.49,
-        1396.82
+        1396.82,
+        1399.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.64,
-      "chg_pct": 0.41,
+      "last": 55.79,
+      "chg_pct": 0.88,
       "history": [
-        55.98,
         56.09,
         56.37,
         56.28,
@@ -185,7 +184,8 @@
         55.48,
         55.53,
         55.67,
-        55.64
+        55.64,
+        55.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "summary": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "ts": "2026-12-16T03:40:23Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "summary": "Turkish news agency \u0130hlas Haber Ajans\u0131 listed Sirer\u2019s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
+      "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T03:29:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
       "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
       "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-16T01:16:48Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-      "ts": "2026-12-15T23:30:07Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1056,13 +1063,6 @@
       "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T22:02:20Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T21:47:40Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44684,
+    "last": 44746,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -1.5
+    "chg_pct": -0.96
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.96,
-    "WTI": 76.67,
+    "DXY": 106.0,
+    "WTI": 76.68,
     "VIX": 25.4,
-    "asof": "2026-12-16T03:29:12Z"
+    "asof": "2026-12-16T03:44:23Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T03:29:12Z",
+  "board_asof": "2026-12-16T03:44:23Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
