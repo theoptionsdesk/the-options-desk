@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:30:20Z",
+  "generated_at": "2026-12-16T11:45:21Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43935,
-      "chg_pct": -3.14,
+      "last": 43904,
+      "chg_pct": -3.23,
       "history": [
-        44582,
         44579,
         44767,
         44802,
@@ -89,16 +88,16 @@
         43682,
         43684,
         43842,
-        43935
+        43935,
+        43904
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1374.5,
-      "chg_pct": -0.66,
+      "last": 1374.57,
+      "chg_pct": -0.87,
       "history": [
-        1385.92,
         1386.27,
         1393.31,
         1397.03,
@@ -137,16 +136,16 @@
         1365.04,
         1366.26,
         1370.68,
-        1374.5
+        1374.5,
+        1374.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.35,
-      "chg_pct": -0.68,
+      "last": 55.42,
+      "chg_pct": -0.66,
       "history": [
-        55.1,
         55.12,
         55.48,
         55.53,
@@ -185,7 +184,8 @@
         55.16,
         55.21,
         55.35,
-        55.35
+        55.35,
+        55.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+      "ts": "2026-12-16T11:35:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
       "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
       "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
@@ -1035,13 +1042,6 @@
       "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
       "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
       "ts": "2026-12-16T10:21:11Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-      "ts": "2026-12-16T10:12:03Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43935,
+    "last": 43912,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -3.14
+    "chg_pct": -3.08
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.34,
-    "WTI": 76.92,
-    "VIX": 24.65,
-    "asof": "2026-12-16T11:30:20Z"
+    "DXY": 106.33,
+    "WTI": 76.97,
+    "VIX": 24.6,
+    "asof": "2026-12-16T11:45:21Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T11:30:20Z",
+  "board_asof": "2026-12-16T11:45:21Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
