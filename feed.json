@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:27:13Z",
+  "generated_at": "2026-12-16T22:42:14Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43985,
-      "chg_pct": -2.85,
+      "last": 44127,
+      "chg_pct": -1.91,
       "history": [
-        42853,
         42801,
         42774,
         42794,
@@ -89,16 +88,16 @@
         43978,
         43998,
         43967,
-        43985
+        43985,
+        44127
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1350.99,
-      "chg_pct": -3.8,
+      "last": 1357.28,
+      "chg_pct": -2.98,
       "history": [
-        1319.99,
         1312.4,
         1315.11,
         1313.52,
@@ -137,16 +136,16 @@
         1351.31,
         1350.71,
         1350.29,
-        1350.99
+        1350.99,
+        1357.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.23,
-      "chg_pct": -2.64,
+      "last": 54.43,
+      "chg_pct": -2.05,
       "history": [
-        53.79,
         53.59,
         53.66,
         53.62,
@@ -185,7 +184,8 @@
         54.08,
         54.12,
         54.18,
-        54.23
+        54.23,
+        54.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1023,6 +1023,13 @@
       "ts": "2026-12-16T22:11:21Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+      "summary": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
+      "ts": "2026-12-16T22:08:35Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
@@ -1049,13 +1056,6 @@
       "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
       "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T21:19:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-      "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
-      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-      "ts": "2026-12-16T21:18:51Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43980,
+    "last": 44131,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -2.91
+    "chg_pct": -1.9
   },
   "macro": {
     "10Y": 4.89,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T22:27:13Z",
+  "board_asof": "2026-12-16T22:42:14Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
