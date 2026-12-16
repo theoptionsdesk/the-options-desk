@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:00:00Z",
+  "generated_at": "2026-12-16T10:15:03Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43819,
-      "chg_pct": -2.38,
+      "last": 44013,
+      "chg_pct": -2.26,
       "history": [
-        44371,
         44439,
         44529,
         44426,
@@ -89,16 +88,16 @@
         44114,
         43708,
         43770,
-        43819
+        43819,
+        44013
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1368.38,
-      "chg_pct": -0.29,
+      "last": 1372.16,
+      "chg_pct": -0.44,
       "history": [
-        1386.47,
         1387.02,
         1389.03,
         1383.74,
@@ -137,16 +136,16 @@
         1376.35,
         1360.22,
         1363.38,
-        1368.38
+        1368.38,
+        1372.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.16,
-      "chg_pct": -0.58,
+      "last": 55.41,
+      "chg_pct": 0.0,
       "history": [
-        54.95,
         55.05,
         55.09,
         54.92,
@@ -185,7 +184,8 @@
         55.42,
         55.08,
         55.14,
-        55.16
+        55.16,
+        55.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,27 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+      "ts": "2026-12-16T10:12:03Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "ts": "2026-12-16T10:08:15Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T10:05:34Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
       "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
@@ -1031,24 +1052,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-      "summary": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
-      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-      "ts": "2026-12-16T07:34:44Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "\u2018Putin wants to make a deal,\u2019 Trump says, but Zelenskyy likely does not",
       "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
       "ts": "2026-12-16T07:26:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "ts": "2026-12-16T07:25:17Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T05:54:59Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "summary": "The crypto industry\u2019s push toward quantum resistance could also be shaped by what Relm\u2019s CEO calls the \u201cinvisible hand of progress\u201d \u2014 the availability of insurance coverage.",
-      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T04:32:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43819,
+    "last": 43933,
     "high_24h": 45936,
-    "low_24h": 43935,
-    "chg_pct": -2.38
+    "low_24h": 43560,
+    "chg_pct": -2.46
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.21,
-    "WTI": 76.4,
-    "VIX": 24.25,
-    "asof": "2026-12-16T10:00:00Z"
+    "DXY": 106.2,
+    "WTI": 76.48,
+    "VIX": 24.44,
+    "asof": "2026-12-16T10:15:03Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T10:00:00Z",
+  "board_asof": "2026-12-16T10:15:03Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
