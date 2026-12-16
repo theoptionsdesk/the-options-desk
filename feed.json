@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:29:20Z",
+  "generated_at": "2026-12-16T04:44:22Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45034,
-      "chg_pct": 0.63,
+      "last": 44961,
+      "chg_pct": 0.28,
       "history": [
-        45472,
         45464,
         45359,
         45399,
@@ -89,16 +88,16 @@
         44751,
         44782,
         44948,
-        45034
+        45034,
+        44961
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1406.91,
-      "chg_pct": 2.33,
+      "last": 1405.69,
+      "chg_pct": 1.96,
       "history": [
-        1408.14,
         1408.4,
         1406.54,
         1408.08,
@@ -137,16 +136,16 @@
         1399.82,
         1400.86,
         1403.85,
-        1406.91
+        1406.91,
+        1405.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.92,
-      "chg_pct": 1.63,
+      "last": 55.87,
+      "chg_pct": 0.99,
       "history": [
-        56.23,
         56.14,
         56.1,
         56.17,
@@ -185,7 +184,8 @@
         55.79,
         55.77,
         55.82,
-        55.92
+        55.92,
+        55.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "summary": "The crypto industry\u2019s push toward quantum resistance could also be shaped by what Relm\u2019s CEO calls the \u201cinvisible hand of progress\u201d \u2014 the availability of insurance coverage.",
+      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T04:32:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-15T22:31:49Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-15T22:02:20Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45034,
+    "last": 44965,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": 0.63
+    "chg_pct": 0.31
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 105.99,
-    "WTI": 76.66,
+    "DXY": 106.0,
+    "WTI": 76.62,
     "VIX": 25.4,
-    "asof": "2026-12-16T04:29:20Z"
+    "asof": "2026-12-16T04:44:22Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T04:29:20Z",
+  "board_asof": "2026-12-16T04:44:22Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
