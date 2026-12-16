@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:13:48Z",
+  "generated_at": "2026-12-16T01:28:51Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44439,
-      "chg_pct": -2.49,
+      "last": 44529,
+      "chg_pct": -2.3,
       "history": [
-        44874,
         44890,
         45100,
         45085,
@@ -89,16 +88,16 @@
         44390,
         44520,
         44371,
-        44439
+        44439,
+        44529
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1387.02,
-      "chg_pct": -0.12,
+      "last": 1389.03,
+      "chg_pct": -0.08,
       "history": [
-        1387.41,
         1388.41,
         1393.48,
         1393.25,
@@ -137,16 +136,16 @@
         1384.95,
         1390.55,
         1386.47,
-        1387.02
+        1387.02,
+        1389.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.05,
-      "chg_pct": -1.15,
+      "last": 55.09,
+      "chg_pct": -0.93,
       "history": [
-        55.4,
         55.44,
         55.49,
         55.44,
@@ -185,7 +184,8 @@
         55.12,
         55.24,
         54.95,
-        55.05
+        55.05,
+        55.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1013,7 +1013,21 @@
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
       "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "ts": "2026-12-16T01:02:27Z"
+      "ts": "2026-12-16T01:27:24Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "summary": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "ts": "2026-12-16T01:16:48Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "ts": "2026-12-16T01:14:13Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,20 +1035,6 @@
       "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
       "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
       "ts": "2026-12-15T23:41:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-      "ts": "2026-12-15T23:30:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-      "summary": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
-      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-      "ts": "2026-12-15T23:05:19Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44415,
+    "last": 44539,
     "high_24h": 45936,
     "low_24h": 43666,
-    "chg_pct": -2.63
+    "chg_pct": -2.31
   },
   "macro": {
     "10Y": 4.84,
     "DXY": 105.81,
-    "WTI": 75.96,
+    "WTI": 76.02,
     "VIX": 25.4,
-    "asof": "2026-12-16T01:13:48Z"
+    "asof": "2026-12-16T01:28:51Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T01:13:48Z",
+  "board_asof": "2026-12-16T01:28:51Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
