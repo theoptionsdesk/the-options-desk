@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:57:10Z",
+  "generated_at": "2026-12-16T22:12:15Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43998,
-      "chg_pct": -2.71,
+      "last": 43967,
+      "chg_pct": -2.59,
       "history": [
-        43087,
         42829,
         42853,
         42801,
@@ -89,16 +88,16 @@
         43797,
         43863,
         43978,
-        43998
+        43998,
+        43967
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1350.71,
-      "chg_pct": -3.57,
+      "last": 1350.29,
+      "chg_pct": -3.47,
       "history": [
-        1322.71,
         1314.2,
         1319.99,
         1312.4,
@@ -137,16 +136,16 @@
         1350.77,
         1349.96,
         1351.31,
-        1350.71
+        1350.71,
+        1350.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.12,
-      "chg_pct": -2.61,
+      "last": 54.18,
+      "chg_pct": -2.25,
       "history": [
-        54.17,
         54.01,
         53.79,
         53.59,
@@ -185,7 +184,8 @@
         53.85,
         53.93,
         54.08,
-        54.12
+        54.12,
+        54.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -1009,11 +1009,25 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "ts": "2026-12-16T22:11:21Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
       "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
       "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T21:44:46Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+      "ts": "2026-12-16T21:37:47Z"
     },
     {
       "tag": "MARKETS",
@@ -1035,20 +1049,6 @@
       "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
       "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
       "ts": "2026-12-16T21:18:51Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
-      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-      "ts": "2026-12-16T21:15:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
-      "summary": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "ts": "2026-12-16T21:06:02Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43983,
-    "high_24h": 45324,
+    "last": 43966,
+    "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -2.73
+    "chg_pct": -2.59
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.58,
-    "WTI": 78.78,
+    "WTI": 78.72,
     "VIX": 23.77,
-    "asof": "2026-12-16T21:57:10Z"
+    "asof": "2026-12-16T22:12:15Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T21:57:10Z",
+  "board_asof": "2026-12-16T22:12:15Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
