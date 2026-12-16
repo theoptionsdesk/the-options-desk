@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:00:18Z",
+  "generated_at": "2026-12-16T12:15:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43961,
-      "chg_pct": -3.01,
+      "last": 44027,
+      "chg_pct": -3.21,
       "history": [
-        44767,
         44802,
         44771,
         44657,
@@ -89,16 +88,16 @@
         43842,
         43935,
         43904,
-        43961
+        43961,
+        44027
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1375.02,
-      "chg_pct": -0.79,
+      "last": 1372.63,
+      "chg_pct": -1.24,
       "history": [
-        1393.31,
         1397.03,
         1398.49,
         1396.82,
@@ -137,16 +136,16 @@
         1370.68,
         1374.5,
         1374.57,
-        1375.02
+        1375.02,
+        1372.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.34,
-      "chg_pct": -0.55,
+      "last": 55.26,
+      "chg_pct": -1.0,
       "history": [
-        55.48,
         55.53,
         55.67,
         55.64,
@@ -185,7 +184,8 @@
         55.35,
         55.35,
         55.42,
-        55.34
+        55.34,
+        55.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1010,24 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-      "summary": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
-      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-      "ts": "2026-12-16T11:35:20Z"
+      "title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+      "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "ts": "2026-12-16T12:09:42Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "ts": "2026-12-16T11:00:02Z"
+      "title": "The mortgage market is 'frozen,' says MBA economist",
+      "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+      "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+      "ts": "2026-12-16T12:00:01Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-      "summary": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-      "ts": "2026-12-16T10:30:01Z"
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "summary": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "ts": "2026-12-16T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "ts": "2026-12-16T12:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1035,13 +1042,6 @@
       "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
       "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T10:26:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "ts": "2026-12-16T10:21:11Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43961,
+    "last": 43994,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -3.0
+    "chg_pct": -3.22
   },
   "macro": {
     "10Y": 4.84,
     "DXY": 106.33,
-    "WTI": 77.02,
-    "VIX": 24.51,
-    "asof": "2026-12-16T12:00:18Z"
+    "WTI": 77.1,
+    "VIX": 24.63,
+    "asof": "2026-12-16T12:15:24Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T12:00:18Z",
+  "board_asof": "2026-12-16T12:15:24Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
