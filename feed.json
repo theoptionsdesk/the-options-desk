@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:44:52Z",
+  "generated_at": "2026-12-16T08:59:58Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44379,
-      "chg_pct": 0.15,
+      "last": 44232,
+      "chg_pct": -0.73,
       "history": [
-        44300,
         44320,
         44181,
         44390,
@@ -89,16 +88,16 @@
         44513,
         44378,
         44493,
-        44379
+        44379,
+        44232
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1382.95,
-      "chg_pct": 1.49,
+      "last": 1381.75,
+      "chg_pct": 1.05,
       "history": [
-        1380.99,
         1381.86,
         1376.95,
         1384.95,
@@ -137,16 +136,16 @@
         1394.21,
         1387.53,
         1385.53,
-        1382.95
+        1382.95,
+        1381.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.63,
-      "chg_pct": 1.0,
+      "last": 55.52,
+      "chg_pct": 0.19,
       "history": [
-        54.93,
         54.91,
         54.8,
         55.12,
@@ -185,7 +184,8 @@
         55.63,
         55.61,
         55.71,
-        55.63
+        55.63,
+        55.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T08:43:09Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
       "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday\u2019s NU8 upgrade, which will also halt new deposits into Sapling.",
       "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "The crypto industry\u2019s push toward quantum resistance could also be shaped by what Relm\u2019s CEO calls the \u201cinvisible hand of progress\u201d \u2014 the availability of insurance coverage.",
       "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T04:32:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "summary": "Turkish news agency \u0130hlas Haber Ajans\u0131 listed Sirer\u2019s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
-      "url": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T03:29:45Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44379,
+    "last": 44285,
     "high_24h": 45936,
     "low_24h": 43935,
-    "chg_pct": 0.15
+    "chg_pct": -0.58
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.2,
-    "WTI": 76.54,
-    "VIX": 24.43,
-    "asof": "2026-12-16T08:44:52Z"
+    "DXY": 106.21,
+    "WTI": 76.55,
+    "VIX": 24.37,
+    "asof": "2026-12-16T08:59:58Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T08:44:52Z",
+  "board_asof": "2026-12-16T08:59:58Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
