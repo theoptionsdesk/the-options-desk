@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:30:12Z",
+  "generated_at": "2026-12-16T10:45:06Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43795,
-      "chg_pct": -3.14,
+      "last": 43682,
+      "chg_pct": -3.66,
       "history": [
-        44529,
         44426,
         44561,
         44582,
@@ -89,16 +88,16 @@
         43770,
         43819,
         44013,
-        43795
+        43795,
+        43682
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1368.92,
-      "chg_pct": -1.07,
+      "last": 1365.04,
+      "chg_pct": -1.55,
       "history": [
-        1389.03,
         1383.74,
         1388.14,
         1385.92,
@@ -137,16 +136,16 @@
         1363.38,
         1368.38,
         1372.16,
-        1368.92
+        1368.92,
+        1365.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.24,
-      "chg_pct": -0.56,
+      "last": 55.16,
+      "chg_pct": -0.91,
       "history": [
-        55.09,
         54.92,
         55.1,
         55.1,
@@ -185,7 +184,8 @@
         55.14,
         55.16,
         55.41,
-        55.24
+        55.24,
+        55.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.23,
+        631.21,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.55,
+        477.54,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.42,
+        368.43,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.27,
+        90.25,
         90.3
       ],
       "status": "ruled out",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T10:26:07Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
       "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
@@ -1056,13 +1063,6 @@
       "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
       "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
       "ts": "2026-12-16T07:26:47Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T05:54:59Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43800,
+    "last": 43682,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -3.14
+    "chg_pct": -3.66
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.23,
-    "WTI": 76.48,
-    "VIX": 24.43,
-    "asof": "2026-12-16T10:30:12Z"
+    "DXY": 106.27,
+    "WTI": 76.75,
+    "VIX": 24.64,
+    "asof": "2026-12-16T10:45:06Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T10:30:12Z",
+  "board_asof": "2026-12-16T10:45:06Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
