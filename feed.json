@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:15:03Z",
+  "generated_at": "2026-12-16T10:30:12Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44013,
-      "chg_pct": -2.26,
+      "last": 43795,
+      "chg_pct": -3.14,
       "history": [
-        44439,
         44529,
         44426,
         44561,
@@ -89,16 +88,16 @@
         43708,
         43770,
         43819,
-        44013
+        44013,
+        43795
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1372.16,
-      "chg_pct": -0.44,
+      "last": 1368.92,
+      "chg_pct": -1.07,
       "history": [
-        1387.02,
         1389.03,
         1383.74,
         1388.14,
@@ -137,16 +136,16 @@
         1360.22,
         1363.38,
         1368.38,
-        1372.16
+        1372.16,
+        1368.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.41,
-      "chg_pct": 0.0,
+      "last": 55.24,
+      "chg_pct": -0.56,
       "history": [
-        55.05,
         55.09,
         54.92,
         55.1,
@@ -185,7 +184,8 @@
         55.08,
         55.14,
         55.16,
-        55.41
+        55.41,
+        55.24
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         632.97,
         632.2,
         631.48,
-        631.21,
+        631.23,
         630.04,
         630.33,
         630.32,
@@ -328,7 +328,7 @@
         479.58,
         479.0,
         478.44,
-        477.54,
+        477.55,
         477.56
       ],
       "status": "no setup",
@@ -723,7 +723,7 @@
       "chg_pct": 1.0,
       "history": [
         368.91,
-        368.43,
+        368.42,
         368.7,
         369.3,
         369.89,
@@ -856,7 +856,7 @@
         91.13,
         90.98,
         90.56,
-        90.25,
+        90.27,
         90.3
       ],
       "status": "ruled out",
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+      "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
+      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+      "ts": "2026-12-16T10:21:11Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
       "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
       "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
       "ts": "2026-12-16T10:12:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-      "summary": "The G20\u2019s Doral Declaration prioritizes growth and energy security, uses Trump\u2019s term for AI and omits climate change and the war in Ukraine.",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "ts": "2026-12-16T10:08:15Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43933,
+    "last": 43800,
     "high_24h": 45936,
     "low_24h": 43560,
-    "chg_pct": -2.46
+    "chg_pct": -3.14
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.2,
+    "DXY": 106.23,
     "WTI": 76.48,
-    "VIX": 24.44,
-    "asof": "2026-12-16T10:15:03Z"
+    "VIX": 24.43,
+    "asof": "2026-12-16T10:30:12Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T10:15:03Z",
+  "board_asof": "2026-12-16T10:30:12Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
