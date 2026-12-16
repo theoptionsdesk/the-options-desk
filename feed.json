@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:59:32Z",
+  "generated_at": "2026-12-16T07:14:40Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44308,
-      "chg_pct": 1.47,
+      "last": 43962,
+      "chg_pct": -0.6,
       "history": [
-        45190,
         45220,
         45141,
         45289,
@@ -89,16 +88,16 @@
         44738,
         44468,
         44390,
-        44308
+        44308,
+        43962
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1389.7,
-      "chg_pct": 2.51,
+      "last": 1385.17,
+      "chg_pct": 1.39,
       "history": [
-        1403.63,
         1400.93,
         1398.69,
         1404.52,
@@ -137,16 +136,16 @@
         1404.61,
         1397.14,
         1391.56,
-        1389.7
+        1389.7,
+        1385.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.27,
-      "chg_pct": 0.9,
+      "last": 54.96,
+      "chg_pct": -0.73,
       "history": [
-        55.68,
         55.56,
         55.42,
         55.69,
@@ -185,7 +184,8 @@
         55.65,
         55.43,
         55.27,
-        55.27
+        55.27,
+        54.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "ts": "2026-12-16T07:10:07Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-16T03:29:45Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "ts": "2026-12-16T02:54:29Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
       "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44308,
+    "last": 44013,
     "high_24h": 45936,
-    "low_24h": 43685,
-    "chg_pct": 1.45
+    "low_24h": 43793,
+    "chg_pct": -0.49
   },
   "macro": {
     "10Y": 4.84,
-    "DXY": 106.05,
-    "WTI": 76.52,
+    "DXY": 106.02,
+    "WTI": 76.35,
     "VIX": 25.4,
-    "asof": "2026-12-16T06:59:32Z"
+    "asof": "2026-12-16T07:14:40Z"
   },
   "pulse": null,
   "today_label": "Tue 12/15",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T06:59:32Z",
+  "board_asof": "2026-12-16T07:14:40Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
