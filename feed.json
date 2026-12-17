@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:44:14Z",
+  "generated_at": "2026-12-17T11:59:04Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45669,
-      "chg_pct": 4.03,
+      "last": 45705,
+      "chg_pct": 4.0,
       "history": [
-        44700,
         44879,
         44808,
         44804,
@@ -89,16 +88,16 @@
         45693,
         45677,
         45669,
-        45669
+        45669,
+        45705
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1429.92,
-      "chg_pct": 4.03,
+      "last": 1433.38,
+      "chg_pct": 4.25,
       "history": [
-        1389.5,
         1393.36,
         1391.82,
         1391.81,
@@ -137,16 +136,16 @@
         1434.61,
         1433.22,
         1429.92,
-        1429.92
+        1429.92,
+        1433.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.87,
-      "chg_pct": 2.65,
+      "last": 57.01,
+      "chg_pct": 3.01,
       "history": [
-        55.14,
         55.34,
         55.25,
         55.26,
@@ -185,7 +184,8 @@
         56.93,
         56.89,
         56.87,
-        56.87
+        56.87,
+        57.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+      "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+      "ts": "2026-12-17T11:58:29Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
       "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
       "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
       "ts": "2026-12-17T11:40:02Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T11:39:11Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1042,6 @@
       "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
       "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
       "ts": "2026-12-17T11:08:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "New York City Council votes on delivery bill Amazon has fought for months",
-      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "ts": "2026-12-17T11:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in \u201cextreme fear\u201d ahead of the ECB\u2019s rate decision.",
       "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T08:17:35Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T06:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45693,
+    "last": 45704,
     "high_24h": 45597,
     "low_24h": 42516,
-    "chg_pct": 4.03
+    "chg_pct": 4.0
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.28,
-    "WTI": 79.92,
-    "VIX": 22.13,
-    "asof": "2026-12-17T11:43:53Z"
+    "DXY": 106.27,
+    "WTI": 80.04,
+    "VIX": 22.17,
+    "asof": "2026-12-17T11:59:04Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T11:44:14Z",
+  "board_asof": "2026-12-17T11:59:04Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
