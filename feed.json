@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:43:06Z",
+  "generated_at": "2026-12-17T00:57:35Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44389,
-      "chg_pct": -0.29,
+      "last": 44361,
+      "chg_pct": -0.02,
       "history": [
-        42919,
         42838,
         42978,
         42703,
@@ -89,16 +88,16 @@
         43978,
         43844,
         44389,
-        44389
+        44389,
+        44361
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1368.9,
-      "chg_pct": -1.56,
+      "last": 1369.08,
+      "chg_pct": -1.25,
       "history": [
-        1315.84,
         1313.65,
         1319.0,
         1315.01,
@@ -137,16 +136,16 @@
         1358.07,
         1355.09,
         1368.9,
-        1368.9
+        1368.9,
+        1369.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.37,
-      "chg_pct": -1.57,
+      "last": 54.4,
+      "chg_pct": -1.01,
       "history": [
-        53.58,
         53.33,
         53.43,
         53.1,
@@ -185,7 +184,8 @@
         54.11,
         54.02,
         54.37,
-        54.37
+        54.37,
+        54.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1013,7 +1013,21 @@
       "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
       "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
       "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-17T00:16:38Z"
+      "ts": "2026-12-17T00:52:38Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "ts": "2026-12-17T00:47:18Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+      "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T00:44:15Z"
     },
     {
       "tag": "CRYPTO",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-16T23:18:14Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jim Cramer explains why Wall Street needs some bad news \u2014 but not too much of it",
-      "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
-      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-      "ts": "2026-12-16T23:14:02Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
       "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T21:44:46Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T21:19:53Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44378,
+    "last": 44373,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -0.34
+    "chg_pct": 0.02
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.59,
-    "WTI": 78.72,
+    "DXY": 106.56,
+    "WTI": 78.71,
     "VIX": 23.77,
-    "asof": "2026-12-17T00:43:06Z"
+    "asof": "2026-12-17T00:57:35Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T00:43:06Z",
+  "board_asof": "2026-12-17T00:57:35Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
