@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:06:24Z",
+  "generated_at": "2026-12-17T23:21:12Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45523,
-      "chg_pct": 3.57,
+      "last": 45364,
+      "chg_pct": 3.19,
       "history": [
-        45550,
         45691,
         45691,
         45708,
@@ -89,16 +88,16 @@
         45648,
         45753,
         45523,
-        45523
+        45523,
+        45364
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1466.66,
-      "chg_pct": 8.23,
+      "last": 1458.87,
+      "chg_pct": 7.56,
       "history": [
-        1466.48,
         1470.14,
         1470.14,
         1474.76,
@@ -137,16 +136,16 @@
         1475.27,
         1474.11,
         1466.66,
-        1466.66
+        1466.66,
+        1458.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.12,
-      "chg_pct": 5.12,
+      "last": 56.75,
+      "chg_pct": 4.56,
       "history": [
-        57.26,
         57.46,
         57.46,
         57.58,
@@ -185,7 +184,8 @@
         57.31,
         57.34,
         57.12,
-        57.12
+        57.12,
+        56.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jim Cramer says Wall Street\u2019s worst fears didn\u2019t materialize \u2014 and stocks soared",
+      "summary": "CNBC\u2019s Jim Cramer said Thursday\u2019s market rally was driven less by positive developments than by the absence of bad news.",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "ts": "2026-12-17T23:15:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "summary": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway.",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "ts": "2026-12-17T23:15:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
@@ -1021,20 +1035,6 @@
       "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
       "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
       "ts": "2026-12-17T22:55:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": "2026-12-17T22:15:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
-      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "ts": "2026-12-17T22:08:18Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45533,
+    "last": 45358,
     "high_24h": 46436,
     "low_24h": 43841,
-    "chg_pct": 3.63
+    "chg_pct": 3.18
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.06,
-    "WTI": 80.64,
+    "DXY": 106.03,
+    "WTI": 80.52,
     "VIX": 20.38,
-    "asof": "2026-12-17T22:50:54Z"
+    "asof": "2026-12-17T23:21:12Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T23:06:24Z",
+  "board_asof": "2026-12-17T23:21:12Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
