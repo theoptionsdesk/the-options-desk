@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:42:54Z",
+  "generated_at": "2026-12-17T03:58:02Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45026,
-      "chg_pct": 0.61,
+      "last": 45052,
+      "chg_pct": 0.63,
       "history": [
-        43534,
         43555,
         43748,
         43726,
@@ -89,16 +88,16 @@
         44879,
         44808,
         44804,
-        45026
+        45026,
+        45052
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1396.3,
-      "chg_pct": -0.25,
+      "last": 1395.42,
+      "chg_pct": -0.39,
       "history": [
-        1343.75,
         1344.89,
         1349.77,
         1350.86,
@@ -137,16 +136,16 @@
         1393.36,
         1391.82,
         1391.81,
-        1396.3
+        1396.3,
+        1395.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.5,
-      "chg_pct": -0.53,
+      "last": 55.4,
+      "chg_pct": -0.69,
       "history": [
-        53.81,
         53.61,
         53.75,
         53.75,
@@ -185,7 +184,8 @@
         55.34,
         55.25,
         55.26,
-        55.5
+        55.5,
+        55.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "ts": "2026-12-17T03:52:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
       "summary": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout.",
       "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
       "ts": "2026-12-17T03:40:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
-      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "ts": "2026-12-17T03:34:14Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44928,
+    "last": 45049,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.53
+    "chg_pct": 0.63
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.47,
-    "WTI": 79.87,
+    "DXY": 106.49,
+    "WTI": 79.94,
     "VIX": 23.77,
-    "asof": "2026-12-17T03:42:54Z"
+    "asof": "2026-12-17T03:58:02Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T03:42:54Z",
+  "board_asof": "2026-12-17T03:58:02Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
