@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:57:46Z",
+  "generated_at": "2026-12-17T02:12:42Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44966,
-      "chg_pct": 0.89,
+      "last": 44864,
+      "chg_pct": 0.6,
       "history": [
-        42529,
         42695,
         42833,
         43226,
@@ -89,16 +88,16 @@
         44586,
         44591,
         45089,
-        44966
+        44966,
+        44864
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1390.33,
-      "chg_pct": 0.16,
+      "last": 1388.98,
+      "chg_pct": 0.15,
       "history": [
-        1314.62,
         1320.33,
         1325.22,
         1331.08,
@@ -137,16 +136,16 @@
         1377.96,
         1378.93,
         1390.0,
-        1390.33
+        1390.33,
+        1388.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.03,
-      "chg_pct": -0.14,
+      "last": 55.11,
+      "chg_pct": -0.05,
       "history": [
-        53.04,
         53.14,
         53.38,
         53.7,
@@ -185,7 +184,8 @@
         54.6,
         54.5,
         55.05,
-        55.03
+        55.03,
+        55.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "summary": "Singapore\u2019s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China\u2019s robotics industry faces a shakeout.",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "ts": "2026-12-17T02:09:37Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
       "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
@@ -1028,13 +1035,6 @@
       "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
       "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
       "ts": "2026-12-17T01:22:57Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-      "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
-      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-      "ts": "2026-12-17T01:16:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44974,
-    "high_24h": 45154,
+    "last": 44839,
+    "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.89
+    "chg_pct": 0.57
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.5,
-    "WTI": 79.17,
+    "DXY": 106.49,
+    "WTI": 79.21,
     "VIX": 23.77,
-    "asof": "2026-12-17T01:57:46Z"
+    "asof": "2026-12-17T02:12:42Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T01:57:46Z",
+  "board_asof": "2026-12-17T02:12:42Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
