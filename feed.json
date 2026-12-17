@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:20:51Z",
+  "generated_at": "2026-12-17T21:35:52Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45945,
-      "chg_pct": 4.95,
+      "last": 45959,
+      "chg_pct": 4.56,
       "history": [
-        45707,
         45417,
         45266,
         45406,
@@ -89,16 +88,16 @@
         46099,
         46071,
         46089,
-        45945
+        45945,
+        45959
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1488.22,
-      "chg_pct": 10.4,
+      "last": 1490.3,
+      "chg_pct": 10.31,
       "history": [
-        1476.87,
         1462.53,
         1459.26,
         1462.13,
@@ -137,16 +136,16 @@
         1487.63,
         1488.37,
         1490.99,
-        1488.22
+        1488.22,
+        1490.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.88,
-      "chg_pct": 7.55,
+      "last": 57.92,
+      "chg_pct": 7.16,
       "history": [
-        57.6,
         57.19,
         57.08,
         57.13,
@@ -185,14 +184,15 @@
         57.89,
         57.92,
         57.98,
-        57.88
+        57.88,
+        57.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 719.05,
-      "chg_pct": 3.29,
+      "last": 719.14,
+      "chg_pct": 3.3,
       "history": [
         716.8,
         716.75,
@@ -233,7 +233,7 @@
         717.3,
         717.34,
         719.09,
-        719.05
+        719.14
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -335,8 +335,8 @@
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 264.86,
-      "chg_pct": 2.44,
+      "last": 264.92,
+      "chg_pct": 2.47,
       "history": [
         264.42,
         264.49,
@@ -377,7 +377,7 @@
         264.1,
         264.13,
         264.89,
-        264.86
+        264.92
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": "2026-12-17T21:20:27Z"
+      "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
+      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "ts": "2026-12-17T21:33:21Z"
     },
     {
       "tag": "MARKETS",
       "title": "Micron beats on earnings as revenue more than quadruples",
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "ts": "2026-12-17T21:19:43Z"
+      "ts": "2026-12-17T21:29:23Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
-      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-      "ts": "2026-12-17T21:13:23Z"
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "ts": "2026-12-17T21:23:56Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "ts": "2026-12-17T21:10:37Z"
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "ts": "2026-12-17T21:15:30Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45960,
+    "last": 45959,
     "high_24h": 46436,
     "low_24h": 43749,
-    "chg_pct": 4.91
+    "chg_pct": 4.61
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.05,
-    "WTI": 80.69,
-    "VIX": 20.26,
-    "asof": "2026-12-17T21:20:51Z"
+    "DXY": 106.06,
+    "WTI": 80.59,
+    "VIX": 20.38,
+    "asof": "2026-12-17T21:35:52Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T21:20:51Z",
+  "board_asof": "2026-12-17T21:35:52Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
