@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:28:56Z",
+  "generated_at": "2026-12-17T10:43:48Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45186,
-      "chg_pct": 3.22,
+      "last": 45445,
+      "chg_pct": 4.03,
       "history": [
-        44591,
         45089,
         44966,
         44864,
@@ -89,16 +88,16 @@
         44924,
         45086,
         45091,
-        45186
+        45186,
+        45445
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1411.97,
-      "chg_pct": 3.28,
+      "last": 1421.15,
+      "chg_pct": 4.15,
       "history": [
-        1378.93,
         1390.0,
         1390.33,
         1388.98,
@@ -137,16 +136,16 @@
         1405.88,
         1410.3,
         1410.14,
-        1411.97
+        1411.97,
+        1421.15
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.53,
-      "chg_pct": 2.35,
+      "last": 56.9,
+      "chg_pct": 3.16,
       "history": [
-        54.5,
         55.05,
         55.03,
         55.11,
@@ -185,7 +184,8 @@
         56.34,
         56.42,
         56.41,
-        56.53
+        56.53,
+        56.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "summary": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "ts": "2026-12-17T10:30:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
       "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
       "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
@@ -1035,13 +1042,6 @@
       "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
       "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T09:26:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "ts": "2026-12-17T08:56:23Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45179,
+    "last": 45445,
     "high_24h": 45263,
     "low_24h": 42516,
-    "chg_pct": 3.19
+    "chg_pct": 4.04
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.27,
-    "WTI": 79.39,
-    "VIX": 21.85,
-    "asof": "2026-12-17T10:28:56Z"
+    "DXY": 106.24,
+    "WTI": 79.16,
+    "VIX": 21.89,
+    "asof": "2026-12-17T10:43:48Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T10:28:56Z",
+  "board_asof": "2026-12-17T10:43:48Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
