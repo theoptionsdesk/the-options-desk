@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:57:21Z",
+  "generated_at": "2026-12-17T00:12:22Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43980,
-      "chg_pct": -0.76,
+      "last": 43978,
+      "chg_pct": -0.44,
       "history": [
-        42762,
         42799,
         42902,
         42904,
@@ -89,16 +88,16 @@
         43975,
         44090,
         43927,
-        43980
+        43980,
+        43978
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1355.08,
-      "chg_pct": -1.91,
+      "last": 1358.07,
+      "chg_pct": -1.35,
       "history": [
-        1310.51,
         1310.6,
         1314.54,
         1313.32,
@@ -137,16 +136,16 @@
         1356.0,
         1358.14,
         1352.92,
-        1355.08
+        1355.08,
+        1358.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.15,
-      "chg_pct": -1.33,
+      "last": 54.11,
+      "chg_pct": -1.18,
       "history": [
-        53.63,
         53.72,
         53.67,
         53.6,
@@ -185,7 +184,8 @@
         54.37,
         54.34,
         54.08,
-        54.15
+        54.15,
+        54.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1016,6 +1016,13 @@
       "ts": "2026-12-16T23:54:43Z"
     },
     {
+      "tag": "CRYPTO",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T23:54:23Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
@@ -1056,13 +1063,6 @@
       "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
       "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T21:19:53Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T20:20:56Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43909,
+    "last": 43953,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -0.76
+    "chg_pct": -0.52
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.59,
-    "WTI": 78.75,
-    "VIX": 23.77,
-    "asof": "2026-12-16T23:57:21Z"
+    "DXY": 105.72,
+    "WTI": 78.83,
+    "VIX": 25.4,
+    "asof": "2026-12-17T00:12:22Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-16T23:57:21Z",
+  "board_asof": "2026-12-17T00:12:22Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
