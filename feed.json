@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:58:39Z",
+  "generated_at": "2026-12-17T08:13:34Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45235,
-      "chg_pct": 1.62,
+      "last": 45028,
+      "chg_pct": 1.48,
       "history": [
-        43959,
         43975,
         44090,
         43927,
@@ -89,16 +88,16 @@
         45089,
         45238,
         45186,
-        45235
+        45235,
+        45028
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1407.24,
-      "chg_pct": 0.93,
+      "last": 1404.36,
+      "chg_pct": 1.22,
       "history": [
-        1355.4,
         1356.0,
         1358.14,
         1352.92,
@@ -137,16 +136,16 @@
         1404.84,
         1407.9,
         1407.72,
-        1407.24
+        1407.24,
+        1404.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.15,
-      "chg_pct": 0.93,
+      "last": 56.09,
+      "chg_pct": 0.87,
       "history": [
-        54.35,
         54.37,
         54.34,
         54.08,
@@ -185,7 +184,8 @@
         55.96,
         56.06,
         56.16,
-        56.15
+        56.15,
+        56.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "ts": "2026-12-17T08:01:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
       "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
       "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
@@ -1042,13 +1049,6 @@
       "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
       "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
       "ts": "2026-12-17T05:07:40Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "ts": "2026-12-17T03:52:12Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45225,
-    "high_24h": 45226,
+    "last": 45032,
+    "high_24h": 45263,
     "low_24h": 42516,
-    "chg_pct": 1.62
+    "chg_pct": 1.48
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.47,
-    "WTI": 79.8,
+    "DXY": 106.5,
+    "WTI": 79.96,
     "VIX": 23.77,
-    "asof": "2026-12-17T07:58:39Z"
+    "asof": "2026-12-17T08:13:34Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T07:58:39Z",
+  "board_asof": "2026-12-17T08:13:34Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
