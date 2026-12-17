@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:04:21Z",
+  "generated_at": "2026-12-17T14:14:24Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45455,
-      "chg_pct": 3.92,
+      "last": 45351,
+      "chg_pct": 3.82,
       "history": [
-        45048,
         45043,
         45038,
         45045,
@@ -89,16 +88,16 @@
         45482,
         45469,
         45449,
-        45455
+        45455,
+        45351
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.73,
-      "chg_pct": 5.62,
+      "last": 1445.0,
+      "chg_pct": 5.79,
       "history": [
-        1398.37,
         1402.45,
         1401.42,
         1403.71,
@@ -137,16 +136,16 @@
         1436.42,
         1441.54,
         1439.28,
-        1444.73
+        1444.73,
+        1445.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.92,
-      "chg_pct": 3.55,
+      "last": 56.83,
+      "chg_pct": 3.5,
       "history": [
-        55.55,
         55.64,
         55.56,
         55.71,
@@ -185,7 +184,8 @@
         56.85,
         56.92,
         56.89,
-        56.92
+        56.92,
+        56.83
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,21 @@
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "ts": "2026-12-17T14:03:18Z"
+      "ts": "2026-12-17T14:09:02Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "summary": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "ts": "2026-12-17T14:04:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T14:00:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1042,6 @@
       "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
       "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
       "ts": "2026-12-17T13:51:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "ts": "2026-12-17T13:27:23Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
       "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T13:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T12:30:46Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45480,
+    "last": 45366,
     "high_24h": 45857,
     "low_24h": 42516,
-    "chg_pct": 3.95
+    "chg_pct": 3.87
   },
   "macro": {
     "10Y": 4.95,
-    "DXY": 106.23,
-    "WTI": 80.32,
-    "VIX": 22.22,
-    "asof": "2026-12-17T14:04:21Z"
+    "DXY": 106.33,
+    "WTI": 80.71,
+    "VIX": 22.12,
+    "asof": "2026-12-17T14:14:24Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,15 +1110,15 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T14:04:21Z",
+  "board_asof": "2026-12-17T14:14:24Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "8:00 AM CT (premarket)",
+    "asof": "8:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 704.28,
+        "price": 704.33,
         "chg_pct": 1.18,
         "ref": 696.09,
         "ref_name": "prior close",
@@ -1126,7 +1126,7 @@
       },
       {
         "sym": "QQQ",
-        "price": 649.98,
+        "price": 649.96,
         "chg_pct": 1.74,
         "ref": 638.85,
         "ref_name": "prior close",
@@ -1134,72 +1134,72 @@
       },
       {
         "sym": "NVDA",
-        "price": 129.57,
-        "chg_pct": 5.29,
+        "price": 130.0,
+        "chg_pct": 5.64,
         "ref": 123.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 327.97,
-        "chg_pct": 0.45,
+        "price": 327.47,
+        "chg_pct": 0.3,
         "ref": 326.49,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 428.93,
-        "chg_pct": 1.67,
+        "price": 428.46,
+        "chg_pct": 1.56,
         "ref": 421.87,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 254.43,
-        "chg_pct": 1.74,
+        "price": 254.24,
+        "chg_pct": 1.66,
         "ref": 250.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 690.93,
-        "chg_pct": 1.86,
+        "price": 689.41,
+        "chg_pct": 1.64,
         "ref": 678.3,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 271.2,
-        "chg_pct": 2.0,
+        "price": 270.91,
+        "chg_pct": 1.89,
         "ref": 265.89,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 367.17,
-        "chg_pct": 2.07,
+        "price": 367.76,
+        "chg_pct": 2.23,
         "ref": 359.73,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 372.4,
-        "chg_pct": 2.47,
+        "price": 372.3,
+        "chg_pct": 2.44,
         "ref": 363.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 446.3,
-        "chg_pct": 3.37,
+        "price": 446.94,
+        "chg_pct": 3.52,
         "ref": 431.76,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 705.73,
-          "dist": 1.45
+          "dist": 1.4
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 702.34,
-          "dist": -1.94
+          "dist": -1.99
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 698.62,
-          "dist": -5.66
+          "dist": -5.71
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 696.09,
-          "dist": -8.19
+          "dist": -8.24
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 687.76,
-          "dist": -16.52
+          "dist": -16.57
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 652.0,
-          "dist": 2.02
+          "dist": 2.04
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 641.92,
-          "dist": -8.06
+          "dist": -8.04
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 638.85,
-          "dist": -11.13
+          "dist": -11.11
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.46,
-          "dist": -11.52
+          "dist": -11.5
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 627.83,
-          "dist": -22.15
+          "dist": -22.13
         }
       ]
     },
@@ -1277,15 +1277,15 @@
   "desk_notes": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "8:00 AM CT",
+    "asof": "8:10 AM CT",
     "notes": [
       {
-        "t": "8:00 AM CT",
+        "t": "8:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 704.28 (+1.18%), QQQ 649.98 (+1.74%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +5.29%, SMH +3.37%."
+        "text": "Premarket: SPY 704.33 (+1.18%), QQQ 649.96 (+1.74%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +5.64%, SMH +3.52%."
       }
     ]
   },
