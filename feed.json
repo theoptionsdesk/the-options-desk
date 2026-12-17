@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:34:29Z",
+  "generated_at": "2026-12-17T13:44:17Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45482,
-      "chg_pct": 3.74,
+      "last": 45469,
+      "chg_pct": 3.84,
       "history": [
-        45100,
         45002,
         45001,
         45048,
@@ -89,16 +88,16 @@
         45622,
         45536,
         45488,
-        45482
+        45482,
+        45469
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1436.42,
-      "chg_pct": 4.82,
+      "last": 1441.54,
+      "chg_pct": 5.44,
       "history": [
-        1397.85,
         1396.12,
         1395.11,
         1398.37,
@@ -137,16 +136,16 @@
         1440.74,
         1439.43,
         1439.9,
-        1436.42
+        1436.42,
+        1441.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.85,
-      "chg_pct": 3.28,
+      "last": 56.92,
+      "chg_pct": 3.69,
       "history": [
-        55.55,
         55.49,
         55.45,
         55.55,
@@ -185,7 +184,8 @@
         56.9,
         57.03,
         57.01,
-        56.85
+        56.85,
+        56.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "European Central Bank follows Fed with interest rate hike",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "ts": "2026-12-17T13:27:49Z"
+      "ts": "2026-12-17T13:42:19Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45473,
+    "last": 45469,
     "high_24h": 45857,
     "low_24h": 42516,
-    "chg_pct": 3.79
+    "chg_pct": 3.83
   },
   "macro": {
-    "10Y": 4.89,
+    "10Y": 4.95,
     "DXY": 106.14,
     "WTI": 80.51,
-    "VIX": 21.98,
-    "asof": "2026-12-17T13:34:29Z"
+    "VIX": 22.05,
+    "asof": "2026-12-17T13:44:17Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,96 +1110,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T13:34:29Z",
+  "board_asof": "2026-12-17T13:44:17Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "7:30 AM CT (premarket)",
+    "asof": "7:40 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 704.49,
-        "chg_pct": 1.21,
+        "price": 703.56,
+        "chg_pct": 1.07,
         "ref": 696.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 649.95,
-        "chg_pct": 1.74,
+        "price": 648.74,
+        "chg_pct": 1.55,
         "ref": 638.85,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 129.21,
-        "chg_pct": 5.0,
+        "price": 128.66,
+        "chg_pct": 4.55,
         "ref": 123.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 328.0,
-        "chg_pct": 0.46,
+        "price": 327.9,
+        "chg_pct": 0.43,
         "ref": 326.49,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 428.9,
-        "chg_pct": 1.67,
+        "price": 428.95,
+        "chg_pct": 1.68,
         "ref": 421.87,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 254.19,
-        "chg_pct": 1.64,
+        "price": 253.25,
+        "chg_pct": 1.26,
         "ref": 250.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 688.4,
-        "chg_pct": 1.49,
+        "price": 688.85,
+        "chg_pct": 1.56,
         "ref": 678.3,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 271.25,
-        "chg_pct": 2.02,
+        "price": 271.0,
+        "chg_pct": 1.92,
         "ref": 265.89,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 367.5,
-        "chg_pct": 2.16,
+        "price": 366.7,
+        "chg_pct": 1.94,
         "ref": 359.73,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 373.0,
-        "chg_pct": 2.63,
+        "price": 371.98,
+        "chg_pct": 2.35,
         "ref": 363.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 446.23,
-        "chg_pct": 3.35,
+        "price": 444.7,
+        "chg_pct": 3.0,
         "ref": 431.76,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 705.73,
-          "dist": 1.24
+          "dist": 2.17
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 702.34,
-          "dist": -2.15
+          "dist": -1.22
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 698.62,
-          "dist": -5.87
+          "dist": -4.94
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 696.09,
-          "dist": -8.4
+          "dist": -7.47
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 687.76,
-          "dist": -16.73
+          "dist": -15.8
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 652.0,
-          "dist": 2.05
+          "dist": 3.26
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 641.92,
-          "dist": -8.03
+          "dist": -6.82
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 638.85,
-          "dist": -11.1
+          "dist": -9.89
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.46,
-          "dist": -11.49
+          "dist": -10.28
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 627.83,
-          "dist": -22.12
+          "dist": -20.91
         }
       ]
     },
@@ -1277,15 +1277,15 @@
   "desk_notes": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "7:30 AM CT",
+    "asof": "7:40 AM CT",
     "notes": [
       {
-        "t": "7:30 AM CT",
+        "t": "7:40 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 704.49 (+1.21%), QQQ 649.95 (+1.74%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +5.00%, SMH +3.35%."
+        "text": "Premarket: SPY 703.56 (+1.07%), QQQ 648.74 (+1.55%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +4.55%, SMH +3.00%."
       }
     ]
   },
