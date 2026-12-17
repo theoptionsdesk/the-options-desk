@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:50:54Z",
+  "generated_at": "2026-12-17T22:05:53Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45932,
-      "chg_pct": 4.48,
+      "last": 45887,
+      "chg_pct": 4.11,
       "history": [
-        45266,
         45406,
         45451,
         45498,
@@ -89,16 +88,16 @@
         46089,
         45945,
         45959,
-        45932
+        45932,
+        45887
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1489.79,
-      "chg_pct": 10.45,
+      "last": 1488.92,
+      "chg_pct": 10.04,
       "history": [
-        1459.26,
         1462.13,
         1465.65,
         1465.74,
@@ -137,16 +136,16 @@
         1490.99,
         1488.22,
         1490.3,
-        1489.79
+        1489.79,
+        1488.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.83,
-      "chg_pct": 7.04,
+      "last": 57.84,
+      "chg_pct": 6.82,
       "history": [
-        57.08,
         57.13,
         57.12,
         57.09,
@@ -185,7 +184,8 @@
         57.98,
         57.88,
         57.92,
-        57.83
+        57.83,
+        57.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1009,11 +1009,32 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "ts": "2026-12-17T22:01:34Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T21:53:05Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
       "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
       "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T21:44:08Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "summary": "SpaceX\u2019s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon\u2019s technology strategy.",
+      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "ts": "2026-12-17T21:40:31Z"
     },
     {
       "tag": "MARKETS",
@@ -1030,20 +1051,6 @@
       "ts": "2026-12-17T21:33:21Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Micron beats on earnings as revenue more than quadruples",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "ts": "2026-12-17T21:29:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "ts": "2026-12-17T21:15:30Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
       "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
@@ -1056,13 +1063,6 @@
       "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
       "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T20:05:06Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil\u2019s Senate passed a bill to shield customers\u2019 crypto assets from corporate creditors.",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T18:45:33Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45932,
+    "last": 45888,
     "high_24h": 46436,
-    "low_24h": 43749,
-    "chg_pct": 4.45
+    "low_24h": 43841,
+    "chg_pct": 4.19
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.07,
-    "WTI": 80.61,
+    "DXY": 106.06,
+    "WTI": 80.62,
     "VIX": 20.38,
-    "asof": "2026-12-17T21:50:54Z"
+    "asof": "2026-12-17T22:05:53Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T21:50:54Z",
+  "board_asof": "2026-12-17T22:05:53Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
