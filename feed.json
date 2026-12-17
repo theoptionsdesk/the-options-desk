@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:14:04Z",
+  "generated_at": "2026-12-17T12:29:17Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45715,
-      "chg_pct": 3.84,
+      "last": 45762,
+      "chg_pct": 4.0,
       "history": [
-        44808,
         44804,
         45026,
         45052,
@@ -89,16 +88,16 @@
         45669,
         45669,
         45705,
-        45715
+        45715,
+        45762
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1435.61,
-      "chg_pct": 4.56,
+      "last": 1441.03,
+      "chg_pct": 5.13,
       "history": [
-        1391.82,
         1391.81,
         1396.3,
         1395.42,
@@ -137,16 +136,16 @@
         1429.92,
         1429.92,
         1433.38,
-        1435.61
+        1435.61,
+        1441.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.05,
+      "last": 56.99,
       "chg_pct": 3.19,
       "history": [
-        55.25,
         55.26,
         55.5,
         55.4,
@@ -185,7 +184,8 @@
         56.87,
         56.87,
         57.01,
-        57.05
+        57.05,
+        56.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
+      "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "ts": "2026-12-17T12:17:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Bank of England holds interest rates at 4%, against expectations",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "ts": "2026-12-17T12:09:59Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
-      "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-      "ts": "2026-12-17T12:05:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1031,9 +1031,9 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "summary": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
       "ts": "2026-12-17T12:00:01Z"
     },
     {
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45702,
+    "last": 45762,
     "high_24h": 45770,
     "low_24h": 42516,
-    "chg_pct": 3.84
+    "chg_pct": 4.03
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.34,
-    "WTI": 79.98,
-    "VIX": 22.03,
-    "asof": "2026-12-17T12:14:04Z"
+    "WTI": 79.91,
+    "VIX": 22.02,
+    "asof": "2026-12-17T12:29:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T12:14:04Z",
+  "board_asof": "2026-12-17T12:29:17Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
