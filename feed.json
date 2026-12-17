@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:14:22Z",
+  "generated_at": "2026-12-17T13:24:24Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45536,
-      "chg_pct": 3.76,
+      "last": 45488,
+      "chg_pct": 3.69,
       "history": [
-        45000,
         45019,
         45100,
         45002,
@@ -89,16 +88,16 @@
         45762,
         45714,
         45622,
-        45536
+        45536,
+        45488
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1439.43,
-      "chg_pct": 4.96,
+      "last": 1439.9,
+      "chg_pct": 4.83,
       "history": [
-        1394.92,
         1396.29,
         1397.85,
         1396.12,
@@ -137,16 +136,16 @@
         1441.03,
         1440.29,
         1440.74,
-        1439.43
+        1439.43,
+        1439.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.03,
-      "chg_pct": 3.52,
+      "last": 57.01,
+      "chg_pct": 3.58,
       "history": [
-        55.42,
         55.49,
         55.55,
         55.49,
@@ -185,7 +184,8 @@
         56.99,
         56.98,
         56.9,
-        57.03
+        57.03,
+        57.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,27 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-17T13:22:18Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "European Central Bank follows Fed with interest rate hike",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "ts": "2026-12-17T13:18:27Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T13:13:17Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
       "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
@@ -1030,20 +1051,6 @@
       "ts": "2026-12-17T13:00:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "New York City Council votes on delivery bill Amazon has fought for months",
-      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "ts": "2026-12-17T12:54:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-      "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
-      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-      "ts": "2026-12-17T12:49:14Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
       "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
@@ -1056,13 +1063,6 @@
       "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
       "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T11:39:11Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T10:51:54Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45553,
+    "last": 45495,
     "high_24h": 45857,
     "low_24h": 42516,
-    "chg_pct": 3.77
+    "chg_pct": 3.61
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.14,
-    "WTI": 80.4,
-    "VIX": 21.93,
-    "asof": "2026-12-17T13:14:22Z"
+    "DXY": 106.15,
+    "WTI": 80.42,
+    "VIX": 21.87,
+    "asof": "2026-12-17T13:24:24Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,63 +1110,63 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T13:14:22Z",
+  "board_asof": "2026-12-17T13:24:24Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "7:10 AM CT (premarket)",
+    "asof": "7:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 705.4,
-        "chg_pct": 1.34,
+        "price": 705.07,
+        "chg_pct": 1.29,
         "ref": 696.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 651.41,
-        "chg_pct": 1.97,
+        "price": 650.89,
+        "chg_pct": 1.88,
         "ref": 638.85,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 129.2,
-        "chg_pct": 4.99,
+        "price": 129.1,
+        "chg_pct": 4.91,
         "ref": 123.06,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 328.6,
-        "chg_pct": 0.65,
+        "price": 328.4,
+        "chg_pct": 0.59,
         "ref": 326.49,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 429.49,
-        "chg_pct": 1.81,
+        "price": 429.29,
+        "chg_pct": 1.76,
         "ref": 421.87,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 254.02,
-        "chg_pct": 1.57,
+        "price": 254.5,
+        "chg_pct": 1.76,
         "ref": 250.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "META",
-        "price": 689.39,
+        "price": 689.33,
         "chg_pct": 1.63,
         "ref": 678.3,
         "ref_name": "prior close",
@@ -1174,32 +1174,32 @@
       },
       {
         "sym": "GOOGL",
-        "price": 271.66,
-        "chg_pct": 2.17,
+        "price": 271.45,
+        "chg_pct": 2.09,
         "ref": 265.89,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 368.08,
-        "chg_pct": 2.32,
+        "price": 367.99,
+        "chg_pct": 2.3,
         "ref": 359.73,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 374.1,
-        "chg_pct": 2.93,
+        "price": 373.72,
+        "chg_pct": 2.83,
         "ref": 363.44,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 447.75,
-        "chg_pct": 3.7,
+        "price": 447.16,
+        "chg_pct": 3.57,
         "ref": 431.76,
         "ref_name": "prior close",
         "state": "above"
@@ -1211,31 +1211,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 705.73,
-          "dist": 0.33
+          "dist": 0.66
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 702.34,
-          "dist": -3.06
+          "dist": -2.73
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 698.62,
-          "dist": -6.78
+          "dist": -6.45
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 696.09,
-          "dist": -9.31
+          "dist": -8.98
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 687.76,
-          "dist": -17.64
+          "dist": -17.31
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 652.0,
-          "dist": 0.59
+          "dist": 1.11
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 641.92,
-          "dist": -9.49
+          "dist": -8.97
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 638.85,
-          "dist": -12.56
+          "dist": -12.04
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 638.46,
-          "dist": -12.95
+          "dist": -12.43
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 627.83,
-          "dist": -23.58
+          "dist": -23.06
         }
       ]
     },
@@ -1277,15 +1277,15 @@
   "desk_notes": {
     "date": "2026-12-17",
     "phase": "premarket",
-    "asof": "7:10 AM CT",
+    "asof": "7:20 AM CT",
     "notes": [
       {
-        "t": "7:10 AM CT",
+        "t": "7:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 705.40 (+1.34%), QQQ 651.41 (+1.97%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +4.99%, SMH +3.70%."
+        "text": "Premarket: SPY 705.07 (+1.29%), QQQ 650.89 (+1.88%) vs yesterday's close. Range so far: SPY 702.34-705.73, QQQ 638.46-652.00. Leaders: 9 of 9 green; up most NVDA +4.91%, SMH +3.57%."
       }
     ]
   },
