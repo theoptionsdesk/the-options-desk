@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:57:59Z",
+  "generated_at": "2026-12-17T05:13:00Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45002,
-      "chg_pct": 0.13,
+      "last": 45001,
+      "chg_pct": -0.12,
       "history": [
-        43691,
         43778,
         43821,
         43786,
@@ -89,16 +88,16 @@
         45000,
         45019,
         45100,
-        45002
+        45002,
+        45001
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1396.12,
-      "chg_pct": -0.72,
+      "last": 1395.11,
+      "chg_pct": -0.96,
       "history": [
-        1350.49,
         1352.49,
         1351.4,
         1351.33,
@@ -137,16 +136,16 @@
         1394.92,
         1396.29,
         1397.85,
-        1396.12
+        1396.12,
+        1395.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.49,
-      "chg_pct": -0.68,
+      "last": 55.45,
+      "chg_pct": -0.89,
       "history": [
-        53.81,
         53.84,
         53.88,
         53.96,
@@ -185,7 +184,8 @@
         55.42,
         55.49,
         55.55,
-        55.49
+        55.49,
+        55.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "ts": "2026-12-17T05:07:40Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
       "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
@@ -1028,13 +1035,6 @@
       "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
       "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
       "ts": "2026-12-17T01:39:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "ts": "2026-12-17T01:34:16Z"
     },
     {
       "tag": "CRYPTO",
@@ -1095,14 +1095,14 @@
     "last": 45001,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.11
+    "chg_pct": -0.15
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.48,
-    "WTI": 79.97,
+    "DXY": 106.49,
+    "WTI": 79.9,
     "VIX": 23.77,
-    "asof": "2026-12-17T04:57:59Z"
+    "asof": "2026-12-17T05:13:00Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T04:57:59Z",
+  "board_asof": "2026-12-17T05:13:00Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
