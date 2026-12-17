@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:58:45Z",
+  "generated_at": "2026-12-17T11:13:51Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45402,
-      "chg_pct": 3.9,
+      "last": 45693,
+      "chg_pct": 4.26,
       "history": [
-        44966,
         44864,
         44800,
         44860,
@@ -89,16 +88,16 @@
         45091,
         45186,
         45445,
-        45402
+        45402,
+        45693
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1423.04,
-      "chg_pct": 4.1,
+      "last": 1434.61,
+      "chg_pct": 4.64,
       "history": [
-        1390.33,
         1388.98,
         1390.46,
         1391.56,
@@ -137,16 +136,16 @@
         1410.14,
         1411.97,
         1421.15,
-        1423.04
+        1423.04,
+        1434.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.76,
-      "chg_pct": 2.77,
+      "last": 56.93,
+      "chg_pct": 2.85,
       "history": [
-        55.03,
         55.11,
         55.21,
         55.34,
@@ -185,7 +184,8 @@
         56.41,
         56.53,
         56.9,
-        56.76
+        56.76,
+        56.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -1010,6 +1010,27 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+      "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "ts": "2026-12-17T11:08:12Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
+      "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "ts": "2026-12-17T11:05:28Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "ts": "2026-12-17T11:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
       "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
       "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
@@ -1021,27 +1042,6 @@
       "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
       "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T10:51:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-      "summary": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
-      "ts": "2026-12-17T10:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-      "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-      "ts": "2026-12-17T10:12:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "ts": "2026-12-17T10:07:29Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45374,
-    "high_24h": 45263,
+    "last": 45686,
+    "high_24h": 45597,
     "low_24h": 42516,
-    "chg_pct": 3.86
+    "chg_pct": 4.21
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.22,
-    "WTI": 79.3,
-    "VIX": 21.94,
-    "asof": "2026-12-17T10:58:45Z"
+    "DXY": 106.28,
+    "WTI": 79.44,
+    "VIX": 21.96,
+    "asof": "2026-12-17T11:13:51Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T10:58:45Z",
+  "board_asof": "2026-12-17T11:13:51Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
