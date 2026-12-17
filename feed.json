@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:36:12Z",
+  "generated_at": "2026-12-17T23:51:09Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44979,
-      "chg_pct": 2.52,
+      "last": 44665,
+      "chg_pct": 1.57,
       "history": [
-        45691,
         45708,
         45882,
         46069,
@@ -89,16 +88,16 @@
         45523,
         45523,
         45364,
-        44979
+        44979,
+        44665
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1447.09,
-      "chg_pct": 7.03,
+      "last": 1432.96,
+      "chg_pct": 5.69,
       "history": [
-        1470.14,
         1474.76,
         1484.4,
         1498.05,
@@ -137,16 +136,16 @@
         1466.66,
         1466.66,
         1458.87,
-        1447.09
+        1447.09,
+        1432.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.31,
-      "chg_pct": 4.14,
+      "last": 55.93,
+      "chg_pct": 3.19,
       "history": [
-        57.46,
         57.58,
         57.71,
         58.31,
@@ -185,7 +184,8 @@
         57.12,
         57.12,
         56.75,
-        56.31
+        56.31,
+        55.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "ts": "2026-12-17T23:38:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
       "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
       "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
@@ -1028,13 +1035,6 @@
       "summary": "CNBC\u2019s Jim Cramer said Thursday\u2019s market rally was driven less by positive developments than by the absence of bad news.",
       "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
       "ts": "2026-12-17T23:15:50Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "summary": "It's the first approval of a product that combines GLP-1 \u2013 the active ingredient in Novo's Wegovy \u2013 with another compound that targets the amylin pathway.",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "ts": "2026-12-17T23:15:12Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45005,
+    "last": 44665,
     "high_24h": 46436,
     "low_24h": 43841,
-    "chg_pct": 2.52
+    "chg_pct": 1.57
   },
   "macro": {
     "10Y": 4.97,
     "DXY": 106.03,
-    "WTI": 80.39,
+    "WTI": 80.43,
     "VIX": 20.38,
-    "asof": "2026-12-17T23:36:12Z"
+    "asof": "2026-12-17T23:51:09Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T23:36:12Z",
+  "board_asof": "2026-12-17T23:51:09Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
