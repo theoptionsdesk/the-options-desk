@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:13:51Z",
+  "generated_at": "2026-12-17T11:28:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45693,
-      "chg_pct": 4.26,
+      "last": 45677,
+      "chg_pct": 3.84,
       "history": [
-        44864,
         44800,
         44860,
         44700,
@@ -89,16 +88,16 @@
         45186,
         45445,
         45402,
-        45693
+        45693,
+        45677
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1434.61,
-      "chg_pct": 4.64,
+      "last": 1433.22,
+      "chg_pct": 4.24,
       "history": [
-        1388.98,
         1390.46,
         1391.56,
         1389.5,
@@ -137,16 +136,16 @@
         1411.97,
         1421.15,
         1423.04,
-        1434.61
+        1434.61,
+        1433.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.93,
-      "chg_pct": 2.85,
+      "last": 56.89,
+      "chg_pct": 2.73,
       "history": [
-        55.11,
         55.21,
         55.34,
         55.14,
@@ -185,7 +184,8 @@
         56.53,
         56.9,
         56.76,
-        56.93
+        56.93,
+        56.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "ts": "2026-12-17T11:20:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
       "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
       "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
@@ -1028,13 +1035,6 @@
       "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
       "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
       "ts": "2026-12-17T11:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "ts": "2026-12-17T10:57:12Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45686,
+    "last": 45703,
     "high_24h": 45597,
     "low_24h": 42516,
-    "chg_pct": 4.21
+    "chg_pct": 3.98
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.28,
-    "WTI": 79.44,
-    "VIX": 21.96,
-    "asof": "2026-12-17T11:13:51Z"
+    "DXY": 106.26,
+    "WTI": 79.76,
+    "VIX": 22.01,
+    "asof": "2026-12-17T11:28:57Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T11:13:51Z",
+  "board_asof": "2026-12-17T11:28:57Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
