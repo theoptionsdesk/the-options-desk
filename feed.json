@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:43:42Z",
+  "generated_at": "2026-12-17T09:58:42Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44962,
-      "chg_pct": 2.68,
+      "last": 44924,
+      "chg_pct": 2.52,
       "history": [
-        44389,
         44389,
         44361,
         44586,
@@ -89,16 +88,16 @@
         45068,
         44824,
         44916,
-        44962
+        44962,
+        44924
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1409.11,
-      "chg_pct": 3.33,
+      "last": 1405.88,
+      "chg_pct": 2.77,
       "history": [
-        1368.9,
         1368.9,
         1369.08,
         1377.96,
@@ -137,16 +136,16 @@
         1404.16,
         1401.36,
         1410.32,
-        1409.11
+        1409.11,
+        1405.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.37,
-      "chg_pct": 2.25,
+      "last": 56.34,
+      "chg_pct": 2.16,
       "history": [
-        54.37,
         54.37,
         54.4,
         54.6,
@@ -185,7 +184,8 @@
         56.25,
         56.23,
         56.36,
-        56.37
+        56.37,
+        56.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+      "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "ts": "2026-12-17T09:54:49Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Zcash activates quantum-resistant payments in latest network upgrade",
       "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
@@ -1042,13 +1049,6 @@
       "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
       "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
       "ts": "2026-12-17T07:29:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-      "ts": "2026-12-17T06:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44962,
+    "last": 44924,
     "high_24h": 45263,
     "low_24h": 42516,
-    "chg_pct": 2.68
+    "chg_pct": 2.52
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.28,
-    "WTI": 79.3,
-    "VIX": 22.16,
-    "asof": "2026-12-17T09:43:42Z"
+    "DXY": 106.27,
+    "WTI": 79.2,
+    "VIX": 21.96,
+    "asof": "2026-12-17T09:58:42Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T09:43:42Z",
+  "board_asof": "2026-12-17T09:58:42Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
