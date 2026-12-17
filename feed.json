@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:28:12Z",
+  "generated_at": "2026-12-17T05:43:09Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45048,
-      "chg_pct": 0.13,
+      "last": 45043,
+      "chg_pct": 0.22,
       "history": [
-        43821,
         43786,
         43755,
         43797,
@@ -89,16 +88,16 @@
         45100,
         45002,
         45001,
-        45048
+        45048,
+        45043
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1398.37,
-      "chg_pct": -0.76,
+      "last": 1402.45,
+      "chg_pct": -0.52,
       "history": [
-        1351.4,
         1351.33,
         1351.34,
         1350.77,
@@ -137,16 +136,16 @@
         1397.85,
         1396.12,
         1395.11,
-        1398.37
+        1398.37,
+        1402.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.55,
-      "chg_pct": -0.73,
+      "last": 55.64,
+      "chg_pct": -0.52,
       "history": [
-        53.88,
         53.96,
         53.88,
         53.85,
@@ -185,7 +184,8 @@
         55.55,
         55.49,
         55.45,
-        55.55
+        55.55,
+        55.64
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly.",
+      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T05:14:29Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
       "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T22:18:37Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T21:44:46Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45073,
+    "last": 45048,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.11
+    "chg_pct": 0.22
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.49,
-    "WTI": 79.97,
+    "DXY": 106.5,
+    "WTI": 79.95,
     "VIX": 23.77,
-    "asof": "2026-12-17T05:28:12Z"
+    "asof": "2026-12-17T05:43:09Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T05:28:12Z",
+  "board_asof": "2026-12-17T05:43:09Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
