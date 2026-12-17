@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:12:59Z",
+  "generated_at": "2026-12-17T03:21:10Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44879,
-      "chg_pct": 0.24,
+      "last": 44808,
+      "chg_pct": 0.1,
       "history": [
-        43359,
         43517,
         43484,
         43534,
@@ -89,16 +88,16 @@
         44800,
         44860,
         44700,
-        44879
+        44879,
+        44808
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1393.36,
-      "chg_pct": -0.37,
+      "last": 1391.82,
+      "chg_pct": -0.53,
       "history": [
-        1340.9,
         1344.04,
         1341.45,
         1343.75,
@@ -137,16 +136,16 @@
         1390.46,
         1391.56,
         1389.5,
-        1393.36
+        1393.36,
+        1391.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.34,
-      "chg_pct": -0.58,
+      "last": 55.25,
+      "chg_pct": -0.84,
       "history": [
-        53.96,
         54.0,
         53.77,
         53.81,
@@ -185,7 +184,8 @@
         55.21,
         55.34,
         55.14,
-        55.34
+        55.34,
+        55.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "ts": "2026-12-17T03:15:57Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
       "summary": "Singapore\u2019s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China\u2019s robotics industry faces a shakeout.",
       "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
@@ -1028,13 +1035,6 @@
       "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
       "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
       "ts": "2026-12-17T01:34:16Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "ts": "2026-12-17T01:22:57Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44880,
+    "last": 44808,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.24
+    "chg_pct": 0.1
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.49,
-    "WTI": 79.76,
+    "WTI": 79.73,
     "VIX": 23.77,
-    "asof": "2026-12-17T03:12:59Z"
+    "asof": "2026-12-17T03:21:10Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T03:12:59Z",
+  "board_asof": "2026-12-17T03:21:10Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
