@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:44:08Z",
+  "generated_at": "2026-12-17T12:59:09Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45714,
-      "chg_pct": 3.44,
+      "last": 45622,
+      "chg_pct": 3.43,
       "history": [
-        45026,
         45052,
         45000,
         45019,
@@ -89,16 +88,16 @@
         45705,
         45715,
         45762,
-        45714
+        45714,
+        45622
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.29,
-      "chg_pct": 4.8,
+      "last": 1440.74,
+      "chg_pct": 4.68,
       "history": [
-        1396.3,
         1395.42,
         1394.92,
         1396.29,
@@ -137,16 +136,16 @@
         1433.38,
         1435.61,
         1441.03,
-        1440.29
+        1440.29,
+        1440.74
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.98,
-      "chg_pct": 2.88,
+      "last": 56.9,
+      "chg_pct": 3.02,
       "history": [
-        55.5,
         55.4,
         55.42,
         55.49,
@@ -185,7 +184,8 @@
         57.01,
         57.05,
         56.99,
-        56.98
+        56.98,
+        56.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Bank of England holds interest rates at 4%, against expectations",
-      "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "ts": "2026-12-17T12:34:42Z"
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "ts": "2026-12-17T12:54:45Z"
     },
     {
       "tag": "MARKETS",
       "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
       "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
       "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-      "ts": "2026-12-17T12:33:02Z"
+      "ts": "2026-12-17T12:49:14Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-17T12:48:31Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Bank of England holds interest rates at 4%, against expectations",
+      "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "ts": "2026-12-17T12:34:42Z"
     },
     {
       "tag": "CRYPTO",
@@ -1028,20 +1042,6 @@
       "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
       "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T12:30:46Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
-      "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-      "ts": "2026-12-17T12:17:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "ts": "2026-12-17T12:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45724,
+    "last": 45616,
     "high_24h": 45770,
     "low_24h": 42516,
-    "chg_pct": 3.44
+    "chg_pct": 3.45
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.29,
-    "WTI": 79.7,
-    "VIX": 21.95,
-    "asof": "2026-12-17T12:44:08Z"
+    "DXY": 106.23,
+    "WTI": 79.92,
+    "VIX": 21.94,
+    "asof": "2026-12-17T12:59:09Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T12:44:08Z",
+  "board_asof": "2026-12-17T12:59:09Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
