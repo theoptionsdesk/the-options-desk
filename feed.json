@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T05:58:14Z",
+  "generated_at": "2026-12-17T06:13:09Z",
   "session": {
-    "day_label": "WED",
+    "day_label": "THU",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-17T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45038,
-      "chg_pct": 0.67,
+      "last": 45045,
+      "chg_pct": 0.66,
       "history": [
-        43755,
         43797,
         43863,
         43978,
@@ -89,16 +88,16 @@
         45001,
         45048,
         45043,
-        45038
+        45038,
+        45045
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1401.42,
-      "chg_pct": -0.23,
+      "last": 1403.71,
+      "chg_pct": -0.08,
       "history": [
-        1351.34,
         1350.77,
         1349.96,
         1351.31,
@@ -137,16 +136,16 @@
         1395.11,
         1398.37,
         1402.45,
-        1401.42
+        1401.42,
+        1403.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.56,
-      "chg_pct": -0.26,
+      "last": 55.71,
+      "chg_pct": 0.16,
       "history": [
-        53.88,
         53.85,
         53.93,
         54.08,
@@ -185,7 +184,8 @@
         55.45,
         55.55,
         55.64,
-        55.56
+        55.56,
+        55.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.46,
+        697.47,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.9,
+        258.89,
         258.62,
         259.0,
         258.63,
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
+      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "ts": "2026-12-17T06:00:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T06:00:00Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
       "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly.",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-17T03:40:41Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "ts": "2026-12-17T01:39:29Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
       "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
@@ -1056,13 +1063,6 @@
       "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
       "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-16T23:54:23Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T21:44:46Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45029,
+    "last": 45045,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.64
+    "chg_pct": 0.74
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.5,
-    "WTI": 79.98,
+    "WTI": 80.03,
     "VIX": 23.77,
-    "asof": "2026-12-17T05:58:14Z"
+    "asof": "2026-12-17T06:13:09Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T05:58:14Z",
+  "board_asof": "2026-12-17T06:13:09Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
