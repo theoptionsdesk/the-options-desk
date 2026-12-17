@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:13:09Z",
+  "generated_at": "2026-12-17T06:13:30Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45045,
-      "chg_pct": 0.66,
+      "last": 45068,
+      "chg_pct": 0.78,
       "history": [
-        43797,
         43863,
         43978,
         43998,
@@ -89,16 +88,16 @@
         45048,
         45043,
         45038,
-        45045
+        45045,
+        45068
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1403.71,
-      "chg_pct": -0.08,
+      "last": 1404.11,
+      "chg_pct": 0.01,
       "history": [
-        1350.77,
         1349.96,
         1351.31,
         1350.71,
@@ -137,16 +136,16 @@
         1398.37,
         1402.45,
         1401.42,
-        1403.71
+        1403.71,
+        1404.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 55.71,
-      "chg_pct": 0.16,
+      "chg_pct": 0.13,
       "history": [
-        53.85,
         53.93,
         54.08,
         54.12,
@@ -185,6 +184,7 @@
         55.55,
         55.64,
         55.56,
+        55.71,
         55.71
       ],
       "status": "tracked",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T06:13:09Z",
+  "board_asof": "2026-12-17T06:13:30Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
