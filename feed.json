@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:12:37Z",
+  "generated_at": "2026-12-17T01:27:38Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44586,
-      "chg_pct": 0.33,
+      "last": 44591,
+      "chg_pct": 0.13,
       "history": [
-        42978,
         42703,
         42604,
         42529,
@@ -89,16 +88,16 @@
         44389,
         44389,
         44361,
-        44586
+        44586,
+        44591
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1377.96,
-      "chg_pct": -0.64,
+      "last": 1378.93,
+      "chg_pct": -0.69,
       "history": [
-        1319.0,
         1315.01,
         1314.13,
         1314.62,
@@ -137,16 +136,16 @@
         1368.9,
         1368.9,
         1369.08,
-        1377.96
+        1377.96,
+        1378.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.6,
-      "chg_pct": -0.79,
+      "last": 54.5,
+      "chg_pct": -1.05,
       "history": [
-        53.43,
         53.1,
         53.1,
         53.04,
@@ -185,7 +184,8 @@
         54.37,
         54.37,
         54.4,
-        54.6
+        54.6,
+        54.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,22 +1010,29 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-17T00:52:38Z"
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "ts": "2026-12-17T01:16:01Z"
     },
     {
       "tag": "MARKETS",
       "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
       "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
       "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "ts": "2026-12-17T00:47:18Z"
+      "ts": "2026-12-17T01:14:18Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "ts": "2026-12-17T00:52:38Z"
     },
     {
       "tag": "CRYPTO",
       "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-      "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
       "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T00:44:15Z"
     },
@@ -1042,13 +1049,6 @@
       "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
       "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
       "ts": "2026-12-16T23:48:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Gov. Abbott looks to cement his legacy with TSMC\u2019s $22 billion Texas buildout plan",
-      "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "ts": "2026-12-16T23:18:14Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44568,
+    "last": 44627,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": 0.29
+    "chg_pct": 0.2
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.51,
-    "WTI": 78.91,
+    "DXY": 106.5,
+    "WTI": 78.96,
     "VIX": 23.77,
-    "asof": "2026-12-17T01:12:37Z"
+    "asof": "2026-12-17T01:27:38Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T01:12:37Z",
+  "board_asof": "2026-12-17T01:27:38Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
