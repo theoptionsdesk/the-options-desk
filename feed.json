@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:12:22Z",
+  "generated_at": "2026-12-17T00:27:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 43978,
-      "chg_pct": -0.44,
+      "last": 43844,
+      "chg_pct": -1.23,
       "history": [
-        42799,
         42902,
         42904,
         42919,
@@ -89,16 +88,16 @@
         44090,
         43927,
         43980,
-        43978
+        43978,
+        43844
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1358.07,
-      "chg_pct": -1.35,
+      "last": 1355.09,
+      "chg_pct": -2.16,
       "history": [
-        1310.6,
         1314.54,
         1313.32,
         1315.84,
@@ -137,16 +136,16 @@
         1358.14,
         1352.92,
         1355.08,
-        1358.07
+        1358.07,
+        1355.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.11,
-      "chg_pct": -1.18,
+      "last": 54.02,
+      "chg_pct": -1.84,
       "history": [
-        53.72,
         53.67,
         53.6,
         53.58,
@@ -185,7 +184,8 @@
         54.34,
         54.08,
         54.15,
-        54.11
+        54.11,
+        54.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Senate passes bill banning Chinese automakers in U.S.",
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
       "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
       "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-16T23:54:43Z"
+      "ts": "2026-12-17T00:16:38Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 43953,
+    "last": 43856,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": -0.52
+    "chg_pct": -1.23
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 105.72,
-    "WTI": 78.83,
-    "VIX": 25.4,
-    "asof": "2026-12-17T00:12:22Z"
+    "DXY": 106.59,
+    "WTI": 78.76,
+    "VIX": 23.77,
+    "asof": "2026-12-17T00:27:24Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T00:12:22Z",
+  "board_asof": "2026-12-17T00:27:24Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
