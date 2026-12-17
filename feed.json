@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:50:54Z",
+  "generated_at": "2026-12-17T23:06:02Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45753,
-      "chg_pct": 3.99,
+      "last": 45523,
+      "chg_pct": 3.57,
       "history": [
-        45496,
         45574,
         45550,
         45691,
@@ -89,16 +88,16 @@
         45887,
         45816,
         45648,
-        45753
+        45753,
+        45523
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1474.11,
-      "chg_pct": 8.72,
+      "last": 1466.66,
+      "chg_pct": 8.23,
       "history": [
-        1466.74,
         1467.28,
         1466.48,
         1470.14,
@@ -137,16 +136,16 @@
         1488.92,
         1483.81,
         1475.27,
-        1474.11
+        1474.11,
+        1466.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.34,
-      "chg_pct": 5.41,
+      "last": 57.12,
+      "chg_pct": 5.12,
       "history": [
-        57.15,
         57.29,
         57.26,
         57.46,
@@ -185,7 +184,8 @@
         57.84,
         57.6,
         57.31,
-        57.34
+        57.34,
+        57.12
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "ts": "2026-12-17T23:02:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
+      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
       "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "ts": "2026-12-17T22:36:17Z"
+      "ts": "2026-12-17T22:55:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1035,13 +1042,6 @@
       "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T22:02:28Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "ts": "2026-12-17T22:01:34Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45753,
+    "last": 45533,
     "high_24h": 46436,
     "low_24h": 43841,
-    "chg_pct": 3.99
+    "chg_pct": 3.63
   },
   "macro": {
     "10Y": 4.97,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T22:50:54Z",
+  "board_asof": "2026-12-17T23:06:02Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
