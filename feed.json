@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:28:27Z",
+  "generated_at": "2026-12-17T07:43:26Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45238,
-      "chg_pct": 2.28,
+      "last": 45186,
+      "chg_pct": 1.96,
       "history": [
-        44127,
         43856,
         43959,
         43975,
@@ -89,16 +88,16 @@
         45120,
         45148,
         45089,
-        45238
+        45238,
+        45186
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1407.9,
-      "chg_pct": 1.11,
+      "last": 1407.72,
+      "chg_pct": 1.09,
       "history": [
-        1357.28,
         1353.57,
         1355.4,
         1356.0,
@@ -137,16 +136,16 @@
         1403.66,
         1405.94,
         1404.84,
-        1407.9
+        1407.9,
+        1407.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.06,
-      "chg_pct": 1.43,
+      "last": 56.16,
+      "chg_pct": 1.27,
       "history": [
-        54.43,
         54.32,
         54.35,
         54.37,
@@ -185,7 +184,8 @@
         55.78,
         55.93,
         55.96,
-        56.06
+        56.06,
+        56.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "ts": "2026-12-17T07:29:23Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
       "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
       "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
@@ -1042,13 +1049,6 @@
       "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
       "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
       "ts": "2026-12-17T03:52:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "summary": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout.",
-      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "ts": "2026-12-17T03:40:41Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45235,
+    "last": 45188,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 2.31
+    "chg_pct": 2.07
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.49,
-    "WTI": 79.96,
+    "DXY": 106.52,
+    "WTI": 79.81,
     "VIX": 23.77,
-    "asof": "2026-12-17T07:28:27Z"
+    "asof": "2026-12-17T07:43:26Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T07:28:27Z",
+  "board_asof": "2026-12-17T07:43:26Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
