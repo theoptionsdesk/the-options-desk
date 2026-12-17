@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:35:52Z",
+  "generated_at": "2026-12-17T21:50:54Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45959,
-      "chg_pct": 4.56,
+      "last": 45932,
+      "chg_pct": 4.48,
       "history": [
-        45417,
         45266,
         45406,
         45451,
@@ -89,16 +88,16 @@
         46071,
         46089,
         45945,
-        45959
+        45959,
+        45932
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1490.3,
-      "chg_pct": 10.31,
+      "last": 1489.79,
+      "chg_pct": 10.45,
       "history": [
-        1462.53,
         1459.26,
         1462.13,
         1465.65,
@@ -137,16 +136,16 @@
         1488.37,
         1490.99,
         1488.22,
-        1490.3
+        1490.3,
+        1489.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.92,
-      "chg_pct": 7.16,
+      "last": 57.83,
+      "chg_pct": 7.04,
       "history": [
-        57.19,
         57.08,
         57.13,
         57.12,
@@ -185,7 +184,8 @@
         57.92,
         57.98,
         57.88,
-        57.92
+        57.92,
+        57.83
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T21:44:08Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "ts": "2026-12-17T21:36:52Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
       "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
@@ -1021,13 +1035,6 @@
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
       "ts": "2026-12-17T21:29:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": "2026-12-17T21:23:56Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil\u2019s Senate passed a bill to shield customers\u2019 crypto assets from corporate creditors.",
       "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T18:45:33Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T17:35:38Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45959,
+    "last": 45932,
     "high_24h": 46436,
     "low_24h": 43749,
-    "chg_pct": 4.61
+    "chg_pct": 4.45
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.06,
-    "WTI": 80.59,
+    "DXY": 106.07,
+    "WTI": 80.61,
     "VIX": 20.38,
-    "asof": "2026-12-17T21:35:52Z"
+    "asof": "2026-12-17T21:50:54Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T21:35:52Z",
+  "board_asof": "2026-12-17T21:50:54Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
