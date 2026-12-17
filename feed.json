@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:43:48Z",
+  "generated_at": "2026-12-17T10:58:45Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45445,
-      "chg_pct": 4.03,
+      "last": 45402,
+      "chg_pct": 3.9,
       "history": [
-        45089,
         44966,
         44864,
         44800,
@@ -89,16 +88,16 @@
         45086,
         45091,
         45186,
-        45445
+        45445,
+        45402
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1421.15,
-      "chg_pct": 4.15,
+      "last": 1423.04,
+      "chg_pct": 4.1,
       "history": [
-        1390.0,
         1390.33,
         1388.98,
         1390.46,
@@ -137,16 +136,16 @@
         1410.3,
         1410.14,
         1411.97,
-        1421.15
+        1421.15,
+        1423.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.9,
-      "chg_pct": 3.16,
+      "last": 56.76,
+      "chg_pct": 2.77,
       "history": [
-        55.05,
         55.03,
         55.11,
         55.21,
@@ -185,7 +184,8 @@
         56.42,
         56.41,
         56.53,
-        56.9
+        56.9,
+        56.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "ts": "2026-12-17T10:57:12Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T10:51:54Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
       "summary": "Trump and Scott Bessent\u2019s involvement in Nvidia, Jensen Huang\u2019s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
       "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
@@ -1028,13 +1042,6 @@
       "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
       "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
       "ts": "2026-12-17T10:07:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-      "summary": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-      "ts": "2026-12-17T10:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T06:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
-      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a \u201cmuch more devastating attack\u201d on elliptic curve cryptography that it has yet to disclose publicly.",
-      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T05:14:29Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45445,
+    "last": 45374,
     "high_24h": 45263,
     "low_24h": 42516,
-    "chg_pct": 4.04
+    "chg_pct": 3.86
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.24,
-    "WTI": 79.16,
-    "VIX": 21.89,
-    "asof": "2026-12-17T10:43:48Z"
+    "DXY": 106.22,
+    "WTI": 79.3,
+    "VIX": 21.94,
+    "asof": "2026-12-17T10:58:45Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T10:43:48Z",
+  "board_asof": "2026-12-17T10:58:45Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
