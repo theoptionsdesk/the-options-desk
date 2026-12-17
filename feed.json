@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:35:55Z",
+  "generated_at": "2026-12-17T22:50:54Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45648,
-      "chg_pct": 3.37,
+      "last": 45753,
+      "chg_pct": 3.99,
       "history": [
-        45498,
         45496,
         45574,
         45550,
@@ -89,16 +88,16 @@
         45932,
         45887,
         45816,
-        45648
+        45648,
+        45753
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1475.27,
-      "chg_pct": 8.71,
+      "last": 1474.11,
+      "chg_pct": 8.72,
       "history": [
-        1465.74,
         1466.74,
         1467.28,
         1466.48,
@@ -137,16 +136,16 @@
         1489.79,
         1488.92,
         1483.81,
-        1475.27
+        1475.27,
+        1474.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.31,
-      "chg_pct": 5.31,
+      "last": 57.34,
+      "chg_pct": 5.41,
       "history": [
-        57.09,
         57.15,
         57.29,
         57.26,
@@ -185,7 +184,8 @@
         57.83,
         57.84,
         57.6,
-        57.31
+        57.31,
+        57.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
+      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "ts": "2026-12-17T22:36:17Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
       "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
@@ -1035,13 +1042,6 @@
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
       "ts": "2026-12-17T22:01:34Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
-      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "ts": "2026-12-17T22:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45607,
+    "last": 45753,
     "high_24h": 46436,
     "low_24h": 43841,
-    "chg_pct": 3.3
+    "chg_pct": 3.99
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.09,
+    "DXY": 106.06,
     "WTI": 80.64,
     "VIX": 20.38,
-    "asof": "2026-12-17T22:21:00Z"
+    "asof": "2026-12-17T22:50:54Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T22:35:55Z",
+  "board_asof": "2026-12-17T22:50:54Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
