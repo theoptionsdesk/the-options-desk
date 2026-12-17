@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:05:53Z",
+  "generated_at": "2026-12-17T22:21:00Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45887,
-      "chg_pct": 4.11,
+      "last": 45816,
+      "chg_pct": 4.18,
       "history": [
-        45406,
         45451,
         45498,
         45496,
@@ -89,16 +88,16 @@
         45945,
         45959,
         45932,
-        45887
+        45887,
+        45816
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1488.92,
-      "chg_pct": 10.04,
+      "last": 1483.81,
+      "chg_pct": 9.95,
       "history": [
-        1462.13,
         1465.65,
         1465.74,
         1466.74,
@@ -137,16 +136,16 @@
         1488.22,
         1490.3,
         1489.79,
-        1488.92
+        1488.92,
+        1483.81
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.84,
-      "chg_pct": 6.82,
+      "last": 57.6,
+      "chg_pct": 6.32,
       "history": [
-        57.13,
         57.12,
         57.09,
         57.15,
@@ -185,7 +184,8 @@
         57.88,
         57.92,
         57.83,
-        57.84
+        57.84,
+        57.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1010,17 +1010,38 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "ts": "2026-12-17T22:15:31Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-17T22:02:28Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
       "ts": "2026-12-17T22:01:34Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cup.",
+      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "ts": "2026-12-17T22:00:01Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T21:53:05Z"
+      "ts": "2026-12-17T21:59:21Z"
     },
     {
       "tag": "CRYPTO",
@@ -1037,32 +1058,11 @@
       "ts": "2026-12-17T21:40:31Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-      "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "ts": "2026-12-17T21:36:52Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
-      "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "ts": "2026-12-17T21:33:21Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
       "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
       "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T20:55:43Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T20:05:06Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45888,
+    "last": 45860,
     "high_24h": 46436,
     "low_24h": 43841,
-    "chg_pct": 4.19
+    "chg_pct": 4.21
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.06,
-    "WTI": 80.62,
+    "DXY": 106.09,
+    "WTI": 80.64,
     "VIX": 20.38,
-    "asof": "2026-12-17T22:05:53Z"
+    "asof": "2026-12-17T22:21:00Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T22:05:53Z",
+  "board_asof": "2026-12-17T22:21:00Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
