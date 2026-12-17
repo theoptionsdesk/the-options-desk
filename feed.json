@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:43:09Z",
+  "generated_at": "2026-12-17T05:58:14Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45043,
-      "chg_pct": 0.22,
+      "last": 45038,
+      "chg_pct": 0.67,
       "history": [
-        43786,
         43755,
         43797,
         43863,
@@ -89,16 +88,16 @@
         45002,
         45001,
         45048,
-        45043
+        45043,
+        45038
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1402.45,
-      "chg_pct": -0.52,
+      "last": 1401.42,
+      "chg_pct": -0.23,
       "history": [
-        1351.33,
         1351.34,
         1350.77,
         1349.96,
@@ -137,16 +136,16 @@
         1396.12,
         1395.11,
         1398.37,
-        1402.45
+        1402.45,
+        1401.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.64,
-      "chg_pct": -0.52,
+      "last": 55.56,
+      "chg_pct": -0.26,
       "history": [
-        53.96,
         53.88,
         53.85,
         53.93,
@@ -185,7 +184,8 @@
         55.49,
         55.45,
         55.55,
-        55.64
+        55.64,
+        55.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1059,10 +1059,10 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-16T22:18:37Z"
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-16T21:44:46Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45048,
+    "last": 45029,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.22
+    "chg_pct": 0.64
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.5,
-    "WTI": 79.95,
+    "WTI": 79.98,
     "VIX": 23.77,
-    "asof": "2026-12-17T05:43:09Z"
+    "asof": "2026-12-17T05:58:14Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T05:43:09Z",
+  "board_asof": "2026-12-17T05:58:14Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
