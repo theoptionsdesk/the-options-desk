@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:42:42Z",
+  "generated_at": "2026-12-17T01:57:46Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45089,
-      "chg_pct": 1.46,
+      "last": 44966,
+      "chg_pct": 0.89,
       "history": [
-        42604,
         42529,
         42695,
         42833,
@@ -89,16 +88,16 @@
         44361,
         44586,
         44591,
-        45089
+        45089,
+        44966
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1390.0,
-      "chg_pct": 0.42,
+      "last": 1390.33,
+      "chg_pct": 0.16,
       "history": [
-        1314.13,
         1314.62,
         1320.33,
         1325.22,
@@ -137,16 +136,16 @@
         1369.08,
         1377.96,
         1378.93,
-        1390.0
+        1390.0,
+        1390.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.05,
-      "chg_pct": 0.12,
+      "last": 55.03,
+      "chg_pct": -0.14,
       "history": [
-        53.1,
         53.04,
         53.14,
         53.38,
@@ -185,7 +184,8 @@
         54.4,
         54.6,
         54.5,
-        55.05
+        55.05,
+        55.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1017,24 +1017,24 @@
     },
     {
       "tag": "MARKETS",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "ts": "2026-12-17T01:34:16Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "ts": "2026-12-17T01:22:57Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
       "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
       "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
       "ts": "2026-12-17T01:16:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "ts": "2026-12-17T01:14:18Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "ts": "2026-12-17T00:52:38Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45100,
+    "last": 44974,
     "high_24h": 45154,
     "low_24h": 42516,
-    "chg_pct": 1.54
+    "chg_pct": 0.89
   },
   "macro": {
     "10Y": 4.89,
     "DXY": 106.5,
-    "WTI": 79.05,
+    "WTI": 79.17,
     "VIX": 23.77,
-    "asof": "2026-12-17T01:42:42Z"
+    "asof": "2026-12-17T01:57:46Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T01:42:42Z",
+  "board_asof": "2026-12-17T01:57:46Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
