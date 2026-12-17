@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:27:50Z",
+  "generated_at": "2026-12-17T03:42:54Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44804,
-      "chg_pct": 0.27,
+      "last": 45026,
+      "chg_pct": 0.61,
       "history": [
-        43484,
         43534,
         43555,
         43748,
@@ -89,16 +88,16 @@
         44700,
         44879,
         44808,
-        44804
+        44804,
+        45026
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1391.81,
-      "chg_pct": -0.4,
+      "last": 1396.3,
+      "chg_pct": -0.25,
       "history": [
-        1341.45,
         1343.75,
         1344.89,
         1349.77,
@@ -137,16 +136,16 @@
         1389.5,
         1393.36,
         1391.82,
-        1391.81
+        1391.81,
+        1396.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.26,
-      "chg_pct": -0.73,
+      "last": 55.5,
+      "chg_pct": -0.53,
       "history": [
-        53.77,
         53.81,
         53.61,
         53.75,
@@ -185,7 +184,8 @@
         55.14,
         55.34,
         55.25,
-        55.26
+        55.26,
+        55.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -208,7 +208,7 @@
         694.39,
         697.06,
         696.65,
-        697.47,
+        697.46,
         696.77,
         697.56,
         697.49,
@@ -350,7 +350,7 @@
         257.45,
         257.96,
         257.9,
-        258.89,
+        258.9,
         258.62,
         259.0,
         258.63,
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
-      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "ts": "2026-12-17T03:15:57Z"
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "summary": "Singapore\u2019s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China\u2019s robotics industry faces a shakeout.",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "ts": "2026-12-17T03:40:41Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-      "summary": "Singapore\u2019s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China\u2019s robotics industry faces a shakeout.",
-      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-      "ts": "2026-12-17T02:09:37Z"
+      "title": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "ts": "2026-12-17T03:34:14Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44802,
+    "last": 44928,
     "high_24h": 45226,
     "low_24h": 42516,
-    "chg_pct": 0.23
+    "chg_pct": 0.53
   },
   "macro": {
     "10Y": 4.89,
-    "DXY": 106.48,
-    "WTI": 79.84,
+    "DXY": 106.47,
+    "WTI": 79.87,
     "VIX": 23.77,
-    "asof": "2026-12-17T03:27:50Z"
+    "asof": "2026-12-17T03:42:54Z"
   },
   "pulse": null,
   "today_label": "Wed 12/16",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-17T03:27:50Z",
+  "board_asof": "2026-12-17T03:42:54Z",
   "desk_tracker": {
     "date": "2026-12-16",
     "phase": "session",
