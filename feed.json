@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:54:41Z",
+  "generated_at": "2026-12-18T22:09:47Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45672,
-      "chg_pct": -0.58,
+      "last": 45986,
+      "chg_pct": 0.46,
       "history": [
-        44949,
         45014,
         45035,
         45087,
@@ -89,16 +88,16 @@
         45589,
         45567,
         45586,
-        45672
+        45672,
+        45986
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1501.76,
-      "chg_pct": 0.74,
+      "last": 1526.3,
+      "chg_pct": 2.64,
       "history": [
-        1475.65,
         1477.47,
         1482.08,
         1484.74,
@@ -137,16 +136,16 @@
         1495.4,
         1494.83,
         1499.98,
-        1501.76
+        1501.76,
+        1526.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.47,
-      "chg_pct": -0.63,
+      "last": 58.25,
+      "chg_pct": 0.96,
       "history": [
-        55.86,
         55.96,
         56.07,
         56.0,
@@ -185,7 +184,8 @@
         57.22,
         57.24,
         57.37,
-        57.47
+        57.47,
+        58.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "ts": "2026-12-18T22:02:13Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T21:58:56Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
       "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
       "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
       "ts": "2026-12-18T21:47:27Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "ts": "2026-12-18T21:44:21Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
       "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T20:49:01Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T20:42:03Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45672,
-    "high_24h": 45936,
+    "last": 45989,
+    "high_24h": 46104,
     "low_24h": 43849,
-    "chg_pct": -0.58
+    "chg_pct": 0.38
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.45,
-    "WTI": 81.08,
+    "DXY": 106.44,
+    "WTI": 81.06,
     "VIX": 17.39,
-    "asof": "2026-12-18T21:54:41Z"
+    "asof": "2026-12-18T22:09:47Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T21:54:41Z",
+  "board_asof": "2026-12-18T22:09:47Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
