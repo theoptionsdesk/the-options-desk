@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:37:47Z",
+  "generated_at": "2026-12-18T12:52:48Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44428,
-      "chg_pct": -2.99,
+      "last": 44371,
+      "chg_pct": -2.86,
       "history": [
-        44683,
         44704,
         44692,
         44683,
@@ -89,16 +88,16 @@
         44470,
         44503,
         44468,
-        44428
+        44428,
+        44371
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1436.79,
-      "chg_pct": -0.35,
+      "last": 1434.1,
+      "chg_pct": -0.48,
       "history": [
-        1426.28,
         1426.58,
         1427.35,
         1426.43,
@@ -137,16 +136,16 @@
         1440.65,
         1438.44,
         1439.09,
-        1436.79
+        1436.79,
+        1434.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.24,
-      "chg_pct": -3.08,
+      "last": 55.26,
+      "chg_pct": -3.01,
       "history": [
-        55.53,
         55.48,
         55.58,
         55.59,
@@ -185,7 +184,8 @@
         55.26,
         55.3,
         55.31,
-        55.24
+        55.24,
+        55.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "ts": "2026-12-18T12:41:17Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "How managers can coach their teams as AI changes the job",
       "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
@@ -1034,13 +1041,6 @@
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
       "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "ts": "2026-12-18T12:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
-      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang\u2019s return as chief executive was announced in November.",
-      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
       "ts": "2026-12-18T12:00:01Z"
     },
     {
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44458,
+    "last": 44392,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.92
+    "chg_pct": -2.86
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.16,
-    "WTI": 80.13,
-    "VIX": 20.71,
-    "asof": "2026-12-18T12:37:47Z"
+    "DXY": 106.14,
+    "WTI": 80.32,
+    "VIX": 20.73,
+    "asof": "2026-12-18T12:52:48Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T12:37:47Z",
+  "board_asof": "2026-12-18T12:52:48Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
