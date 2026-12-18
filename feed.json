@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:07:48Z",
+  "generated_at": "2026-12-18T10:22:35Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44259,
-      "chg_pct": -1.77,
+      "last": 44226,
+      "chg_pct": -2.08,
       "history": [
-        45208,
         45250,
         45347,
         45295,
@@ -89,16 +88,16 @@
         44663,
         44474,
         44259,
-        44259
+        44259,
+        44226
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1422.17,
-      "chg_pct": 0.92,
+      "last": 1424.96,
+      "chg_pct": 0.95,
       "history": [
-        1451.93,
         1448.67,
         1452.01,
         1451.67,
@@ -137,16 +136,16 @@
         1432.78,
         1428.43,
         1422.17,
-        1422.17
+        1422.17,
+        1424.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.88,
-      "chg_pct": -2.66,
+      "last": 54.92,
+      "chg_pct": -2.8,
       "history": [
-        56.46,
         56.31,
         56.33,
         56.28,
@@ -185,7 +184,8 @@
         55.33,
         55.18,
         54.88,
-        54.88
+        54.88,
+        54.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "ts": "2026-12-18T10:20:37Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
       "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
       "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
       "ts": "2026-12-18T10:01:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "ts": "2026-12-18T09:54:53Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44251,
+    "last": 44255,
     "high_24h": 46436,
     "low_24h": 44296,
-    "chg_pct": -1.8
+    "chg_pct": -2.09
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.05,
-    "WTI": 80.26,
-    "VIX": 20.83,
-    "asof": "2026-12-18T10:07:48Z"
+    "DXY": 106.12,
+    "WTI": 80.29,
+    "VIX": 20.84,
+    "asof": "2026-12-18T10:22:35Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T10:07:48Z",
+  "board_asof": "2026-12-18T10:22:35Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
