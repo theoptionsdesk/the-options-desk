@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:22:05Z",
+  "generated_at": "2026-12-18T07:37:10Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44813,
-      "chg_pct": -0.72,
+      "last": 44815,
+      "chg_pct": -0.8,
       "history": [
-        45648,
         45753,
         45523,
         45523,
@@ -89,16 +88,16 @@
         44791,
         44856,
         44845,
-        44813
+        44813,
+        44815
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1428.6,
-      "chg_pct": 1.51,
+      "last": 1429.4,
+      "chg_pct": 1.7,
       "history": [
-        1475.27,
         1474.11,
         1466.66,
         1466.66,
@@ -137,16 +136,16 @@
         1427.74,
         1429.07,
         1430.24,
-        1428.6
+        1428.6,
+        1429.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.63,
-      "chg_pct": -0.68,
+      "last": 55.59,
+      "chg_pct": -1.08,
       "history": [
-        57.31,
         57.34,
         57.12,
         57.12,
@@ -185,7 +184,8 @@
         55.63,
         55.68,
         55.72,
-        55.63
+        55.63,
+        55.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "ts": "2026-12-18T07:24:26Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T07:24:15Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
       "summary": "The threat of a first-ever strike looms over South Korea\u2019s central bank amid opposition to its potential relocation outside Seoul.",
       "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
       "ts": "2026-12-18T06:19:28Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "ts": "2026-12-18T06:00:02Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
       "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T01:45:14Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T00:18:02Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44813,
+    "last": 44815,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.8
+    "chg_pct": -0.76
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.91,
-    "WTI": 80.61,
+    "DXY": 106.02,
+    "WTI": 80.67,
     "VIX": 20.38,
-    "asof": "2026-12-18T07:22:05Z"
+    "asof": "2026-12-18T07:37:10Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T07:22:05Z",
+  "board_asof": "2026-12-18T07:37:10Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
