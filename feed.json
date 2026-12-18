@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:06:13Z",
+  "generated_at": "2026-12-18T00:21:13Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45005,
-      "chg_pct": 2.36,
+      "last": 45310,
+      "chg_pct": 3.23,
       "history": [
-        46069,
         46187,
         46218,
         46245,
@@ -89,16 +88,16 @@
         44979,
         44665,
         44872,
-        45005
+        45005,
+        45310
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1444.94,
-      "chg_pct": 6.37,
+      "last": 1454.28,
+      "chg_pct": 7.22,
       "history": [
-        1498.05,
         1499.28,
         1500.79,
         1495.73,
@@ -137,16 +136,16 @@
         1447.09,
         1432.96,
         1439.59,
-        1444.94
+        1444.94,
+        1454.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.31,
-      "chg_pct": 4.04,
+      "last": 56.66,
+      "chg_pct": 4.76,
       "history": [
-        58.31,
         58.17,
         58.21,
         58.21,
@@ -185,7 +184,8 @@
         56.31,
         55.93,
         56.07,
-        56.31
+        56.31,
+        56.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T00:18:02Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
@@ -1056,13 +1063,6 @@
       "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
       "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T21:44:08Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
-      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T20:55:43Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44984,
+    "last": 45307,
     "high_24h": 46436,
     "low_24h": 44303,
-    "chg_pct": 2.31
+    "chg_pct": 3.19
   },
   "macro": {
     "10Y": 4.97,
     "DXY": 106.03,
-    "WTI": 80.43,
+    "WTI": 80.55,
     "VIX": 20.38,
-    "asof": "2026-12-18T00:06:13Z"
+    "asof": "2026-12-18T00:21:13Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T00:06:13Z",
+  "board_asof": "2026-12-18T00:21:13Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
