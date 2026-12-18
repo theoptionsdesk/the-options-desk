@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:52:48Z",
+  "generated_at": "2026-12-18T13:07:52Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44371,
-      "chg_pct": -2.86,
+      "last": 44263,
+      "chg_pct": -2.87,
       "history": [
-        44704,
         44692,
         44683,
         44683,
@@ -89,16 +88,16 @@
         44503,
         44468,
         44428,
-        44371
+        44371,
+        44263
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1434.1,
-      "chg_pct": -0.48,
+      "last": 1431.72,
+      "chg_pct": -0.81,
       "history": [
-        1426.58,
         1427.35,
         1426.43,
         1426.43,
@@ -137,16 +136,16 @@
         1438.44,
         1439.09,
         1436.79,
-        1434.1
+        1434.1,
+        1431.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.26,
-      "chg_pct": -3.01,
+      "last": 55.11,
+      "chg_pct": -3.52,
       "history": [
-        55.48,
         55.58,
         55.59,
         55.59,
@@ -185,7 +184,8 @@
         55.3,
         55.31,
         55.24,
-        55.26
+        55.26,
+        55.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "ts": "2026-12-18T12:56:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Darden Restaurants\u2019 sales rise 6% as Olive Garden bounces back",
+      "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "ts": "2026-12-18T12:55:10Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
       "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
@@ -1023,25 +1037,11 @@
       "ts": "2026-12-18T12:36:59Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "ts": "2026-12-18T12:10:24Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
       "summary": "Liquidation revenue from December\u2019s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
       "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T12:00:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "ts": "2026-12-18T12:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,182 +1092,182 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44392,
+    "last": 44267,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.86
+    "chg_pct": -2.87
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.14,
-    "WTI": 80.32,
-    "VIX": 20.73,
-    "asof": "2026-12-18T12:52:48Z"
+    "DXY": 106.18,
+    "WTI": 80.36,
+    "VIX": 20.72,
+    "asof": "2026-12-18T13:07:52Z"
   },
   "pulse": null,
-  "today_label": "Thu 12/17",
+  "today_label": "Fri 12/18",
   "narrative_line": null,
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T12:52:48Z",
+  "board_asof": "2026-12-18T13:07:52Z",
   "desk_tracker": {
-    "date": "2026-12-17",
-    "phase": "session",
-    "asof": "3:00 PM CT (5-minute bars)",
+    "date": "2026-12-18",
+    "phase": "premarket",
+    "asof": "7:05 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 719.05,
-        "chg_pct": 3.3,
-        "ref": 715.07,
-        "ref_name": "VWAP",
-        "state": "above"
+        "price": 714.73,
+        "chg_pct": -0.61,
+        "ref": 719.09,
+        "ref_name": "prior close",
+        "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 667.55,
-        "chg_pct": 4.49,
-        "ref": 662.27,
-        "ref_name": "VWAP",
-        "state": "above"
+        "price": 663.44,
+        "chg_pct": -0.62,
+        "ref": 667.55,
+        "ref_name": "prior close",
+        "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 137.95,
-        "chg_pct": 12.1,
-        "ref": 135.95,
-        "ref_name": "VWAP",
-        "state": "above"
+        "price": 136.08,
+        "chg_pct": -1.36,
+        "ref": 137.95,
+        "ref_name": "prior close",
+        "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 328.7,
-        "chg_pct": 0.68,
-        "ref": 327.97,
-        "ref_name": "VWAP",
+        "price": 329.78,
+        "chg_pct": 0.33,
+        "ref": 328.7,
+        "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 439.51,
-        "chg_pct": 4.18,
-        "ref": 439.0,
-        "ref_name": "VWAP",
+        "price": 442.2,
+        "chg_pct": 0.61,
+        "ref": 439.51,
+        "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 259.6,
-        "chg_pct": 3.8,
-        "ref": 258.29,
-        "ref_name": "VWAP",
-        "state": "above"
-      },
-      {
-        "sym": "META",
-        "price": 703.84,
-        "chg_pct": 3.77,
-        "ref": 703.84,
-        "ref_name": "VWAP",
+        "price": 259.5,
+        "chg_pct": -0.04,
+        "ref": 259.6,
+        "ref_name": "prior close",
         "state": "at"
       },
       {
-        "sym": "GOOGL",
-        "price": 279.85,
-        "chg_pct": 5.25,
-        "ref": 278.17,
-        "ref_name": "VWAP",
+        "sym": "META",
+        "price": 706.7,
+        "chg_pct": 0.41,
+        "ref": 703.84,
+        "ref_name": "prior close",
         "state": "above"
+      },
+      {
+        "sym": "GOOGL",
+        "price": 277.02,
+        "chg_pct": -1.01,
+        "ref": 279.85,
+        "ref_name": "prior close",
+        "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 389.05,
-        "chg_pct": 8.15,
-        "ref": 383.53,
-        "ref_name": "VWAP",
-        "state": "above"
+        "price": 383.92,
+        "chg_pct": -1.32,
+        "ref": 389.05,
+        "ref_name": "prior close",
+        "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 376.1,
-        "chg_pct": 3.48,
-        "ref": 377.04,
-        "ref_name": "VWAP",
+        "price": 374.35,
+        "chg_pct": -0.47,
+        "ref": 376.1,
+        "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 468.1,
-        "chg_pct": 8.42,
-        "ref": 461.32,
-        "ref_name": "VWAP",
-        "state": "above"
+        "price": 460.0,
+        "chg_pct": -1.73,
+        "ref": 468.1,
+        "ref_name": "prior close",
+        "state": "below"
       }
     ],
     "levels": {
       "SPY": [
         {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 705.73,
-          "dist": -13.32
-        },
-        {
-          "key": "PML",
-          "name": "Premarket low",
-          "px": 702.34,
-          "dist": -16.71
-        },
-        {
           "key": "PDH",
           "name": "Prior-day high",
-          "px": 698.62,
-          "dist": -20.43
+          "px": 719.23,
+          "dist": 4.5
         },
         {
           "key": "PDC",
           "name": "Prior close",
-          "px": 696.09,
-          "dist": -22.96
+          "px": 719.09,
+          "dist": 4.36
+        },
+        {
+          "key": "PMH",
+          "name": "Premarket high",
+          "px": 716.04,
+          "dist": 1.31
+        },
+        {
+          "key": "PML",
+          "name": "Premarket low",
+          "px": 713.31,
+          "dist": -1.42
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
-          "px": 687.76,
-          "dist": -31.29
+          "px": 704.86,
+          "dist": -9.87
         }
       ],
       "QQQ": [
         {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 652.0,
-          "dist": -15.55
-        },
-        {
           "key": "PDH",
           "name": "Prior-day high",
-          "px": 641.92,
-          "dist": -25.63
+          "px": 667.67,
+          "dist": 4.23
         },
         {
           "key": "PDC",
           "name": "Prior close",
-          "px": 638.85,
-          "dist": -28.7
+          "px": 667.55,
+          "dist": 4.11
+        },
+        {
+          "key": "PMH",
+          "name": "Premarket high",
+          "px": 666.89,
+          "dist": 3.45
         },
         {
           "key": "PML",
           "name": "Premarket low",
-          "px": 638.46,
-          "dist": -29.09
+          "px": 662.02,
+          "dist": -1.42
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
-          "px": 627.83,
-          "dist": -39.72
+          "px": 650.19,
+          "dist": -13.25
         }
       ]
     },
@@ -1275,176 +1275,17 @@
     "oi_asof": null
   },
   "desk_notes": {
-    "date": "2026-12-17",
-    "asof": "3:00 PM CT",
+    "date": "2026-12-18",
+    "phase": "premarket",
+    "asof": "7:05 AM CT",
     "notes": [
       {
-        "t": "8:30 AM CT",
-        "iso": "2026-12-17T14:30:00Z",
+        "t": "7:05 AM CT",
+        "iso": "",
         "sym": "",
-        "kind": "open",
-        "tone": "good",
-        "text": "Open: SPY 704.91 (+1.27%), QQQ 650.73 (+1.86%) vs yesterday's close."
-      },
-      {
-        "t": "8:45 AM CT",
-        "iso": "2026-12-17T14:45:00Z",
-        "sym": "QQQ",
-        "kind": "level",
-        "tone": "good",
-        "text": "QQQ broke above the premarket high (652.00) and held it for three 5-minute closes."
-      },
-      {
-        "t": "8:45 AM CT",
-        "iso": "2026-12-17T14:45:00Z",
-        "sym": "SPY",
-        "kind": "level",
-        "tone": "good",
-        "text": "SPY broke above the premarket high (705.73) and held it for three 5-minute closes."
-      },
-      {
-        "t": "9:05 AM CT",
-        "iso": "2026-12-17T15:05:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 658.36."
-      },
-      {
-        "t": "9:05 AM CT",
-        "iso": "2026-12-17T15:05:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 711.54."
-      },
-      {
-        "t": "10:00 AM CT",
-        "iso": "2026-12-17T16:00:00Z",
-        "sym": "",
-        "kind": "breadth",
-        "tone": "good",
-        "text": "Leaders: 6 of 9 above their VWAP. Strongest NVDA +9.01%, weakest AAPL +0.02% on the day."
-      },
-      {
-        "t": "10:10 AM CT",
-        "iso": "2026-12-17T16:10:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 660.23."
-      },
-      {
-        "t": "10:10 AM CT",
-        "iso": "2026-12-17T16:10:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 713.16."
-      },
-      {
-        "t": "11:00 AM CT",
-        "iso": "2026-12-17T17:00:00Z",
-        "sym": "",
-        "kind": "breadth",
-        "tone": "good",
-        "text": "Leaders: 9 of 9 above their VWAP. Strongest NVDA +10.73%, weakest AAPL +0.76% on the day."
-      },
-      {
-        "t": "11:10 AM CT",
-        "iso": "2026-12-17T17:10:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 664.30."
-      },
-      {
-        "t": "11:10 AM CT",
-        "iso": "2026-12-17T17:10:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 716.53."
-      },
-      {
-        "t": "12:00 PM CT",
-        "iso": "2026-12-17T18:00:00Z",
-        "sym": "",
-        "kind": "breadth",
-        "tone": "good",
-        "text": "Leaders: 8 of 9 above their VWAP. Strongest NVDA +10.87%, weakest AAPL +0.87% on the day."
-      },
-      {
-        "t": "12:10 PM CT",
-        "iso": "2026-12-17T18:10:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 665.07."
-      },
-      {
-        "t": "12:20 PM CT",
-        "iso": "2026-12-17T18:20:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 717.42."
-      },
-      {
-        "t": "1:00 PM CT",
-        "iso": "2026-12-17T19:00:00Z",
-        "sym": "",
-        "kind": "breadth",
-        "tone": "good",
-        "text": "Leaders: 8 of 9 above their VWAP. Strongest NVDA +11.66%, weakest AAPL +0.76% on the day."
-      },
-      {
-        "t": "2:00 PM CT",
-        "iso": "2026-12-17T20:00:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 666.25."
-      },
-      {
-        "t": "2:00 PM CT",
-        "iso": "2026-12-17T20:00:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 718.45."
-      },
-      {
-        "t": "2:00 PM CT",
-        "iso": "2026-12-17T20:00:00Z",
-        "sym": "",
-        "kind": "breadth",
-        "tone": "good",
-        "text": "Leaders: 8 of 9 above their VWAP. Strongest NVDA +12.35%, weakest AAPL +0.73% on the day."
-      },
-      {
-        "t": "3:00 PM CT",
-        "iso": "2026-12-17T21:00:00Z",
-        "sym": "QQQ",
-        "kind": "high",
-        "tone": "good",
-        "text": "QQQ made a new high of the day at 667.67."
-      },
-      {
-        "t": "3:00 PM CT",
-        "iso": "2026-12-17T21:00:00Z",
-        "sym": "SPY",
-        "kind": "high",
-        "tone": "good",
-        "text": "SPY made a new high of the day at 719.24."
-      },
-      {
-        "t": "3:00 PM CT",
-        "iso": "2026-12-17T21:00:00Z",
-        "sym": "",
-        "kind": "close",
-        "tone": "good",
-        "text": "Close: SPY 719.05 (+3.30%), QQQ 667.55 (+4.49%). 9 of 9 leaders finished green."
+        "kind": "premarket",
+        "tone": "bad",
+        "text": "Premarket: SPY 714.73 (-0.61%), QQQ 663.44 (-0.62%) vs yesterday's close. Range so far: SPY 713.31-716.04, QQQ 662.02-666.89. Leaders: 3 of 9 green; up most MSFT +0.61%, META +0.41%; down most SMH -1.73%, NVDA -1.36%."
       }
     ]
   },
