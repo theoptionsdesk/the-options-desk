@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T05:52:16Z",
+  "generated_at": "2026-12-18T06:07:03Z",
   "session": {
-    "day_label": "THU",
+    "day_label": "FRI",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-18T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44789,
-      "chg_pct": -0.34,
+      "last": 44874,
+      "chg_pct": -0.3,
       "history": [
-        46089,
         45945,
         45959,
         45932,
@@ -89,16 +88,16 @@
         44552,
         44580,
         44645,
-        44789
+        44789,
+        44874
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1430.75,
-      "chg_pct": 2.18,
+      "last": 1433.35,
+      "chg_pct": 2.22,
       "history": [
-        1490.99,
         1488.22,
         1490.3,
         1489.79,
@@ -137,16 +136,16 @@
         1425.32,
         1425.3,
         1427.24,
-        1430.75
+        1430.75,
+        1433.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.63,
-      "chg_pct": 0.23,
+      "last": 55.72,
+      "chg_pct": 0.13,
       "history": [
-        57.98,
         57.88,
         57.92,
         57.83,
@@ -185,7 +184,8 @@
         55.45,
         55.43,
         55.48,
-        55.63
+        55.63,
+        55.72
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "ts": "2026-12-18T06:00:02Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T06:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "How managers can coach their teams as AI changes the job",
       "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
       "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-18T03:58:03Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "ts": "2026-12-18T01:48:52Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
       "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
@@ -1056,13 +1063,6 @@
       "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
       "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T00:18:02Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
-      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T22:02:28Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44786,
+    "last": 44874,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.39
+    "chg_pct": -0.36
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.89,
-    "WTI": 80.68,
+    "DXY": 105.9,
+    "WTI": 80.55,
     "VIX": 20.38,
-    "asof": "2026-12-18T05:52:16Z"
+    "asof": "2026-12-18T06:07:03Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T05:52:16Z",
+  "board_asof": "2026-12-18T06:07:03Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
