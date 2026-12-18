@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:40:00Z",
+  "generated_at": "2026-12-18T21:54:41Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45586,
-      "chg_pct": -0.65,
+      "last": 45672,
+      "chg_pct": -0.58,
       "history": [
-        44968,
         44949,
         45014,
         45035,
@@ -89,16 +88,16 @@
         45537,
         45589,
         45567,
-        45586
+        45586,
+        45672
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1499.98,
-      "chg_pct": 0.61,
+      "last": 1501.76,
+      "chg_pct": 0.74,
       "history": [
-        1470.76,
         1475.65,
         1477.47,
         1482.08,
@@ -137,16 +136,16 @@
         1494.79,
         1495.4,
         1494.83,
-        1499.98
+        1499.98,
+        1501.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.37,
-      "chg_pct": -0.85,
+      "last": 57.47,
+      "chg_pct": -0.63,
       "history": [
-        55.92,
         55.86,
         55.96,
         56.07,
@@ -185,7 +184,8 @@
         57.17,
         57.22,
         57.24,
-        57.37
+        57.37,
+        57.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.1,
+        726.11,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.63,
+        726.65,
         726.68,
-        727.01,
+        727.02,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.79,
+        265.8,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.71,
+        264.67,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.33,
+        393.42,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "ts": "2026-12-18T21:47:27Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "ts": "2026-12-18T21:44:21Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
       "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
       "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
@@ -1028,13 +1042,6 @@
       "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
       "ts": "2026-12-18T21:27:34Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "ts": "2026-12-18T21:26:06Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
       "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T20:42:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "ts": "2026-12-18T20:06:55Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45586,
+    "last": 45672,
     "high_24h": 45936,
     "low_24h": 43849,
-    "chg_pct": -0.6
+    "chg_pct": -0.58
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.44,
-    "WTI": 81.03,
+    "DXY": 106.45,
+    "WTI": 81.08,
     "VIX": 17.39,
-    "asof": "2026-12-18T21:40:00Z"
+    "asof": "2026-12-18T21:54:41Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T21:40:00Z",
+  "board_asof": "2026-12-18T21:54:41Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
