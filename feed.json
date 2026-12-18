@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:09:28Z",
+  "generated_at": "2026-12-18T21:24:26Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45537,
-      "chg_pct": -1.22,
+      "last": 45589,
+      "chg_pct": -0.72,
       "history": [
-        44709,
         44836,
         45259,
         44968,
@@ -89,16 +88,16 @@
         45465,
         45559,
         45591,
-        45537
+        45537,
+        45589
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1494.79,
-      "chg_pct": 0.26,
+      "last": 1495.4,
+      "chg_pct": 0.52,
       "history": [
-        1458.31,
         1466.09,
         1477.03,
         1470.76,
@@ -137,16 +136,16 @@
         1492.72,
         1494.4,
         1497.02,
-        1494.79
+        1494.79,
+        1495.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.17,
-      "chg_pct": -1.46,
+      "last": 57.22,
+      "chg_pct": -1.21,
       "history": [
-        55.41,
         55.58,
         55.94,
         55.92,
@@ -185,14 +184,15 @@
         57.18,
         57.23,
         57.24,
-        57.17
+        57.17,
+        57.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 727.33,
-      "chg_pct": 1.47,
+      "last": 727.39,
+      "chg_pct": 1.48,
       "history": [
         726.0,
         725.49,
@@ -231,9 +231,9 @@
         726.95,
         726.84,
         726.47,
-        727.05,
-        727.3,
-        727.33
+        727.03,
+        727.31,
+        727.39
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -328,7 +328,7 @@
         495.86,
         495.47,
         495.78,
-        495.39,
+        495.38,
         495.51
       ],
       "status": "no setup",
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.8
       ],
@@ -383,10 +383,9 @@
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 18.47,
-      "chg_pct": -5.09,
+      "last": 18.45,
+      "chg_pct": -5.19,
       "history": [
-        18.93,
         18.96,
         18.99,
         19.03,
@@ -425,7 +424,8 @@
         18.55,
         18.54,
         18.54,
-        18.47
+        18.48,
+        18.45
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1000,7 +1000,7 @@
         59.98,
         59.97,
         60.12,
-        60.06,
+        60.07,
         60.07
       ],
       "status": "watching",
@@ -1008,6 +1008,13 @@
     }
   },
   "news": [
+    {
+      "tag": "CRYPTO",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T21:09:22Z"
+    },
     {
       "tag": "CRYPTO",
       "title": "French Parliament passes 2027 budget without stablecoin swap tax",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
       "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T17:40:44Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T14:43:56Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45517,
+    "last": 45589,
     "high_24h": 45936,
     "low_24h": 43849,
-    "chg_pct": -1.18
+    "chg_pct": -0.72
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.47,
-    "WTI": 80.91,
-    "VIX": 17.5,
-    "asof": "2026-12-18T21:09:28Z"
+    "DXY": 106.42,
+    "WTI": 81.01,
+    "VIX": 17.21,
+    "asof": "2026-12-18T21:24:26Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T21:09:28Z",
+  "board_asof": "2026-12-18T21:24:26Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
