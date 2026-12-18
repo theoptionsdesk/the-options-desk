@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:37:36Z",
+  "generated_at": "2026-12-18T11:52:44Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44440,
-      "chg_pct": -2.76,
+      "last": 44470,
+      "chg_pct": -2.65,
       "history": [
-        44404,
         44618,
         44452,
         44583,
@@ -89,16 +88,16 @@
         44592,
         44585,
         44474,
-        44440
+        44440,
+        44470
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.43,
-      "chg_pct": 0.7,
+      "last": 1440.65,
+      "chg_pct": 0.62,
       "history": [
-        1417.88,
         1424.71,
         1418.68,
         1424.9,
@@ -137,16 +136,16 @@
         1441.81,
         1440.76,
         1440.83,
-        1440.43
+        1440.43,
+        1440.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.29,
-      "chg_pct": -2.73,
+      "last": 55.26,
+      "chg_pct": -3.0,
       "history": [
-        55.28,
         55.47,
         55.31,
         55.45,
@@ -185,7 +184,8 @@
         55.41,
         55.42,
         55.32,
-        55.29
+        55.29,
+        55.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "ts": "2026-12-18T11:51:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
       "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
@@ -1035,13 +1042,6 @@
       "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
       "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T09:54:19Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "ts": "2026-12-18T07:24:26Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44458,
+    "last": 44479,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.73
+    "chg_pct": -2.68
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.11,
-    "WTI": 80.11,
-    "VIX": 20.85,
-    "asof": "2026-12-18T11:37:36Z"
+    "DXY": 106.09,
+    "WTI": 80.16,
+    "VIX": 20.83,
+    "asof": "2026-12-18T11:52:44Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T11:37:36Z",
+  "board_asof": "2026-12-18T11:52:44Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
