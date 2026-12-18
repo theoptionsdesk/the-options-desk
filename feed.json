@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:06:28Z",
+  "generated_at": "2026-12-18T03:21:28Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44618,
-      "chg_pct": -0.29,
+      "last": 44452,
+      "chg_pct": -0.76,
       "history": [
-        46118,
         46144,
         46097,
         45891,
@@ -89,16 +88,16 @@
         44826,
         44448,
         44404,
-        44618
+        44618,
+        44452
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1424.71,
-      "chg_pct": 2.41,
+      "last": 1418.68,
+      "chg_pct": 2.03,
       "history": [
-        1484.3,
         1488.28,
         1489.52,
         1482.43,
@@ -137,16 +136,16 @@
         1433.37,
         1423.33,
         1417.88,
-        1424.71
+        1424.71,
+        1418.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.47,
-      "chg_pct": 0.46,
+      "last": 55.31,
+      "chg_pct": 0.21,
       "history": [
-        57.77,
         57.83,
         57.97,
         57.69,
@@ -185,7 +184,8 @@
         55.68,
         55.22,
         55.28,
-        55.47
+        55.47,
+        55.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "ts": "2026-12-18T02:27:51Z"
+      "ts": "2026-12-18T03:10:30Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44620,
+    "last": 44452,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.25
+    "chg_pct": -0.74
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.97,
-    "WTI": 80.72,
+    "DXY": 105.95,
+    "WTI": 80.66,
     "VIX": 20.38,
-    "asof": "2026-12-18T03:06:28Z"
+    "asof": "2026-12-18T03:21:28Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T03:06:28Z",
+  "board_asof": "2026-12-18T03:21:28Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
