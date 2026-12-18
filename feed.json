@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:52:23Z",
+  "generated_at": "2026-12-18T10:07:28Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44474,
-      "chg_pct": -1.11,
+      "last": 44259,
+      "chg_pct": -1.77,
       "history": [
-        45316,
         45163,
         45208,
         45250,
@@ -89,16 +88,16 @@
         44650,
         44530,
         44663,
-        44474
+        44474,
+        44259
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1428.43,
-      "chg_pct": 1.43,
+      "last": 1422.17,
+      "chg_pct": 0.92,
       "history": [
-        1450.78,
         1447.9,
         1451.93,
         1448.67,
@@ -137,16 +136,16 @@
         1432.92,
         1428.23,
         1432.78,
-        1428.43
+        1428.43,
+        1422.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.18,
-      "chg_pct": -2.19,
+      "last": 54.88,
+      "chg_pct": -2.66,
       "history": [
-        56.53,
         56.37,
         56.46,
         56.31,
@@ -185,7 +184,8 @@
         55.34,
         55.18,
         55.33,
-        55.18
+        55.18,
+        54.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1010,6 +1010,27 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "ts": "2026-12-18T10:01:37Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "ts": "2026-12-18T09:54:53Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
+      "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T09:54:19Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
       "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
       "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
@@ -1037,32 +1058,11 @@
       "ts": "2026-12-18T06:00:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "How managers can coach their teams as AI changes the job",
-      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "ts": "2026-12-18T05:01:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "ts": "2026-12-18T05:00:52Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
       "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
       "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T04:43:46Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
-      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T01:45:14Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44474,
+    "last": 44251,
     "high_24h": 46436,
-    "low_24h": 44315,
-    "chg_pct": -1.17
+    "low_24h": 44296,
+    "chg_pct": -1.8
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.07,
-    "WTI": 80.04,
-    "VIX": 20.79,
-    "asof": "2026-12-18T09:52:23Z"
+    "DXY": 106.06,
+    "WTI": 80.24,
+    "VIX": 20.83,
+    "asof": "2026-12-18T10:07:28Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T09:52:23Z",
+  "board_asof": "2026-12-18T10:07:28Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
