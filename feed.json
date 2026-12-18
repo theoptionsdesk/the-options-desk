@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:52:44Z",
+  "generated_at": "2026-12-18T12:07:46Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44470,
-      "chg_pct": -2.65,
+      "last": 44503,
+      "chg_pct": -2.62,
       "history": [
-        44618,
         44452,
         44583,
         44683,
@@ -89,16 +88,16 @@
         44585,
         44474,
         44440,
-        44470
+        44470,
+        44503
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.65,
-      "chg_pct": 0.62,
+      "last": 1438.44,
+      "chg_pct": 0.39,
       "history": [
-        1424.71,
         1418.68,
         1424.9,
         1426.28,
@@ -137,16 +136,16 @@
         1440.76,
         1440.83,
         1440.43,
-        1440.65
+        1440.65,
+        1438.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.26,
-      "chg_pct": -3.0,
+      "last": 55.3,
+      "chg_pct": -3.12,
       "history": [
-        55.47,
         55.31,
         55.45,
         55.53,
@@ -185,7 +184,8 @@
         55.42,
         55.32,
         55.29,
-        55.26
+        55.26,
+        55.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "ts": "2026-12-18T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "ts": "2026-12-18T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang\u2019s return as chief executive was announced in November.",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "ts": "2026-12-18T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
       "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
       "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
       "ts": "2026-12-18T11:51:24Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "ts": "2026-12-18T11:36:18Z"
     },
     {
       "tag": "CRYPTO",
@@ -1028,13 +1042,6 @@
       "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
       "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T11:03:17Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "ts": "2026-12-18T10:34:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1049,13 +1056,6 @@
       "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
       "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T07:24:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
-      "summary": "The threat of a first-ever strike looms over South Korea\u2019s central bank amid opposition to its potential relocation outside Seoul.",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "ts": "2026-12-18T06:19:28Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44479,
+    "last": 44503,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.68
+    "chg_pct": -2.62
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.09,
-    "WTI": 80.16,
-    "VIX": 20.83,
-    "asof": "2026-12-18T11:52:44Z"
+    "DXY": 106.12,
+    "WTI": 80.22,
+    "VIX": 20.82,
+    "asof": "2026-12-18T12:07:46Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T11:52:44Z",
+  "board_asof": "2026-12-18T12:07:46Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
