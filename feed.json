@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:07:03Z",
+  "generated_at": "2026-12-18T06:22:01Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44874,
-      "chg_pct": -0.3,
+      "last": 44974,
+      "chg_pct": -0.02,
       "history": [
-        45945,
         45959,
         45932,
         45887,
@@ -89,16 +88,16 @@
         44580,
         44645,
         44789,
-        44874
+        44874,
+        44974
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1433.35,
-      "chg_pct": 2.22,
+      "last": 1432.06,
+      "chg_pct": 2.16,
       "history": [
-        1488.22,
         1490.3,
         1489.79,
         1488.92,
@@ -137,16 +136,16 @@
         1425.3,
         1427.24,
         1430.75,
-        1433.35
+        1433.35,
+        1432.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.72,
-      "chg_pct": 0.13,
+      "last": 55.68,
+      "chg_pct": 0.01,
       "history": [
-        57.88,
         57.92,
         57.83,
         57.84,
@@ -185,7 +184,8 @@
         55.43,
         55.48,
         55.63,
-        55.72
+        55.72,
+        55.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
+      "summary": "The threat of a first-ever strike looms over South Korea\u2019s central bank amid opposition to its potential relocation outside Seoul.",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "ts": "2026-12-18T06:19:28Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
       "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
       "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
@@ -1042,13 +1049,6 @@
       "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
       "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T04:43:46Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "ts": "2026-12-18T03:58:03Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44874,
+    "last": 44938,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.36
+    "chg_pct": -0.12
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.9,
-    "WTI": 80.55,
+    "DXY": 105.86,
+    "WTI": 80.59,
     "VIX": 20.38,
-    "asof": "2026-12-18T06:07:03Z"
+    "asof": "2026-12-18T06:22:01Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T06:07:03Z",
+  "board_asof": "2026-12-18T06:22:01Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
