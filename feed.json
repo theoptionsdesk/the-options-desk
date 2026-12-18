@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:36:18Z",
+  "generated_at": "2026-12-18T01:51:32Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45347,
-      "chg_pct": 1.34,
+      "last": 45295,
+      "chg_pct": 0.92,
       "history": [
-        46257,
         46396,
         46273,
         46234,
@@ -89,16 +88,16 @@
         45163,
         45208,
         45250,
-        45347
+        45347,
+        45295
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1452.01,
-      "chg_pct": 5.07,
+      "last": 1451.67,
+      "chg_pct": 4.58,
       "history": [
-        1491.18,
         1489.72,
         1487.2,
         1488.53,
@@ -137,16 +136,16 @@
         1447.9,
         1451.93,
         1448.67,
-        1452.01
+        1452.01,
+        1451.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.33,
-      "chg_pct": 3.1,
+      "last": 56.28,
+      "chg_pct": 2.3,
       "history": [
-        58.41,
         58.36,
         58.23,
         58.08,
@@ -185,7 +184,8 @@
         56.37,
         56.46,
         56.31,
-        56.33
+        56.33,
+        56.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.25,
-        667.55,
+        665.26,
+        667.54,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.95,
+        137.97,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.5,
+        259.49,
         259.36,
         258.98,
         259.1,
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "ts": "2026-12-18T01:48:52Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "summary": "The launch adds to competition among crypto exchanges racing to become \u201ceverything exchanges\u201d in Australia and globally.",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T01:45:14Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-17T23:21:06Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jim Cramer says Wall Street\u2019s worst fears didn\u2019t materialize \u2014 and stocks soared",
-      "summary": "CNBC\u2019s Jim Cramer said Thursday\u2019s market rally was driven less by positive developments than by the absence of bad news.",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-      "ts": "2026-12-17T23:15:50Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
       "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T21:59:21Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T21:44:08Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45347,
+    "last": 45295,
     "high_24h": 46436,
     "low_24h": 44531,
-    "chg_pct": 1.3
+    "chg_pct": 0.99
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.95,
-    "WTI": 80.38,
+    "DXY": 105.96,
+    "WTI": 80.67,
     "VIX": 20.38,
-    "asof": "2026-12-18T01:36:18Z"
+    "asof": "2026-12-18T01:51:32Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T01:36:18Z",
+  "board_asof": "2026-12-18T01:51:32Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
