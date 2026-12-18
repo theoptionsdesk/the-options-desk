@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:22:35Z",
+  "generated_at": "2026-12-18T10:37:34Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44226,
-      "chg_pct": -2.08,
+      "last": 44227,
+      "chg_pct": -2.87,
       "history": [
-        45250,
         45347,
         45295,
         45111,
@@ -89,16 +88,16 @@
         44474,
         44259,
         44259,
-        44226
+        44226,
+        44227
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1424.96,
-      "chg_pct": 0.95,
+      "last": 1423.66,
+      "chg_pct": 0.03,
       "history": [
-        1448.67,
         1452.01,
         1451.67,
         1446.28,
@@ -137,16 +136,16 @@
         1428.43,
         1422.17,
         1422.17,
-        1424.96
+        1424.96,
+        1423.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 54.92,
-      "chg_pct": -2.8,
+      "last": 54.95,
+      "chg_pct": -3.68,
       "history": [
-        56.31,
         56.33,
         56.28,
         56.05,
@@ -185,7 +184,8 @@
         55.18,
         54.88,
         54.88,
-        54.92
+        54.92,
+        54.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "ts": "2026-12-18T10:34:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
       "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
       "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
       "ts": "2026-12-18T10:20:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "ts": "2026-12-18T10:01:37Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44255,
+    "last": 44233,
     "high_24h": 46436,
     "low_24h": 44296,
-    "chg_pct": -2.09
+    "chg_pct": -2.84
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.12,
-    "WTI": 80.29,
-    "VIX": 20.84,
-    "asof": "2026-12-18T10:22:35Z"
+    "DXY": 106.11,
+    "WTI": 80.32,
+    "VIX": 20.87,
+    "asof": "2026-12-18T10:37:34Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T10:22:35Z",
+  "board_asof": "2026-12-18T10:37:34Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
