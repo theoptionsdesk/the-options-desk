@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:51:38Z",
+  "generated_at": "2026-12-18T04:06:39Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44683,
-      "chg_pct": -0.76,
+      "last": 44704,
+      "chg_pct": -0.84,
       "history": [
-        45891,
         45946,
         45879,
         45851,
@@ -89,16 +88,16 @@
         44618,
         44452,
         44583,
-        44683
+        44683,
+        44704
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1426.28,
-      "chg_pct": 2.21,
+      "last": 1426.58,
+      "chg_pct": 2.15,
       "history": [
-        1482.43,
         1488.14,
         1488.44,
         1489.14,
@@ -137,16 +136,16 @@
         1424.71,
         1418.68,
         1424.9,
-        1426.28
+        1426.28,
+        1426.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.53,
-      "chg_pct": 0.3,
+      "last": 55.48,
+      "chg_pct": 0.07,
       "history": [
-        57.69,
         57.69,
         57.72,
         57.69,
@@ -185,7 +184,8 @@
         55.47,
         55.31,
         55.45,
-        55.53
+        55.53,
+        55.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1013,7 +1013,7 @@
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "ts": "2026-12-18T03:26:30Z"
+      "ts": "2026-12-18T03:58:03Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44683,
+    "last": 44710,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.7
+    "chg_pct": -0.87
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.95,
-    "WTI": 80.68,
+    "DXY": 105.98,
+    "WTI": 80.67,
     "VIX": 20.38,
-    "asof": "2026-12-18T03:51:38Z"
+    "asof": "2026-12-18T04:06:39Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T03:51:38Z",
+  "board_asof": "2026-12-18T04:06:39Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
