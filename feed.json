@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:15:07Z",
+  "generated_at": "2026-12-18T23:25:10Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45695,
-      "chg_pct": 0.55,
+      "last": 45621,
+      "chg_pct": 0.68,
       "history": [
-        45456,
         45510,
         45684,
         45592,
@@ -89,16 +88,16 @@
         45774,
         45669,
         45711,
-        45695
+        45695,
+        45621
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1518.21,
-      "chg_pct": 3.71,
+      "last": 1515.56,
+      "chg_pct": 4.13,
       "history": [
-        1492.25,
         1492.97,
         1503.49,
         1503.0,
@@ -137,16 +136,16 @@
         1516.82,
         1514.0,
         1520.56,
-        1518.21
+        1518.21,
+        1515.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.61,
-      "chg_pct": 1.2,
+      "last": 57.67,
+      "chg_pct": 1.68,
       "history": [
-        56.5,
         56.71,
         57.07,
         56.97,
@@ -185,7 +184,8 @@
         57.91,
         57.72,
         57.8,
-        57.61
+        57.61,
+        57.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jim Cramer\u2019s guide to investing: two lessons every investor should learn",
+      "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "ts": "2026-12-18T23:14:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
@@ -1042,13 +1049,6 @@
       "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
       "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
       "ts": "2026-12-18T21:47:27Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "ts": "2026-12-18T21:38:05Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45695,
+    "last": 45621,
     "high_24h": 46104,
     "low_24h": 43849,
-    "chg_pct": 0.53
+    "chg_pct": 0.68
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T23:15:07Z",
+  "board_asof": "2026-12-18T23:25:10Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
