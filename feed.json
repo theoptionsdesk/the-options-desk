@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:07:46Z",
+  "generated_at": "2026-12-18T12:22:47Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44503,
-      "chg_pct": -2.62,
+      "last": 44468,
+      "chg_pct": -2.79,
       "history": [
-        44452,
         44583,
         44683,
         44704,
@@ -89,16 +88,16 @@
         44474,
         44440,
         44470,
-        44503
+        44503,
+        44468
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1438.44,
-      "chg_pct": 0.39,
+      "last": 1439.09,
+      "chg_pct": -0.09,
       "history": [
-        1418.68,
         1424.9,
         1426.28,
         1426.58,
@@ -137,16 +136,16 @@
         1440.83,
         1440.43,
         1440.65,
-        1438.44
+        1438.44,
+        1439.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.3,
-      "chg_pct": -3.12,
+      "last": 55.31,
+      "chg_pct": -3.13,
       "history": [
-        55.31,
         55.45,
         55.53,
         55.48,
@@ -185,7 +184,8 @@
         55.32,
         55.29,
         55.26,
-        55.3
+        55.3,
+        55.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1013,7 +1013,14 @@
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "ts": "2026-12-18T12:00:01Z"
+      "ts": "2026-12-18T12:10:24Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "summary": "Liquidation revenue from December\u2019s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T12:00:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
       "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T07:24:15Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T06:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44503,
+    "last": 44466,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.62
+    "chg_pct": -2.78
   },
   "macro": {
     "10Y": 4.97,
     "DXY": 106.12,
-    "WTI": 80.22,
-    "VIX": 20.82,
-    "asof": "2026-12-18T12:07:46Z"
+    "WTI": 80.08,
+    "VIX": 20.72,
+    "asof": "2026-12-18T12:22:47Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T12:07:46Z",
+  "board_asof": "2026-12-18T12:22:47Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
