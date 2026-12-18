@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:36:48Z",
+  "generated_at": "2026-12-18T04:51:48Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44683,
-      "chg_pct": -0.79,
+      "last": 44533,
+      "chg_pct": -1.11,
       "history": [
-        45816,
         46039,
         46059,
         46113,
@@ -89,16 +88,16 @@
         44704,
         44692,
         44683,
-        44683
+        44683,
+        44533
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1426.43,
-      "chg_pct": 2.14,
+      "last": 1423.96,
+      "chg_pct": 1.92,
       "history": [
-        1489.73,
         1491.91,
         1489.3,
         1489.43,
@@ -137,16 +136,16 @@
         1426.58,
         1427.35,
         1426.43,
-        1426.43
+        1426.43,
+        1423.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.59,
-      "chg_pct": 0.04,
+      "last": 55.42,
+      "chg_pct": -0.25,
       "history": [
-        57.84,
         58.01,
         57.89,
         57.93,
@@ -185,7 +184,8 @@
         55.48,
         55.58,
         55.59,
-        55.59
+        55.59,
+        55.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+      "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T04:43:46Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
       "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric \u2014 which excludes fresh food and energy \u2014 held steady at 2.2%.",
@@ -1056,13 +1063,6 @@
       "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI\u2019s IPOs could suck investment from crypto over the next six months.",
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-17T22:02:28Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-17T21:59:21Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44683,
+    "last": 44535,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -0.8
+    "chg_pct": -1.12
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 105.99,
-    "WTI": 80.68,
+    "DXY": 106.0,
+    "WTI": 80.52,
     "VIX": 20.38,
-    "asof": "2026-12-18T04:36:48Z"
+    "asof": "2026-12-18T04:51:48Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T04:36:48Z",
+  "board_asof": "2026-12-18T04:51:48Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
