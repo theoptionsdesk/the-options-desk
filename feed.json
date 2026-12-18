@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:22:47Z",
+  "generated_at": "2026-12-18T12:37:47Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44468,
-      "chg_pct": -2.79,
+      "last": 44428,
+      "chg_pct": -2.99,
       "history": [
-        44583,
         44683,
         44704,
         44692,
@@ -89,16 +88,16 @@
         44440,
         44470,
         44503,
-        44468
+        44468,
+        44428
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1439.09,
-      "chg_pct": -0.09,
+      "last": 1436.79,
+      "chg_pct": -0.35,
       "history": [
-        1424.9,
         1426.28,
         1426.58,
         1427.35,
@@ -137,16 +136,16 @@
         1440.43,
         1440.65,
         1438.44,
-        1439.09
+        1439.09,
+        1436.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.31,
-      "chg_pct": -3.13,
+      "last": 55.24,
+      "chg_pct": -3.08,
       "history": [
-        55.45,
         55.53,
         55.48,
         55.58,
@@ -185,7 +184,8 @@
         55.29,
         55.26,
         55.3,
-        55.31
+        55.31,
+        55.24
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "How managers can coach their teams as AI changes the job",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "ts": "2026-12-18T12:36:59Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
       "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
@@ -1035,13 +1042,6 @@
       "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang\u2019s return as chief executive was announced in November.",
       "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
       "ts": "2026-12-18T12:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "ts": "2026-12-18T11:51:24Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44466,
+    "last": 44458,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.78
+    "chg_pct": -2.92
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.12,
-    "WTI": 80.08,
-    "VIX": 20.72,
-    "asof": "2026-12-18T12:22:47Z"
+    "DXY": 106.16,
+    "WTI": 80.13,
+    "VIX": 20.71,
+    "asof": "2026-12-18T12:37:47Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T12:22:47Z",
+  "board_asof": "2026-12-18T12:37:47Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
