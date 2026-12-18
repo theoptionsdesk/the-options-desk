@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:28:51Z",
+  "generated_at": "2026-12-18T11:37:36Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44474,
-      "chg_pct": -2.68,
+      "last": 44440,
+      "chg_pct": -2.76,
       "history": [
-        44448,
         44404,
         44618,
         44452,
@@ -89,16 +88,16 @@
         44564,
         44592,
         44585,
-        44474
+        44474,
+        44440
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1440.83,
-      "chg_pct": 0.59,
+      "last": 1440.43,
+      "chg_pct": 0.7,
       "history": [
-        1423.33,
         1417.88,
         1424.71,
         1418.68,
@@ -137,16 +136,16 @@
         1437.81,
         1441.81,
         1440.76,
-        1440.83
+        1440.83,
+        1440.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.32,
-      "chg_pct": -2.78,
+      "last": 55.29,
+      "chg_pct": -2.73,
       "history": [
-        55.22,
         55.28,
         55.47,
         55.31,
@@ -185,7 +184,8 @@
         55.27,
         55.41,
         55.42,
-        55.32
+        55.32,
+        55.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -279,8 +279,8 @@
         665.08,
         665.27,
         664.98,
-        665.26,
-        667.54,
+        665.25,
+        667.55,
         667.39
       ],
       "status": "watching",
@@ -568,7 +568,7 @@
         137.88,
         137.73,
         137.58,
-        137.97,
+        137.95,
         137.77
       ],
       "status": "watching",
@@ -596,7 +596,7 @@
         259.22,
         259.29,
         259.45,
-        259.49,
+        259.5,
         259.36,
         258.98,
         259.1,
@@ -1009,18 +1009,18 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "ts": "2026-12-18T11:36:18Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "OKX credits regulated derivatives for its European volume surge",
       "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
       "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T11:03:17Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "ts": "2026-12-18T10:57:12Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44474,
+    "last": 44458,
     "high_24h": 46436,
     "low_24h": 44202,
-    "chg_pct": -2.64
+    "chg_pct": -2.73
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.1,
-    "WTI": 80.0,
-    "VIX": 20.83,
-    "asof": "2026-12-18T11:28:51Z"
+    "DXY": 106.11,
+    "WTI": 80.11,
+    "VIX": 20.85,
+    "asof": "2026-12-18T11:37:36Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T11:28:51Z",
+  "board_asof": "2026-12-18T11:37:36Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
