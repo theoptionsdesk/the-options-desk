@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:51:48Z",
+  "generated_at": "2026-12-18T05:06:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44533,
-      "chg_pct": -1.11,
+      "last": 44578,
+      "chg_pct": -0.95,
       "history": [
-        46039,
         46059,
         46113,
         46099,
@@ -89,16 +88,16 @@
         44692,
         44683,
         44683,
-        44533
+        44533,
+        44578
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1423.96,
-      "chg_pct": 1.92,
+      "last": 1426.14,
+      "chg_pct": 2.24,
       "history": [
-        1491.91,
         1489.3,
         1489.43,
         1487.63,
@@ -137,16 +136,16 @@
         1427.35,
         1426.43,
         1426.43,
-        1423.96
+        1423.96,
+        1426.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 55.42,
-      "chg_pct": -0.25,
+      "last": 55.43,
+      "chg_pct": -0.03,
       "history": [
-        58.01,
         57.89,
         57.93,
         57.89,
@@ -185,7 +184,8 @@
         55.58,
         55.59,
         55.59,
-        55.42
+        55.42,
+        55.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "How managers can coach their teams as AI changes the job",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "ts": "2026-12-18T05:01:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "ts": "2026-12-18T05:00:52Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
       "summary": "Crypto firms have warned that Ethereum developers\u2019 choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
@@ -1042,20 +1056,6 @@
       "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
       "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T00:18:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
-      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "ts": "2026-12-17T23:33:36Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "ts": "2026-12-17T23:21:06Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44535,
+    "last": 44578,
     "high_24h": 46436,
     "low_24h": 44315,
-    "chg_pct": -1.12
+    "chg_pct": -0.94
   },
   "macro": {
     "10Y": 4.97,
-    "DXY": 106.0,
-    "WTI": 80.52,
+    "DXY": 105.97,
+    "WTI": 80.56,
     "VIX": 20.38,
-    "asof": "2026-12-18T04:51:48Z"
+    "asof": "2026-12-18T05:06:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/17",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T04:51:48Z",
+  "board_asof": "2026-12-18T05:06:57Z",
   "desk_tracker": {
     "date": "2026-12-17",
     "phase": "session",
