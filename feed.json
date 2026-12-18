@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:09:47Z",
+  "generated_at": "2026-12-18T22:24:43Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45986,
-      "chg_pct": 0.46,
+      "last": 45774,
+      "chg_pct": 0.3,
       "history": [
-        45014,
         45035,
         45087,
         45231,
@@ -89,16 +88,16 @@
         45567,
         45586,
         45672,
-        45986
+        45986,
+        45774
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1526.3,
-      "chg_pct": 2.64,
+      "last": 1516.82,
+      "chg_pct": 2.84,
       "history": [
-        1477.47,
         1482.08,
         1484.74,
         1489.55,
@@ -137,16 +136,16 @@
         1494.83,
         1499.98,
         1501.76,
-        1526.3
+        1526.3,
+        1516.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.25,
-      "chg_pct": 0.96,
+      "last": 57.91,
+      "chg_pct": 1.08,
       "history": [
-        55.96,
         56.07,
         56.0,
         56.19,
@@ -185,7 +184,8 @@
         57.24,
         57.37,
         57.47,
-        58.25
+        58.25,
+        57.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.1,
+        726.11,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.63,
+        726.65,
         726.68,
-        727.01,
+        727.02,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.79,
+        265.8,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.71,
+        264.67,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.33,
+        393.42,
         393.33
       ],
       "status": "watching",
@@ -1010,10 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "ts": "2026-12-18T22:22:48Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "ts": "2026-12-18T22:02:13Z"
+      "ts": "2026-12-18T22:13:40Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-18T22:05:48Z"
     },
     {
       "tag": "CRYPTO",
@@ -1044,25 +1058,11 @@
       "ts": "2026-12-18T21:31:21Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "ts": "2026-12-18T21:27:34Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
       "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
       "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T21:09:22Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T20:49:01Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45989,
+    "last": 45811,
     "high_24h": 46104,
     "low_24h": 43849,
-    "chg_pct": 0.38
+    "chg_pct": 0.32
   },
   "macro": {
     "10Y": 4.98,
     "DXY": 106.44,
-    "WTI": 81.06,
+    "WTI": 81.05,
     "VIX": 17.39,
-    "asof": "2026-12-18T22:09:47Z"
+    "asof": "2026-12-18T22:24:43Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-18T22:09:47Z",
+  "board_asof": "2026-12-18T22:24:43Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
