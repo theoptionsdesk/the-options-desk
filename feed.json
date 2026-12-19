@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:56:44Z",
+  "generated_at": "2026-12-19T13:11:46Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47174,
-      "chg_pct": 6.58,
+      "last": 47255,
+      "chg_pct": 6.94,
       "history": [
-        46877,
         46934,
         46977,
         46928,
@@ -89,16 +88,16 @@
         47140,
         47102,
         47087,
-        47174
+        47174,
+        47255
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1562.04,
-      "chg_pct": 9.12,
+      "last": 1561.61,
+      "chg_pct": 9.13,
       "history": [
-        1557.59,
         1555.1,
         1555.83,
         1555.95,
@@ -137,16 +136,16 @@
         1563.55,
         1561.24,
         1559.52,
-        1562.04
+        1562.04,
+        1561.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.21,
-      "chg_pct": 9.21,
+      "last": 60.31,
+      "chg_pct": 9.51,
       "history": [
-        59.69,
         59.8,
         59.74,
         59.87,
@@ -185,7 +184,8 @@
         60.32,
         60.28,
         60.16,
-        60.21
+        60.21,
+        60.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "ts": "2026-12-19T13:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it ",
+      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "ts": "2026-12-19T13:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
       "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
       "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
@@ -1021,20 +1035,6 @@
       "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
       "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "ts": "2026-12-19T09:46:52Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "summary": "Nuclear is back in fashion \u2014 and governments are turning to cheaper, quicker small modular reactors.",
-      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "ts": "2026-12-19T06:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "ts": "2026-12-19T04:28:46Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47195,
+    "last": 47279,
     "high_24h": 47397,
-    "low_24h": 43849,
-    "chg_pct": 6.5
+    "low_24h": 43978,
+    "chg_pct": 6.86
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-19T12:56:44Z",
+  "board_asof": "2026-12-19T13:11:46Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
