@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:12:05Z",
+  "generated_at": "2026-12-19T14:27:04Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47231,
-      "chg_pct": 7.36,
+      "last": 47264,
+      "chg_pct": 6.88,
       "history": [
-        46942,
         46954,
         46957,
         47109,
@@ -89,16 +88,16 @@
         47198,
         47270,
         47276,
-        47231
+        47231,
+        47264
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1561.57,
-      "chg_pct": 9.57,
+      "last": 1561.29,
+      "chg_pct": 8.84,
       "history": [
-        1555.21,
         1556.86,
         1557.06,
         1567.36,
@@ -137,16 +136,16 @@
         1558.77,
         1561.96,
         1562.23,
-        1561.57
+        1561.57,
+        1561.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.25,
-      "chg_pct": 10.05,
+      "last": 60.28,
+      "chg_pct": 9.59,
       "history": [
-        59.91,
         60.08,
         60.11,
         60.27,
@@ -185,7 +184,8 @@
         60.05,
         60.27,
         60.27,
-        60.25
+        60.25,
+        60.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.1,
+        726.11,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.63,
+        726.65,
         726.68,
-        727.01,
+        727.02,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.79,
+        265.8,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.71,
+        264.67,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.33,
+        393.42,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether \u201cadulthood\u201d looks anything like they thought it would.",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "ts": "2026-12-19T13:10:02Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
       "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
       "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
@@ -1028,13 +1035,6 @@
       "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
       "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
       "ts": "2026-12-19T12:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "ts": "2026-12-19T09:46:52Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47231,
+    "last": 47261,
     "high_24h": 47397,
     "low_24h": 44703,
-    "chg_pct": 7.33
+    "chg_pct": 6.96
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-19T14:12:05Z",
+  "board_asof": "2026-12-19T14:27:04Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
