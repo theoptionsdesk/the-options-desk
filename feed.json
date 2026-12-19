@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:25:47Z",
+  "generated_at": "2026-12-19T06:40:43Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46880,
-      "chg_pct": 4.29,
+      "last": 46959,
+      "chg_pct": 4.89,
       "history": [
-        45567,
         45586,
         45672,
         45986,
@@ -89,16 +88,16 @@
         46957,
         47109,
         47076,
-        46880
+        46880,
+        46959
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1561.84,
-      "chg_pct": 8.97,
+      "last": 1565.33,
+      "chg_pct": 9.64,
       "history": [
-        1494.83,
         1499.98,
         1501.76,
         1526.3,
@@ -137,16 +136,16 @@
         1557.06,
         1567.36,
         1565.67,
-        1561.84
+        1561.84,
+        1565.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.07,
-      "chg_pct": 7.72,
+      "last": 60.12,
+      "chg_pct": 8.1,
       "history": [
-        57.24,
         57.37,
         57.47,
         58.25,
@@ -185,7 +184,8 @@
         60.11,
         60.27,
         60.15,
-        60.07
+        60.07,
+        60.12
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "summary": "Nuclear is back in fashion \u2014 and governments are turning to cheaper, quicker small modular reactors.",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "ts": "2026-12-19T06:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
@@ -1028,13 +1035,6 @@
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "ts": "2026-12-18T22:43:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "ts": "2026-12-18T22:13:40Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46887,
+    "last": 46954,
     "high_24h": 47179,
     "low_24h": 43849,
-    "chg_pct": 4.25
+    "chg_pct": 4.91
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-19T06:25:47Z",
+  "board_asof": "2026-12-19T06:40:43Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
