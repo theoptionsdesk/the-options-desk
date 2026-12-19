@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:41:29Z",
+  "generated_at": "2026-12-19T09:56:28Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47018,
-      "chg_pct": 5.45,
+      "last": 47028,
+      "chg_pct": 5.96,
       "history": [
-        46052,
         46163,
         46216,
         46264,
@@ -89,16 +88,16 @@
         46912,
         46978,
         46955,
-        47018
+        47018,
+        47028
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1567.11,
-      "chg_pct": 9.48,
+      "last": 1566.86,
+      "chg_pct": 10.0,
       "history": [
-        1543.81,
         1543.23,
         1541.32,
         1546.69,
@@ -137,16 +136,16 @@
         1565.39,
         1564.3,
         1563.9,
-        1567.11
+        1567.11,
+        1566.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.24,
-      "chg_pct": 9.03,
+      "chg_pct": 9.51,
       "history": [
-        59.12,
         59.2,
         58.81,
         59.08,
@@ -185,6 +184,7 @@
         60.19,
         60.3,
         60.13,
+        60.24,
         60.24
       ],
       "status": "tracked",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "ts": "2026-12-19T09:46:52Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
       "summary": "Nuclear is back in fashion \u2014 and governments are turning to cheaper, quicker small modular reactors.",
       "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
@@ -1028,13 +1035,6 @@
       "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
       "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
       "ts": "2026-12-18T23:14:06Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "ts": "2026-12-18T22:43:03Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47032,
+    "last": 47012,
     "high_24h": 47397,
     "low_24h": 43849,
-    "chg_pct": 5.46
+    "chg_pct": 6.04
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-19T09:41:29Z",
+  "board_asof": "2026-12-19T09:56:28Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
