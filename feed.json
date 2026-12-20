@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:16:08Z",
+  "generated_at": "2026-12-20T18:31:13Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46753,
-      "chg_pct": 0.09,
+      "last": 46740,
+      "chg_pct": 0.05,
       "history": [
-        46490,
         46538,
         46490,
         46386,
@@ -89,16 +88,16 @@
         46814,
         46747,
         46680,
-        46753
+        46753,
+        46740
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1544.24,
-      "chg_pct": 0.54,
+      "last": 1543.97,
+      "chg_pct": 0.39,
       "history": [
-        1550.62,
         1552.84,
         1549.62,
         1548.84,
@@ -137,16 +136,16 @@
         1549.91,
         1548.51,
         1547.23,
-        1544.24
+        1544.24,
+        1543.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.02,
-      "chg_pct": 0.88,
+      "chg_pct": 0.8,
       "history": [
-        59.69,
         59.76,
         59.67,
         59.67,
@@ -185,6 +184,7 @@
         60.37,
         60.31,
         60.11,
+        60.02,
         60.02
       ],
       "status": "tracked",
@@ -1010,24 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "ts": "2026-12-20T18:19:02Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "ts": "2026-12-20T18:18:35Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "ts": "2026-12-20T18:18:29Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
       "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "ts": "2026-12-20T17:39:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
-      "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "ts": "2026-12-20T14:30:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says exper",
-      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
-      "ts": "2026-12-20T14:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1035,13 +1042,6 @@
       "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.",
       "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-20T14:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
-      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "ts": "2026-12-20T13:26:34Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46753,
+    "last": 46737,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": 0.09
+    "chg_pct": 0.05
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.29,
+    "DXY": 106.44,
     "WTI": 80.69,
     "VIX": 17.39,
-    "asof": "2026-12-20T18:16:08Z"
+    "asof": "2026-12-20T18:31:13Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T18:16:08Z",
+  "board_asof": "2026-12-20T18:31:13Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
