@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:01:11Z",
+  "generated_at": "2026-12-20T19:16:15Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46844,
-      "chg_pct": -0.05,
+      "last": 46849,
+      "chg_pct": -0.11,
       "history": [
-        46386,
         46335,
         46364,
         46354,
@@ -89,16 +88,16 @@
         46753,
         46740,
         46731,
-        46844
+        46844,
+        46849
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1551.62,
-      "chg_pct": 0.45,
+      "last": 1551.64,
+      "chg_pct": 0.34,
       "history": [
-        1548.84,
         1548.19,
         1550.6,
         1547.02,
@@ -137,16 +136,16 @@
         1544.24,
         1543.97,
         1544.95,
-        1551.62
+        1551.62,
+        1551.64
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.4,
-      "chg_pct": 1.17,
+      "last": 60.33,
+      "chg_pct": 0.88,
       "history": [
-        59.67,
         59.64,
         59.77,
         59.64,
@@ -185,7 +184,8 @@
         60.02,
         60.02,
         60.01,
-        60.4
+        60.4,
+        60.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "ts": "2026-12-20T19:06:43Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-20T19:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -1028,13 +1042,6 @@
       "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
       "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
       "ts": "2026-12-20T18:18:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "ts": "2026-12-20T17:39:54Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029.",
       "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-20T11:53:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-20T09:05:00Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46853,
+    "last": 46846,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": 0.03
+    "chg_pct": -0.11
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T19:01:11Z",
+  "board_asof": "2026-12-20T19:16:15Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
