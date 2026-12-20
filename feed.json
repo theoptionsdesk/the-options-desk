@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T05:59:45Z",
+  "generated_at": "2026-12-20T06:14:40Z",
   "session": {
-    "day_label": "SAT",
+    "day_label": "SUN",
     "market_state": "WEEKEND",
     "next_open": "MON 8:30 CT",
     "next_open_iso": "2026-12-21T14:30:00Z",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46406,
-      "chg_pct": -1.39,
+      "last": 46532,
+      "chg_pct": -1.1,
       "history": [
-        46992,
         47188,
         47222,
         47165,
@@ -89,16 +88,16 @@
         46412,
         46316,
         46366,
-        46406
+        46406,
+        46532
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1545.36,
-      "chg_pct": -1.4,
+      "last": 1547.98,
+      "chg_pct": -0.99,
       "history": [
-        1548.81,
         1556.79,
         1558.37,
         1559.22,
@@ -137,16 +136,16 @@
         1544.76,
         1540.71,
         1542.47,
-        1545.36
+        1545.36,
+        1547.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.26,
-      "chg_pct": -1.56,
+      "last": 59.42,
+      "chg_pct": -1.18,
       "history": [
-        59.9,
         60.26,
         60.21,
         60.21,
@@ -185,7 +184,8 @@
         59.4,
         59.15,
         59.21,
-        59.26
+        59.26,
+        59.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46402,
+    "last": 46527,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -1.4
+    "chg_pct": -1.12
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T05:59:45Z",
+  "board_asof": "2026-12-20T06:14:40Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
