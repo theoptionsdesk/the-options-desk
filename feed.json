@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:31:34Z",
+  "generated_at": "2026-12-20T22:46:41Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46260,
-      "chg_pct": -1.8,
+      "last": 46103,
+      "chg_pct": -2.27,
       "history": [
-        47201,
         47191,
         47104,
         46503,
@@ -89,16 +88,16 @@
         46307,
         46381,
         46409,
-        46260
+        46260,
+        46103
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1532.51,
-      "chg_pct": -1.72,
+      "last": 1526.4,
+      "chg_pct": -2.26,
       "history": [
-        1570.57,
         1567.55,
         1564.75,
         1539.19,
@@ -137,16 +136,16 @@
         1535.91,
         1536.7,
         1538.59,
-        1532.51
+        1532.51,
+        1526.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.3,
-      "chg_pct": -1.48,
+      "last": 58.8,
+      "chg_pct": -2.34,
       "history": [
-        61.11,
         61.1,
         61.29,
         60.37,
@@ -185,7 +184,8 @@
         59.47,
         59.49,
         59.54,
-        59.3
+        59.3,
+        58.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
       "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "ts": "2026-12-20T21:30:01Z"
+      "ts": "2026-12-20T22:39:30Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46277,
+    "last": 46137,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": -1.65
+    "chg_pct": -2.22
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T22:31:34Z",
+  "board_asof": "2026-12-20T22:46:41Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
