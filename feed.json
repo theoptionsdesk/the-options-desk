@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:16:15Z",
+  "generated_at": "2026-12-20T19:31:17Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46849,
-      "chg_pct": -0.11,
+      "last": 46829,
+      "chg_pct": -0.39,
       "history": [
-        46335,
         46364,
         46354,
         46371,
@@ -89,16 +88,16 @@
         46740,
         46731,
         46844,
-        46849
+        46849,
+        46829
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1551.64,
-      "chg_pct": 0.34,
+      "last": 1551.3,
+      "chg_pct": 0.16,
       "history": [
-        1548.19,
         1550.6,
         1547.02,
         1545.76,
@@ -137,16 +136,16 @@
         1543.97,
         1544.95,
         1551.62,
-        1551.64
+        1551.64,
+        1551.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.33,
-      "chg_pct": 0.88,
+      "last": 60.3,
+      "chg_pct": 0.64,
       "history": [
-        59.64,
         59.77,
         59.64,
         59.67,
@@ -185,7 +184,8 @@
         60.02,
         60.01,
         60.4,
-        60.33
+        60.33,
+        60.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "ts": "2026-12-20T19:30:58Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -1021,13 +1028,6 @@
       "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.",
       "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-20T19:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "ts": "2026-12-20T18:19:02Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46846,
+    "last": 46825,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": -0.11
+    "chg_pct": -0.39
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T19:16:15Z",
+  "board_asof": "2026-12-20T19:31:17Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
