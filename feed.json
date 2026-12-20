@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:44:50Z",
+  "generated_at": "2026-12-20T07:59:50Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46518,
-      "chg_pct": -1.21,
+      "last": 46540,
+      "chg_pct": -1.43,
       "history": [
-        47152,
         47088,
         47045,
         47074,
@@ -89,16 +88,16 @@
         46427,
         46426,
         46437,
-        46518
+        46518,
+        46540
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.98,
-      "chg_pct": -1.36,
+      "last": 1550.8,
+      "chg_pct": -1.57,
       "history": [
-        1560.94,
         1561.34,
         1558.78,
         1563.17,
@@ -137,16 +136,16 @@
         1543.51,
         1542.9,
         1543.39,
-        1547.98
+        1547.98,
+        1550.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.68,
-      "chg_pct": -0.97,
+      "last": 59.69,
+      "chg_pct": -0.77,
       "history": [
-        60.18,
         60.21,
         60.15,
         60.32,
@@ -185,7 +184,8 @@
         59.38,
         59.43,
         59.54,
-        59.68
+        59.68,
+        59.69
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-20T07:43:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
@@ -1056,13 +1063,6 @@
       "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
       "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T21:31:21Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T21:09:22Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46518,
+    "last": 46554,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -1.21
+    "chg_pct": -1.39
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T07:44:50Z",
+  "board_asof": "2026-12-20T07:59:50Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
