@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:30:36Z",
+  "generated_at": "2026-12-20T14:45:37Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46475,
-      "chg_pct": -1.6,
+      "last": 46246,
+      "chg_pct": -2.28,
       "history": [
-        46366,
         46406,
         46532,
         46625,
@@ -89,16 +88,16 @@
         47191,
         47104,
         46503,
-        46475
+        46475,
+        46246
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1538.44,
-      "chg_pct": -1.49,
+      "last": 1528.28,
+      "chg_pct": -2.15,
       "history": [
-        1542.47,
         1545.36,
         1547.98,
         1551.42,
@@ -137,16 +136,16 @@
         1567.55,
         1564.75,
         1539.19,
-        1538.44
+        1538.44,
+        1528.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.42,
-      "chg_pct": 0.18,
+      "last": 60.02,
+      "chg_pct": -0.52,
       "history": [
-        59.21,
         59.26,
         59.42,
         59.47,
@@ -185,7 +184,8 @@
         61.1,
         61.29,
         60.37,
-        60.42
+        60.42,
+        60.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
+      "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "ts": "2026-12-20T14:30:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says exper",
       "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
       "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
@@ -1035,13 +1042,6 @@
       "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
       "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
       "ts": "2026-12-20T13:08:38Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays\u2014that most neglect",
-      "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "ts": "2026-12-20T13:04:02Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46475,
+    "last": 46227,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -1.61
+    "chg_pct": -2.33
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T14:30:36Z",
+  "board_asof": "2026-12-20T14:45:37Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
