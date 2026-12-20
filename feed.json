@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:31:12Z",
+  "generated_at": "2026-12-20T17:46:07Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46786,
-      "chg_pct": 0.11,
+      "last": 46814,
+      "chg_pct": -0.09,
       "history": [
-        46557,
         46555,
         46564,
         46408,
@@ -89,16 +88,16 @@
         46734,
         46788,
         46786,
-        46786
+        46786,
+        46814
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1548.96,
-      "chg_pct": 0.86,
+      "last": 1549.91,
+      "chg_pct": 0.4,
       "history": [
-        1549.1,
         1550.52,
         1551.34,
         1546.56,
@@ -137,16 +136,16 @@
         1543.2,
         1545.65,
         1548.96,
-        1548.96
+        1548.96,
+        1549.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.34,
-      "chg_pct": 1.61,
+      "last": 60.37,
+      "chg_pct": 1.56,
       "history": [
-        59.63,
         59.67,
         59.69,
         59.56,
@@ -185,7 +184,8 @@
         60.02,
         60.22,
         60.34,
-        60.34
+        60.34,
+        60.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "ts": "2026-12-20T17:39:54Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here\u2019s how to get it",
       "summary": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
       "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
@@ -1035,13 +1042,6 @@
       "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "ts": "2026-12-20T13:26:34Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "ts": "2026-12-20T13:08:38Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46807,
+    "last": 46814,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": 0.22
+    "chg_pct": -0.04
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T17:31:12Z",
+  "board_asof": "2026-12-20T17:46:07Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
