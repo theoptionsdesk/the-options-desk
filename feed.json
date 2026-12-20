@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:16:27Z",
+  "generated_at": "2026-12-20T21:31:27Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46653,
-      "chg_pct": -1.21,
+      "last": 46634,
+      "chg_pct": -1.17,
       "history": [
-        46540,
         46477,
         46487,
         47050,
@@ -89,16 +88,16 @@
         46744,
         46611,
         46592,
-        46653
+        46653,
+        46634
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.17,
-      "chg_pct": -0.66,
+      "last": 1548.41,
+      "chg_pct": -0.5,
       "history": [
-        1553.85,
         1553.05,
         1555.09,
         1567.86,
@@ -137,16 +136,16 @@
         1549.67,
         1545.05,
         1544.94,
-        1547.17
+        1547.17,
+        1548.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.07,
-      "chg_pct": -0.25,
+      "chg_pct": -0.16,
       "history": [
-        59.97,
         59.95,
         59.96,
         60.82,
@@ -185,6 +184,7 @@
         60.33,
         60.09,
         60.05,
+        60.07,
         60.07
       ],
       "status": "tracked",
@@ -1013,7 +1013,7 @@
       "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
       "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "ts": "2026-12-20T21:03:41Z"
+      "ts": "2026-12-20T21:30:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46654,
+    "last": 46630,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": -1.13
+    "chg_pct": -1.17
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T21:16:27Z",
+  "board_asof": "2026-12-20T21:31:27Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
