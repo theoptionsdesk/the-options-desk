@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:15:35Z",
+  "generated_at": "2026-12-20T13:30:31Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47110,
-      "chg_pct": -0.32,
+      "last": 47201,
+      "chg_pct": -0.14,
       "history": [
-        46442,
         46365,
         46363,
         46412,
@@ -89,16 +88,16 @@
         46477,
         46487,
         47050,
-        47110
+        47110,
+        47201
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1569.38,
-      "chg_pct": 0.4,
+      "last": 1570.57,
+      "chg_pct": 0.68,
       "history": [
-        1547.24,
         1545.6,
         1543.7,
         1544.76,
@@ -137,16 +136,16 @@
         1553.05,
         1555.09,
         1567.86,
-        1569.38
+        1569.38,
+        1570.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.96,
-      "chg_pct": 1.14,
+      "last": 61.11,
+      "chg_pct": 1.75,
       "history": [
-        59.34,
         59.3,
         59.26,
         59.4,
@@ -185,7 +184,8 @@
         59.95,
         59.96,
         60.82,
-        60.96
+        60.96,
+        61.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "ts": "2026-12-20T13:26:34Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
       "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
@@ -1027,13 +1034,6 @@
       "title": "Running shoes are booming. Wall Street isn't sold",
       "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
       "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "ts": "2026-12-20T13:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "summary": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
       "ts": "2026-12-20T13:00:01Z"
     },
     {
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47110,
+    "last": 47201,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -0.28
+    "chg_pct": -0.16
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T13:15:35Z",
+  "board_asof": "2026-12-20T13:30:31Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
