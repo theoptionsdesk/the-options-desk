@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:00:33Z",
+  "generated_at": "2026-12-20T14:15:33Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47104,
-      "chg_pct": -0.36,
+      "last": 46503,
+      "chg_pct": -1.59,
       "history": [
-        46412,
         46316,
         46366,
         46406,
@@ -89,16 +88,16 @@
         47110,
         47201,
         47191,
-        47104
+        47104,
+        46503
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1564.75,
-      "chg_pct": 0.16,
+      "last": 1539.19,
+      "chg_pct": -1.48,
       "history": [
-        1544.76,
         1540.71,
         1542.47,
         1545.36,
@@ -137,16 +136,16 @@
         1569.38,
         1570.57,
         1567.55,
-        1564.75
+        1564.75,
+        1539.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.29,
-      "chg_pct": 1.67,
+      "last": 60.37,
+      "chg_pct": 0.18,
       "history": [
-        59.4,
         59.15,
         59.21,
         59.26,
@@ -185,7 +184,8 @@
         60.96,
         61.11,
         61.1,
-        61.29
+        61.29,
+        60.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nearly half of U.S. workers couldn\u2019t cover 3 months of bills if they lost their job\u2014but you may have to save less than you think, says exper",
+      "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
+      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "ts": "2026-12-20T14:00:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "How the fight against financial crime is helping criminals",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-20T14:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
       "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -1028,13 +1042,6 @@
       "summary": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
       "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
       "ts": "2026-12-20T13:04:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Running shoes are booming. Wall Street isn't sold",
-      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "ts": "2026-12-20T13:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year",
       "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-20T09:05:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
-      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-20T07:43:00Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47148,
+    "last": 46503,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -0.27
+    "chg_pct": -1.61
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T14:00:33Z",
+  "board_asof": "2026-12-20T14:15:33Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
