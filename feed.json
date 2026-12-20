@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:59:56Z",
+  "generated_at": "2026-12-20T09:14:55Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46564,
-      "chg_pct": -0.92,
+      "last": 46408,
+      "chg_pct": -1.16,
       "history": [
-        46898,
         46870,
         46956,
         46916,
@@ -89,16 +88,16 @@
         46576,
         46557,
         46555,
-        46564
+        46564,
+        46408
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1551.34,
-      "chg_pct": -0.96,
+      "last": 1546.56,
+      "chg_pct": -1.11,
       "history": [
-        1558.68,
         1559.39,
         1563.07,
         1561.3,
@@ -137,16 +136,16 @@
         1551.49,
         1549.1,
         1550.52,
-        1551.34
+        1551.34,
+        1546.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.69,
-      "chg_pct": -1.02,
+      "last": 59.56,
+      "chg_pct": -1.17,
       "history": [
-        60.07,
         60.03,
         60.16,
         60.11,
@@ -185,7 +184,8 @@
         59.75,
         59.63,
         59.67,
-        59.69
+        59.69,
+        59.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-20T09:05:00Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
       "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
       "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-18T21:58:56Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
-      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-18T21:31:21Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46560,
+    "last": 46408,
     "high_24h": 47397,
     "low_24h": 46246,
-    "chg_pct": -0.88
+    "chg_pct": -1.16
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T08:59:56Z",
+  "board_asof": "2026-12-20T09:14:55Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
