@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:31:22Z",
+  "generated_at": "2026-12-20T20:46:29Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46809,
-      "chg_pct": -0.36,
+      "last": 46744,
+      "chg_pct": -0.56,
       "history": [
-        46490,
         46490,
         46490,
         46420,
@@ -89,16 +88,16 @@
         46878,
         46865,
         46864,
-        46809
+        46809,
+        46744
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1552.13,
-      "chg_pct": 0.35,
+      "last": 1549.67,
+      "chg_pct": 0.1,
       "history": [
-        1550.71,
         1550.88,
         1550.88,
         1550.29,
@@ -137,16 +136,16 @@
         1552.98,
         1554.58,
         1554.2,
-        1552.13
+        1552.13,
+        1549.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.37,
-      "chg_pct": 0.92,
+      "last": 60.33,
+      "chg_pct": 0.72,
       "history": [
-        59.85,
         59.88,
         59.88,
         59.86,
@@ -185,7 +184,8 @@
         60.38,
         60.31,
         60.46,
-        60.37
+        60.37,
+        60.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
       "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "ts": "2026-12-20T20:24:42Z"
+      "ts": "2026-12-20T20:45:23Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46813,
+    "last": 46752,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": -0.36
+    "chg_pct": -0.56
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T20:31:22Z",
+  "board_asof": "2026-12-20T20:46:29Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
