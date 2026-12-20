@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:01:26Z",
+  "generated_at": "2026-12-20T21:16:27Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46592,
-      "chg_pct": -0.77,
+      "last": 46653,
+      "chg_pct": -1.21,
       "history": [
-        46420,
         46540,
         46477,
         46487,
@@ -89,16 +88,16 @@
         46809,
         46744,
         46611,
-        46592
+        46592,
+        46653
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1544.94,
-      "chg_pct": -0.2,
+      "last": 1547.17,
+      "chg_pct": -0.66,
       "history": [
-        1550.29,
         1553.85,
         1553.05,
         1555.09,
@@ -137,16 +136,16 @@
         1552.13,
         1549.67,
         1545.05,
-        1544.94
+        1544.94,
+        1547.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.05,
-      "chg_pct": 0.35,
+      "last": 60.07,
+      "chg_pct": -0.25,
       "history": [
-        59.86,
         59.97,
         59.95,
         59.96,
@@ -185,7 +184,8 @@
         60.37,
         60.33,
         60.09,
-        60.05
+        60.05,
+        60.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
-      "summary": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "ts": "2026-12-20T20:45:23Z"
+      "ts": "2026-12-20T21:03:41Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46589,
+    "last": 46654,
     "high_24h": 47280,
     "low_24h": 46059,
-    "chg_pct": -0.78
+    "chg_pct": -1.13
   },
   "macro": {
     "10Y": 4.98,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-20T21:01:26Z",
+  "board_asof": "2026-12-20T21:16:27Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
