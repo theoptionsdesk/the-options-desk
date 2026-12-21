@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:18:17Z",
+  "generated_at": "2026-12-21T07:33:18Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45818,
-      "chg_pct": -1.31,
+      "last": 45967,
+      "chg_pct": -1.02,
       "history": [
-        46409,
         46260,
         46103,
         45929,
@@ -89,16 +88,16 @@
         45947,
         45877,
         45869,
-        45818
+        45818,
+        45967
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1517.76,
-      "chg_pct": -1.68,
+      "last": 1519.22,
+      "chg_pct": -1.6,
       "history": [
-        1538.59,
         1532.51,
         1526.4,
         1523.91,
@@ -137,16 +136,16 @@
         1520.44,
         1519.17,
         1518.52,
-        1517.76
+        1517.76,
+        1519.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.17,
-      "chg_pct": -0.53,
+      "last": 59.1,
+      "chg_pct": -0.76,
       "history": [
-        59.54,
         59.3,
         58.8,
         58.64,
@@ -185,7 +184,8 @@
         59.38,
         59.24,
         59.19,
-        59.17
+        59.17,
+        59.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+      "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "ts": "2026-12-21T07:22:50Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Investors are betting on a bond bounce in 2027. Here's why",
       "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
       "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
@@ -1042,13 +1049,6 @@
       "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
       "ts": "2026-12-21T03:38:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "ts": "2026-12-21T01:35:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45829,
+    "last": 45968,
     "high_24h": 47280,
     "low_24h": 45457,
-    "chg_pct": -1.31
+    "chg_pct": -0.97
   },
   "macro": {
     "10Y": 4.98,
     "DXY": 106.36,
-    "WTI": 80.43,
+    "WTI": 80.48,
     "VIX": 17.39,
-    "asof": "2026-12-21T07:18:17Z"
+    "asof": "2026-12-21T07:33:18Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T07:18:17Z",
+  "board_asof": "2026-12-21T07:33:18Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
