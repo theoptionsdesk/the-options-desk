@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:02:14Z",
+  "generated_at": "2026-12-21T02:17:36Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46061,
-      "chg_pct": -1.85,
+      "last": 46090,
+      "chg_pct": -1.33,
       "history": [
-        46786,
         46786,
         46814,
         46747,
@@ -89,16 +88,16 @@
         45862,
         45910,
         45953,
-        46061
+        46061,
+        46090
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1518.13,
-      "chg_pct": -2.75,
+      "last": 1516.08,
+      "chg_pct": -2.5,
       "history": [
-        1548.96,
         1548.96,
         1549.91,
         1548.51,
@@ -137,16 +136,16 @@
         1515.21,
         1515.78,
         1516.9,
-        1518.13
+        1518.13,
+        1516.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.06,
-      "chg_pct": -1.51,
+      "last": 59.03,
+      "chg_pct": -1.21,
       "history": [
-        60.34,
         60.34,
         60.37,
         60.31,
@@ -185,7 +184,8 @@
         58.67,
         58.7,
         58.84,
-        59.06
+        59.06,
+        59.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.1,
+        726.11,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.63,
+        726.65,
         726.68,
-        727.01,
+        727.02,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.79,
+        265.8,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.71,
+        264.67,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.33,
+        393.42,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "ts": "2026-12-21T02:02:34Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
       "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
       "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
@@ -1035,13 +1042,6 @@
       "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "ts": "2026-12-20T22:39:30Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "ts": "2026-12-20T20:06:14Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46070,
+    "last": 46103,
     "high_24h": 47280,
     "low_24h": 45802,
-    "chg_pct": -1.84
+    "chg_pct": -1.35
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.25,
-    "WTI": 81.39,
+    "DXY": 106.27,
+    "WTI": 81.41,
     "VIX": 17.39,
-    "asof": "2026-12-21T02:02:14Z"
+    "asof": "2026-12-21T02:17:36Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T02:02:14Z",
+  "board_asof": "2026-12-21T02:17:36Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
