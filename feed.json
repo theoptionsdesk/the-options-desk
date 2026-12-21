@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:48:25Z",
+  "generated_at": "2026-12-21T09:03:29Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45604,
-      "chg_pct": -2.01,
+      "last": 45350,
+      "chg_pct": -2.65,
       "history": [
-        46328,
         46325,
         46413,
         46246,
@@ -89,16 +88,16 @@
         45890,
         45718,
         45527,
-        45604
+        45604,
+        45350
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1501.73,
-      "chg_pct": -3.18,
+      "last": 1493.03,
+      "chg_pct": -3.86,
       "history": [
-        1536.88,
         1538.01,
         1540.73,
         1534.04,
@@ -137,16 +136,16 @@
         1520.8,
         1510.26,
         1504.36,
-        1501.73
+        1501.73,
+        1493.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.31,
-      "chg_pct": -2.32,
+      "last": 58.0,
+      "chg_pct": -3.0,
       "history": [
-        59.28,
         59.32,
         59.46,
         59.21,
@@ -185,7 +184,8 @@
         59.09,
         58.89,
         58.4,
-        58.31
+        58.31,
+        58.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T09:00:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Treasury yields hold steady as holiday-shortened week begins",
       "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
@@ -1056,13 +1063,6 @@
       "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
       "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T01:32:03Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.",
-      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-20T19:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45590,
+    "last": 45336,
     "high_24h": 47280,
     "low_24h": 45457,
-    "chg_pct": -2.01
+    "chg_pct": -2.67
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.33,
-    "WTI": 80.51,
-    "VIX": 17.77,
-    "asof": "2026-12-21T08:48:25Z"
+    "DXY": 106.31,
+    "WTI": 80.39,
+    "VIX": 17.72,
+    "asof": "2026-12-21T09:03:29Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T08:48:25Z",
+  "board_asof": "2026-12-21T09:03:29Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
