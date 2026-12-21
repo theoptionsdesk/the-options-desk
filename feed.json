@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:00:06Z",
+  "generated_at": "2026-12-21T06:03:07Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45723,
-      "chg_pct": -1.55,
+      "last": 45746,
+      "chg_pct": -1.54,
       "history": [
-        46611,
         46592,
         46653,
         46634,
@@ -89,16 +88,16 @@
         45600,
         45580,
         45571,
-        45723
+        45723,
+        45746
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1513.07,
+      "last": 1513.14,
       "chg_pct": -2.13,
       "history": [
-        1545.05,
         1544.94,
         1547.17,
         1548.41,
@@ -137,16 +136,16 @@
         1505.88,
         1507.04,
         1507.78,
-        1513.07
+        1513.07,
+        1513.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.21,
-      "chg_pct": -0.16,
+      "last": 59.22,
+      "chg_pct": -0.21,
       "history": [
-        60.09,
         60.05,
         60.07,
         60.07,
@@ -185,7 +184,8 @@
         59.1,
         59.01,
         59.04,
-        59.21
+        59.21,
+        59.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "ts": "2026-12-21T06:00:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T06:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
@@ -1044,25 +1058,11 @@
       "ts": "2026-12-21T01:32:03Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
-      "summary": "There are meaningless technical indicators, and there are meaningful ones.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-      "ts": "2026-12-20T23:45:53Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler\u2019s Digest 2026 year in review.",
       "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-20T19:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "How the fight against financial crime is helping criminals",
-      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they\u2019re addressing that risk.",
-      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-20T14:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45723,
+    "last": 45746,
     "high_24h": 47280,
     "low_24h": 45457,
-    "chg_pct": -1.56
+    "chg_pct": -1.54
   },
   "macro": {
     "10Y": 4.98,
     "DXY": 106.3,
-    "WTI": 80.9,
+    "WTI": 80.91,
     "VIX": 17.39,
-    "asof": "2026-12-21T06:00:06Z"
+    "asof": "2026-12-21T06:03:07Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T06:00:06Z",
+  "board_asof": "2026-12-21T06:03:07Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
