@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:05:39Z",
+  "generated_at": "2026-12-21T21:20:42Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44763,
-      "chg_pct": -3.98,
+      "last": 44903,
+      "chg_pct": -3.67,
       "history": [
-        44794,
         44876,
         45111,
         45146,
@@ -89,16 +88,16 @@
         44624,
         44567,
         44630,
-        44763
+        44763,
+        44903
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1474.33,
-      "chg_pct": -4.69,
+      "last": 1477.27,
+      "chg_pct": -4.46,
       "history": [
-        1475.42,
         1475.81,
         1480.36,
         1479.73,
@@ -137,16 +136,16 @@
         1464.16,
         1463.49,
         1466.74,
-        1474.33
+        1474.33,
+        1477.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.12,
-      "chg_pct": -4.9,
+      "last": 57.4,
+      "chg_pct": -4.35,
       "history": [
-        57.45,
         57.57,
         57.74,
         57.56,
@@ -185,14 +184,15 @@
         56.84,
         56.78,
         56.93,
-        57.12
+        57.12,
+        57.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 731.53,
-      "chg_pct": 0.57,
+      "last": 731.48,
+      "chg_pct": 0.56,
       "history": [
         730.88,
         730.82,
@@ -232,8 +232,8 @@
         731.19,
         731.25,
         731.31,
-        731.57,
-        731.53
+        731.55,
+        731.48
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -327,7 +327,7 @@
         497.38,
         497.36,
         497.5,
-        497.58,
+        497.61,
         497.31,
         497.3
       ],
@@ -376,20 +376,19 @@
         267.2,
         267.02,
         267.31,
-        267.61,
+        267.59,
         267.6
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 18.13,
-      "chg_pct": -1.73,
+      "last": 18.17,
+      "chg_pct": -1.52,
       "history": [
-        18.4,
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -425,7 +424,8 @@
         18.2,
         18.18,
         18.16,
-        18.13
+        18.14,
+        18.17
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -1000,7 +1000,7 @@
         60.62,
         60.6,
         60.62,
-        60.55,
+        60.54,
         60.54
       ],
       "status": "watching",
@@ -1008,6 +1008,20 @@
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "ts": "2026-12-21T21:07:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "ts": "2026-12-21T21:05:55Z"
+    },
     {
       "tag": "MARKETS",
       "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -1035,20 +1049,6 @@
       "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
       "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T20:38:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly\u2019 to regain trust. Here's his holiday letter to employees",
-      "summary": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-      "ts": "2026-12-21T20:09:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether \u201cadulthood\u201d looks anything like they thought it would.",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-      "ts": "2026-12-21T20:06:21Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44763,
+    "last": 44903,
     "high_24h": 46447,
     "low_24h": 44547,
-    "chg_pct": -3.98
+    "chg_pct": -3.69
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.18,
-    "WTI": 81.74,
-    "VIX": 17.02,
-    "asof": "2026-12-21T21:05:39Z"
+    "DXY": 106.21,
+    "WTI": 81.75,
+    "VIX": 16.95,
+    "asof": "2026-12-21T21:20:42Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T21:05:39Z",
+  "board_asof": "2026-12-21T21:20:42Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
