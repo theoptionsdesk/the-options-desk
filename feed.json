@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:17:10Z",
+  "generated_at": "2026-12-21T01:32:28Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45862,
-      "chg_pct": -2.35,
+      "last": 45910,
+      "chg_pct": -2.17,
       "history": [
-        46535,
         46734,
         46788,
         46786,
@@ -89,16 +88,16 @@
         46247,
         46106,
         45976,
-        45862
+        45862,
+        45910
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1515.21,
-      "chg_pct": -3.08,
+      "last": 1515.78,
+      "chg_pct": -2.99,
       "history": [
-        1539.86,
         1543.2,
         1545.65,
         1548.96,
@@ -137,16 +136,16 @@
         1533.27,
         1526.71,
         1522.78,
-        1515.21
+        1515.21,
+        1515.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.67,
-      "chg_pct": -2.5,
+      "last": 58.7,
+      "chg_pct": -2.14,
       "history": [
-        59.92,
         60.02,
         60.22,
         60.34,
@@ -185,7 +184,8 @@
         59.27,
         58.94,
         58.79,
-        58.67
+        58.67,
+        58.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "ts": "2026-12-21T01:31:55Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
       "summary": "There are meaningless technical indicators, and there are meaningful ones.",
       "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
@@ -1028,13 +1035,6 @@
       "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "ts": "2026-12-20T20:06:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "ts": "2026-12-20T19:30:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45879,
+    "last": 45927,
     "high_24h": 47280,
     "low_24h": 45802,
-    "chg_pct": -2.32
+    "chg_pct": -2.13
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.26,
-    "WTI": 80.99,
+    "DXY": 106.27,
+    "WTI": 81.07,
     "VIX": 17.39,
-    "asof": "2026-12-21T01:17:10Z"
+    "asof": "2026-12-21T01:32:28Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T01:17:10Z",
+  "board_asof": "2026-12-21T01:32:28Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
