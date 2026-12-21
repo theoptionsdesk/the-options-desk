@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:19:09Z",
+  "generated_at": "2026-12-21T12:34:08Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44994,
-      "chg_pct": -3.11,
+      "last": 45034,
+      "chg_pct": -3.27,
       "history": [
-        45614,
         45683,
         45631,
         45563,
@@ -89,16 +88,16 @@
         44976,
         45112,
         45104,
-        44994
+        44994,
+        45034
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1490.84,
-      "chg_pct": -3.88,
+      "last": 1493.18,
+      "chg_pct": -3.98,
       "history": [
-        1497.04,
         1506.22,
         1505.74,
         1503.52,
@@ -137,16 +136,16 @@
         1491.29,
         1493.61,
         1495.58,
-        1490.84
+        1490.84,
+        1493.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.74,
-      "chg_pct": -3.47,
+      "last": 57.82,
+      "chg_pct": -3.67,
       "history": [
-        58.74,
         59.08,
         59.09,
         58.97,
@@ -185,7 +184,8 @@
         57.66,
         57.88,
         57.86,
-        57.74
+        57.74,
+        57.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.1,
+        726.11,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.63,
+        726.65,
         726.68,
-        727.01,
+        727.02,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.58,
+        266.59,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.79,
+        265.8,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.71,
+        264.67,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.33,
+        393.42,
         393.33
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "ts": "2026-12-21T12:26:24Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
       "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
@@ -1030,13 +1037,6 @@
       "ts": "2026-12-21T10:32:11Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-      "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-      "ts": "2026-12-21T10:29:41Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
       "summary": "A Delaware court upheld Kathleen Allman\u2019s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
@@ -1052,17 +1052,17 @@
     },
     {
       "tag": "MARKETS",
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "ts": "2026-12-21T08:28:12Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
       "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
       "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
       "ts": "2026-12-21T07:22:50Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "ts": "2026-12-21T05:04:04Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44986,
+    "last": 45034,
     "high_24h": 47280,
     "low_24h": 44943,
-    "chg_pct": -3.11
+    "chg_pct": -3.23
   },
   "macro": {
     "10Y": 4.98,
     "DXY": 106.14,
-    "WTI": 80.96,
-    "VIX": 17.49,
-    "asof": "2026-12-21T12:19:09Z"
+    "WTI": 81.17,
+    "VIX": 17.58,
+    "asof": "2026-12-21T12:34:08Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T12:19:09Z",
+  "board_asof": "2026-12-21T12:34:08Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
