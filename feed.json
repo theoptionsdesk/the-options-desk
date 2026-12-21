@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:21:05Z",
+  "generated_at": "2026-12-21T21:35:56Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44903,
-      "chg_pct": -3.67,
+      "last": 44816,
+      "chg_pct": -3.92,
       "history": [
-        45111,
         45146,
         45079,
         44980,
@@ -89,16 +88,16 @@
         44630,
         44763,
         44903,
-        44903
+        44903,
+        44816
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1477.27,
-      "chg_pct": -4.46,
+      "last": 1473.1,
+      "chg_pct": -4.86,
       "history": [
-        1480.36,
         1479.73,
         1477.5,
         1475.5,
@@ -137,16 +136,16 @@
         1466.74,
         1474.33,
         1477.27,
-        1477.27
+        1477.27,
+        1473.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.4,
-      "chg_pct": -4.35,
+      "last": 57.34,
+      "chg_pct": -4.52,
       "history": [
-        57.74,
         57.56,
         57.56,
         57.53,
@@ -185,7 +184,8 @@
         56.93,
         57.12,
         57.4,
-        57.4
+        57.4,
+        57.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -287,8 +287,8 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 497.3,
-      "chg_pct": 0.4,
+      "last": 497.38,
+      "chg_pct": 0.41,
       "history": [
         497.13,
         497.01,
@@ -329,14 +329,14 @@
         497.5,
         497.61,
         497.31,
-        497.3
+        497.38
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 267.6,
-      "chg_pct": 0.3,
+      "last": 267.59,
+      "chg_pct": 0.29,
       "history": [
         267.36,
         267.26,
@@ -377,7 +377,7 @@
         267.02,
         267.31,
         267.59,
-        267.6
+        267.59
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -959,8 +959,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 60.54,
-      "chg_pct": 1.49,
+      "last": 60.55,
+      "chg_pct": 1.51,
       "history": [
         60.4,
         60.44,
@@ -1001,13 +1001,27 @@
         60.6,
         60.62,
         60.54,
-        60.54
+        60.55
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "ts": "2026-12-21T21:34:36Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "ts": "2026-12-21T21:13:10Z"
+    },
     {
       "tag": "MARKETS",
       "title": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
@@ -1023,25 +1037,11 @@
       "ts": "2026-12-21T21:05:55Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "ts": "2026-12-21T21:04:44Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "AI models cast doubt on agentic payments gaining traction in 2027",
       "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
       "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T21:00:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-      "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "ts": "2026-12-21T20:57:21Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44903,
+    "last": 44801,
     "high_24h": 46447,
     "low_24h": 44547,
-    "chg_pct": -3.69
+    "chg_pct": -3.93
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.21,
-    "WTI": 81.75,
-    "VIX": 16.95,
-    "asof": "2026-12-21T21:20:42Z"
+    "DXY": 106.19,
+    "WTI": 81.79,
+    "VIX": 17.0,
+    "asof": "2026-12-21T21:35:56Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T21:21:05Z",
+  "board_asof": "2026-12-21T21:35:56Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
