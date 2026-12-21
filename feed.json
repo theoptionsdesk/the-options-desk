@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:04:08Z",
+  "generated_at": "2026-12-21T12:19:09Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45104,
-      "chg_pct": -2.85,
+      "last": 44994,
+      "chg_pct": -3.11,
       "history": [
-        45834,
         45614,
         45683,
         45631,
@@ -89,16 +88,16 @@
         45099,
         44976,
         45112,
-        45104
+        45104,
+        44994
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1495.58,
-      "chg_pct": -3.49,
+      "last": 1490.84,
+      "chg_pct": -3.88,
       "history": [
-        1505.13,
         1497.04,
         1506.22,
         1505.74,
@@ -137,16 +136,16 @@
         1487.76,
         1491.29,
         1493.61,
-        1495.58
+        1495.58,
+        1490.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.86,
-      "chg_pct": -3.28,
+      "last": 57.74,
+      "chg_pct": -3.47,
       "history": [
-        58.85,
         58.74,
         59.08,
         59.09,
@@ -185,7 +184,8 @@
         57.82,
         57.66,
         57.88,
-        57.86
+        57.86,
+        57.74
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T12:14:52Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
       "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
@@ -1042,13 +1049,6 @@
       "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
       "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T10:08:20Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
-      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T09:00:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45097,
+    "last": 44986,
     "high_24h": 47280,
-    "low_24h": 45081,
-    "chg_pct": -2.85
+    "low_24h": 44943,
+    "chg_pct": -3.11
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.16,
-    "WTI": 80.85,
-    "VIX": 17.62,
-    "asof": "2026-12-21T12:04:08Z"
+    "DXY": 106.14,
+    "WTI": 80.96,
+    "VIX": 17.49,
+    "asof": "2026-12-21T12:19:09Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T12:04:08Z",
+  "board_asof": "2026-12-21T12:19:09Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
