@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:33:18Z",
+  "generated_at": "2026-12-21T07:48:21Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45967,
-      "chg_pct": -1.02,
+      "last": 45964,
+      "chg_pct": -1.2,
       "history": [
-        46260,
         46103,
         45929,
         45929,
@@ -89,16 +88,16 @@
         45877,
         45869,
         45818,
-        45967
+        45967,
+        45964
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1519.22,
-      "chg_pct": -1.6,
+      "last": 1521.26,
+      "chg_pct": -1.8,
       "history": [
-        1532.51,
         1526.4,
         1523.91,
         1523.91,
@@ -137,16 +136,16 @@
         1519.17,
         1518.52,
         1517.76,
-        1519.22
+        1519.22,
+        1521.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.1,
-      "chg_pct": -0.76,
+      "last": 58.99,
+      "chg_pct": -1.23,
       "history": [
-        59.3,
         58.8,
         58.64,
         58.64,
@@ -185,7 +184,8 @@
         59.24,
         59.19,
         59.17,
-        59.1
+        59.1,
+        58.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -200,7 +200,7 @@
         726.11,
         725.88,
         725.58,
-        726.11,
+        726.1,
         725.86,
         726.24,
         726.46,
@@ -217,9 +217,9 @@
         726.14,
         726.01,
         726.17,
-        726.65,
+        726.63,
         726.68,
-        727.02,
+        727.01,
         727.37,
         727.17,
         727.05,
@@ -375,7 +375,7 @@
         267.13,
         266.95,
         266.68,
-        266.59,
+        266.58,
         266.79,
         266.81
       ],
@@ -582,7 +582,7 @@
         265.18,
         265.29,
         265.87,
-        265.8,
+        265.79,
         265.95,
         266.02,
         266.03,
@@ -616,7 +616,7 @@
         265.23,
         264.95,
         265.33,
-        264.67,
+        264.71,
         264.38
       ],
       "status": "watching",
@@ -760,7 +760,7 @@
         388.37,
         388.36,
         391.61,
-        393.42,
+        393.33,
         393.33
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Treasury yields hold steady as holiday-shortened week begins",
+      "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "ts": "2026-12-21T07:40:59Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
       "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
       "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
@@ -1042,13 +1049,6 @@
       "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
       "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T03:52:03Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "ts": "2026-12-21T03:38:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45968,
+    "last": 45955,
     "high_24h": 47280,
     "low_24h": 45457,
-    "chg_pct": -0.97
+    "chg_pct": -1.25
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.36,
-    "WTI": 80.48,
+    "DXY": 106.31,
+    "WTI": 80.65,
     "VIX": 17.39,
-    "asof": "2026-12-21T07:33:18Z"
+    "asof": "2026-12-21T07:48:21Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T07:33:18Z",
+  "board_asof": "2026-12-21T07:48:21Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
