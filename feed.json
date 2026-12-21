@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:33:53Z",
+  "generated_at": "2026-12-21T10:48:57Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45167,
-      "chg_pct": -2.55,
+      "last": 45180,
+      "chg_pct": -2.58,
       "history": [
-        45862,
         45910,
         45953,
         46061,
@@ -89,16 +88,16 @@
         45332,
         45312,
         45152,
-        45167
+        45167,
+        45180
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1491.42,
-      "chg_pct": -3.82,
+      "last": 1492.96,
+      "chg_pct": -3.68,
       "history": [
-        1515.21,
         1515.78,
         1516.9,
         1518.13,
@@ -137,16 +136,16 @@
         1496.85,
         1496.03,
         1490.87,
-        1491.42
+        1491.42,
+        1492.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.88,
-      "chg_pct": -3.08,
+      "last": 57.93,
+      "chg_pct": -3.14,
       "history": [
-        58.67,
         58.7,
         58.84,
         59.06,
@@ -185,7 +184,8 @@
         58.07,
         58.04,
         57.93,
-        57.88
+        57.88,
+        57.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency\u2019s sole sitting commissioner.",
+      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T10:32:11Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
       "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-21T07:22:50Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T06:00:00Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45143,
+    "last": 45191,
     "high_24h": 47280,
     "low_24h": 45300,
-    "chg_pct": -2.62
+    "chg_pct": -2.54
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.19,
-    "WTI": 80.55,
-    "VIX": 17.76,
-    "asof": "2026-12-21T10:33:53Z"
+    "DXY": 106.17,
+    "WTI": 80.67,
+    "VIX": 17.72,
+    "asof": "2026-12-21T10:48:57Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T10:33:53Z",
+  "board_asof": "2026-12-21T10:48:57Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
