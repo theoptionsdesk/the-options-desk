@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:48:57Z",
+  "generated_at": "2026-12-21T11:03:58Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45180,
-      "chg_pct": -2.58,
+      "last": 45086,
+      "chg_pct": -2.74,
       "history": [
-        45910,
         45953,
         46061,
         46090,
@@ -89,16 +88,16 @@
         45312,
         45152,
         45167,
-        45180
+        45180,
+        45086
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1492.96,
-      "chg_pct": -3.68,
+      "last": 1491.42,
+      "chg_pct": -3.52,
       "history": [
-        1515.78,
         1516.9,
         1518.13,
         1516.08,
@@ -137,16 +136,16 @@
         1496.03,
         1490.87,
         1491.42,
-        1492.96
+        1492.96,
+        1491.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.93,
-      "chg_pct": -3.14,
+      "last": 57.81,
+      "chg_pct": -2.96,
       "history": [
-        58.7,
         58.84,
         59.06,
         59.03,
@@ -185,7 +184,8 @@
         58.04,
         57.93,
         57.88,
-        57.93
+        57.93,
+        57.81
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "ts": "2026-12-21T10:55:35Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "US Senate confirms four new SEC, CFTC commissioners",
       "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency\u2019s sole sitting commissioner.",
@@ -1056,13 +1063,6 @@
       "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
       "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
       "ts": "2026-12-21T07:22:50Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "ts": "2026-12-21T05:04:04Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45191,
+    "last": 45091,
     "high_24h": 47280,
     "low_24h": 45300,
-    "chg_pct": -2.54
+    "chg_pct": -2.74
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.17,
-    "WTI": 80.67,
-    "VIX": 17.72,
-    "asof": "2026-12-21T10:48:57Z"
+    "DXY": 106.1,
+    "WTI": 80.89,
+    "VIX": 17.69,
+    "asof": "2026-12-21T11:03:58Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T10:48:57Z",
+  "board_asof": "2026-12-21T11:03:58Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
