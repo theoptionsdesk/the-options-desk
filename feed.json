@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:21:13Z",
+  "generated_at": "2026-12-21T23:36:11Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45037,
-      "chg_pct": -2.54,
+      "last": 44847,
+      "chg_pct": -3.1,
       "history": [
-        45151,
         45105,
         45142,
         45369,
@@ -89,16 +88,16 @@
         44978,
         45103,
         44988,
-        45037
+        45037,
+        44847
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1481.75,
-      "chg_pct": -3.59,
+      "last": 1477.98,
+      "chg_pct": -3.79,
       "history": [
-        1480.3,
         1478.43,
         1478.83,
         1483.89,
@@ -137,16 +136,16 @@
         1484.53,
         1486.59,
         1479.57,
-        1481.75
+        1481.75,
+        1477.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.96,
-      "chg_pct": -2.07,
+      "last": 57.76,
+      "chg_pct": -2.57,
       "history": [
-        57.72,
         57.61,
         57.57,
         57.76,
@@ -185,7 +184,8 @@
         57.78,
         58.01,
         57.84,
-        57.96
+        57.96,
+        57.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
+      "summary": "CNBC\u2019s Jim Cramer said Wall Street\u2019s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "ts": "2026-12-21T23:25:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nike ends lifetime deal with Kevin Durant",
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-21T21:40:33Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
-      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "ts": "2026-12-21T21:13:10Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "AI models cast doubt on agentic payments gaining traction in 2027",
       "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45037,
+    "last": 44847,
     "high_24h": 46439,
     "low_24h": 44547,
-    "chg_pct": -2.54
+    "chg_pct": -3.19
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.14,
-    "WTI": 81.72,
+    "WTI": 81.75,
     "VIX": 17.0,
-    "asof": "2026-12-21T23:21:13Z"
+    "asof": "2026-12-21T23:36:11Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T23:21:13Z",
+  "board_asof": "2026-12-21T23:36:11Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
