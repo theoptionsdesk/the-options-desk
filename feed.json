@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:36:04Z",
+  "generated_at": "2026-12-21T22:51:20Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44978,
-      "chg_pct": -2.22,
+      "last": 45103,
+      "chg_pct": -1.72,
       "history": [
-        45176,
         45120,
         45133,
         45151,
@@ -89,16 +88,16 @@
         44953,
         44982,
         44998,
-        44978
+        44978,
+        45103
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1484.53,
-      "chg_pct": -2.47,
+      "last": 1486.59,
+      "chg_pct": -2.35,
       "history": [
-        1479.5,
         1477.25,
         1477.46,
         1480.3,
@@ -137,16 +136,16 @@
         1478.15,
         1482.77,
         1484.68,
-        1484.53
+        1484.53,
+        1486.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.78,
-      "chg_pct": -1.56,
+      "last": 58.01,
+      "chg_pct": -1.09,
       "history": [
-        57.71,
         57.6,
         57.69,
         57.72,
@@ -185,7 +184,8 @@
         57.73,
         57.74,
         57.77,
-        57.78
+        57.78,
+        58.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,18 +1009,18 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Nike ends lifetime deal with Kevin Durant",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "ts": "2026-12-21T22:39:22Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T22:20:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nike ends lifetime deal with Kevin Durant",
-      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "ts": "2026-12-21T22:08:34Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44978,
+    "last": 45103,
     "high_24h": 46439,
     "low_24h": 44547,
-    "chg_pct": -2.23
+    "chg_pct": -1.72
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.15,
+    "DXY": 106.13,
     "WTI": 81.81,
     "VIX": 17.0,
-    "asof": "2026-12-21T22:36:04Z"
+    "asof": "2026-12-21T22:51:20Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T22:36:04Z",
+  "board_asof": "2026-12-21T22:51:20Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
