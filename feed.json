@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:21:02Z",
+  "generated_at": "2026-12-21T22:32:51Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44982,
-      "chg_pct": -3.04,
+      "last": 44998,
+      "chg_pct": -2.44,
       "history": [
-        45078,
         45108,
         45176,
         45120,
@@ -89,16 +88,16 @@
         44816,
         44847,
         44953,
-        44982
+        44982,
+        44998
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1482.77,
-      "chg_pct": -3.61,
+      "last": 1484.68,
+      "chg_pct": -2.6,
       "history": [
-        1476.1,
         1477.88,
         1479.5,
         1477.25,
@@ -137,16 +136,16 @@
         1473.1,
         1474.06,
         1478.15,
-        1482.77
+        1482.77,
+        1484.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.74,
-      "chg_pct": -2.95,
+      "last": 57.77,
+      "chg_pct": -2.08,
       "history": [
-        57.6,
         57.68,
         57.71,
         57.6,
@@ -185,7 +184,8 @@
         57.34,
         57.44,
         57.73,
-        57.74
+        57.74,
+        57.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T22:20:25Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Nike ends lifetime deal with Kevin Durant",
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
@@ -1056,13 +1063,6 @@
       "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
       "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T20:38:35Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T19:25:26Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44983,
+    "last": 44957,
     "high_24h": 46439,
     "low_24h": 44547,
-    "chg_pct": -3.04
+    "chg_pct": -2.73
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.15,
+    "DXY": 106.14,
     "WTI": 81.81,
     "VIX": 17.0,
-    "asof": "2026-12-21T22:21:02Z"
+    "asof": "2026-12-21T22:32:51Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T22:21:02Z",
+  "board_asof": "2026-12-21T22:32:51Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
