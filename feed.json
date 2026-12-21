@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:03:03Z",
+  "generated_at": "2026-12-21T05:18:23Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45658,
-      "chg_pct": -1.52,
+      "last": 45600,
+      "chg_pct": -1.59,
       "history": [
-        46865,
         46864,
         46809,
         46744,
@@ -89,16 +88,16 @@
         45579,
         45579,
         45625,
-        45658
+        45658,
+        45600
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1508.66,
-      "chg_pct": -2.26,
+      "last": 1505.88,
+      "chg_pct": -2.36,
       "history": [
-        1554.58,
         1554.2,
         1552.13,
         1549.67,
@@ -137,16 +136,16 @@
         1507.13,
         1507.13,
         1506.94,
-        1508.66
+        1508.66,
+        1505.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.21,
-      "chg_pct": -0.04,
+      "last": 59.1,
+      "chg_pct": -0.11,
       "history": [
-        60.31,
         60.46,
         60.37,
         60.33,
@@ -185,7 +184,8 @@
         59.09,
         59.09,
         59.12,
-        59.21
+        59.21,
+        59.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "ts": "2026-12-21T05:04:04Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
       "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
@@ -1042,13 +1049,6 @@
       "summary": "There are meaningless technical indicators, and there are meaningful ones.",
       "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
       "ts": "2026-12-20T23:45:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "ts": "2026-12-20T22:39:30Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45658,
+    "last": 45626,
     "high_24h": 47280,
-    "low_24h": 45517,
-    "chg_pct": -1.52
+    "low_24h": 45457,
+    "chg_pct": -1.57
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.31,
-    "WTI": 81.34,
+    "DXY": 106.34,
+    "WTI": 81.28,
     "VIX": 17.39,
-    "asof": "2026-12-21T05:03:03Z"
+    "asof": "2026-12-21T05:18:23Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T05:03:03Z",
+  "board_asof": "2026-12-21T05:18:23Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
