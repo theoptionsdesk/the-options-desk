@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:03:58Z",
+  "generated_at": "2026-12-21T10:19:14Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45312,
-      "chg_pct": -2.41,
+      "last": 45152,
+      "chg_pct": -2.47,
       "history": [
-        46106,
         45976,
         45862,
         45910,
@@ -89,16 +88,16 @@
         45342,
         45373,
         45332,
-        45312
+        45312,
+        45152
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1496.03,
-      "chg_pct": -3.37,
+      "last": 1490.87,
+      "chg_pct": -3.63,
       "history": [
-        1526.71,
         1522.78,
         1515.21,
         1515.78,
@@ -137,16 +136,16 @@
         1497.17,
         1497.71,
         1496.85,
-        1496.03
+        1496.03,
+        1490.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.04,
-      "chg_pct": -2.61,
+      "last": 57.93,
+      "chg_pct": -2.84,
       "history": [
-        58.94,
         58.79,
         58.67,
         58.7,
@@ -185,7 +184,8 @@
         57.96,
         58.08,
         58.07,
-        58.04
+        58.04,
+        57.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T10:08:20Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitget secures MiCA license in Austria, eyes European expansion",
       "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
       "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
       "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T03:52:03Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
-      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T01:32:03Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45328,
+    "last": 45153,
     "high_24h": 47280,
-    "low_24h": 45304,
-    "chg_pct": -2.38
+    "low_24h": 45300,
+    "chg_pct": -2.47
   },
   "macro": {
     "10Y": 4.98,
-    "DXY": 106.25,
-    "WTI": 80.47,
-    "VIX": 17.78,
-    "asof": "2026-12-21T10:03:58Z"
+    "DXY": 106.24,
+    "WTI": 80.48,
+    "VIX": 17.73,
+    "asof": "2026-12-21T10:19:14Z"
   },
   "pulse": null,
   "today_label": "Fri 12/18",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T10:03:58Z",
+  "board_asof": "2026-12-21T10:19:14Z",
   "desk_tracker": {
     "date": "2026-12-18",
     "phase": "session",
