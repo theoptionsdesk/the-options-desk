@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:06:06Z",
+  "generated_at": "2026-12-21T23:21:13Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44988,
-      "chg_pct": -2.46,
+      "last": 45037,
+      "chg_pct": -2.54,
       "history": [
-        45133,
         45151,
         45105,
         45142,
@@ -89,16 +88,16 @@
         44998,
         44978,
         45103,
-        44988
+        44988,
+        45037
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1479.57,
-      "chg_pct": -3.27,
+      "last": 1481.75,
+      "chg_pct": -3.59,
       "history": [
-        1477.46,
         1480.3,
         1478.43,
         1478.83,
@@ -137,16 +136,16 @@
         1484.68,
         1484.53,
         1486.59,
-        1479.57
+        1479.57,
+        1481.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.84,
-      "chg_pct": -1.82,
+      "last": 57.96,
+      "chg_pct": -2.07,
       "history": [
-        57.69,
         57.72,
         57.61,
         57.57,
@@ -185,7 +184,8 @@
         57.77,
         57.78,
         58.01,
-        57.84
+        57.84,
+        57.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.54,
+        731.55,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -1013,7 +1013,14 @@
       "title": "Nike ends lifetime deal with Kevin Durant",
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "ts": "2026-12-21T22:39:22Z"
+      "ts": "2026-12-21T23:13:58Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+      "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T23:08:15Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
       "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T21:00:29Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T20:38:35Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45033,
+    "last": 45037,
     "high_24h": 46439,
     "low_24h": 44547,
-    "chg_pct": -2.42
+    "chg_pct": -2.54
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.14,
-    "WTI": 81.81,
+    "WTI": 81.72,
     "VIX": 17.0,
-    "asof": "2026-12-21T23:06:06Z"
+    "asof": "2026-12-21T23:21:13Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T23:06:06Z",
+  "board_asof": "2026-12-21T23:21:13Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
