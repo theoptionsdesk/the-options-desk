@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:39:51Z",
+  "generated_at": "2026-12-22T22:54:52Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48360,
-      "chg_pct": 7.33,
+      "last": 48588,
+      "chg_pct": 7.74,
       "history": [
-        45475,
         45510,
         45271,
         45310,
@@ -89,16 +88,16 @@
         48293,
         48869,
         48714,
-        48360
+        48360,
+        48588
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1552.69,
-      "chg_pct": 4.45,
+      "last": 1558.79,
+      "chg_pct": 4.94,
       "history": [
-        1474.38,
         1475.59,
         1467.37,
         1469.41,
@@ -137,16 +136,16 @@
         1559.82,
         1568.89,
         1565.87,
-        1552.69
+        1552.69,
+        1558.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.23,
-      "chg_pct": 5.76,
+      "last": 61.5,
+      "chg_pct": 6.09,
       "history": [
-        57.57,
         57.55,
         57.26,
         57.32,
@@ -185,7 +184,8 @@
         61.46,
         61.88,
         61.62,
-        61.23
+        61.23,
+        61.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T22:41:22Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
       "summary": "Trump said \u201cwe\u2019ll see\u201d when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
@@ -1056,13 +1063,6 @@
       "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
       "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T19:22:24Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T19:09:44Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48363,
+    "last": 48644,
     "high_24h": 48078,
     "low_24h": 44668,
-    "chg_pct": 7.31
+    "chg_pct": 7.93
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.14,
+    "DXY": 106.13,
     "WTI": 84.52,
     "VIX": 17.35,
-    "asof": "2026-12-22T22:31:59Z"
+    "asof": "2026-12-22T22:54:52Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T22:39:51Z",
+  "board_asof": "2026-12-22T22:54:52Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
