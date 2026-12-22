@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:36:47Z",
+  "generated_at": "2026-12-22T03:51:47Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45608,
-      "chg_pct": -0.03,
+      "last": 45768,
+      "chg_pct": 0.44,
       "history": [
-        44772,
         44792,
         44795,
         44694,
@@ -89,16 +88,16 @@
         45482,
         45566,
         45582,
-        45608
+        45608,
+        45768
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1505.16,
-      "chg_pct": 0.01,
+      "last": 1505.19,
+      "chg_pct": 0.06,
       "history": [
-        1476.32,
         1477.34,
         1476.98,
         1474.29,
@@ -137,16 +136,16 @@
         1505.06,
         1506.35,
         1504.47,
-        1505.16
+        1505.16,
+        1505.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.91,
-      "chg_pct": -1.98,
+      "last": 57.97,
+      "chg_pct": -1.71,
       "history": [
-        57.13,
         57.2,
         57.12,
         57.08,
@@ -185,7 +184,8 @@
         57.95,
         57.92,
         57.93,
-        57.91
+        57.91,
+        57.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance.",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T03:36:21Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
@@ -1056,13 +1063,6 @@
       "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
       "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T23:08:15Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T22:20:25Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45610,
+    "last": 45733,
     "high_24h": 46053,
     "low_24h": 44547,
-    "chg_pct": 0.06
+    "chg_pct": 0.46
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.26,
-    "WTI": 81.49,
+    "DXY": 106.28,
+    "WTI": 81.31,
     "VIX": 17.0,
-    "asof": "2026-12-22T03:36:47Z"
+    "asof": "2026-12-22T03:51:47Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T03:36:47Z",
+  "board_asof": "2026-12-22T03:51:47Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
