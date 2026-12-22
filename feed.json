@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:36:15Z",
+  "generated_at": "2026-12-22T00:51:16Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45048,
-      "chg_pct": -2.38,
+      "last": 45045,
+      "chg_pct": -2.28,
       "history": [
-        45052,
         45018,
         44995,
         44983,
@@ -89,16 +88,16 @@
         44997,
         44955,
         44928,
-        45048
+        45048,
+        45045
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1487.34,
-      "chg_pct": -2.75,
+      "last": 1486.48,
+      "chg_pct": -2.69,
       "history": [
-        1479.13,
         1478.91,
         1479.44,
         1480.69,
@@ -137,16 +136,16 @@
         1484.75,
         1484.52,
         1481.65,
-        1487.34
+        1487.34,
+        1486.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.11,
-      "chg_pct": -1.69,
+      "last": 57.94,
+      "chg_pct": -1.63,
       "history": [
-        57.34,
         57.29,
         57.28,
         57.27,
@@ -185,7 +184,8 @@
         57.95,
         58.0,
         57.95,
-        58.11
+        58.11,
+        57.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nike ends lifetime deal with Kevin Durant",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "ts": "2026-12-22T00:41:06Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
       "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
@@ -1042,13 +1049,6 @@
       "summary": "CNBC\u2019s Jim Cramer said Wall Street\u2019s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
       "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
       "ts": "2026-12-21T23:25:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nike ends lifetime deal with Kevin Durant",
-      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "ts": "2026-12-21T23:13:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45054,
+    "last": 45005,
     "high_24h": 46181,
     "low_24h": 44547,
-    "chg_pct": -2.38
+    "chg_pct": -2.28
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.14,
-    "WTI": 81.79,
+    "WTI": 81.76,
     "VIX": 17.0,
-    "asof": "2026-12-22T00:36:15Z"
+    "asof": "2026-12-22T00:51:16Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T00:36:15Z",
+  "board_asof": "2026-12-22T00:51:16Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
