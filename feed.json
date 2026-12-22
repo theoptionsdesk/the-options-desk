@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:52:10Z",
+  "generated_at": "2026-12-22T03:06:49Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45455,
-      "chg_pct": -0.55,
+      "last": 45482,
+      "chg_pct": -0.63,
       "history": [
-        44856,
         44716,
         44809,
         44776,
@@ -89,16 +88,16 @@
         45081,
         45504,
         45455,
-        45455
+        45455,
+        45482
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1502.71,
-      "chg_pct": -0.08,
+      "last": 1505.06,
+      "chg_pct": -0.01,
       "history": [
-        1476.91,
         1472.93,
         1478.63,
         1475.91,
@@ -137,16 +136,16 @@
         1487.74,
         1502.4,
         1502.71,
-        1502.71
+        1502.71,
+        1505.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.99,
-      "chg_pct": -1.4,
+      "last": 57.95,
+      "chg_pct": -1.68,
       "history": [
-        57.29,
         57.19,
         57.33,
         57.13,
@@ -185,7 +184,8 @@
         57.49,
         58.02,
         57.99,
-        57.99
+        57.99,
+        57.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "ts": "2026-12-22T02:53:49Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
       "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
       "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "ts": "2026-12-22T02:51:06Z"
+      "ts": "2026-12-22T02:52:26Z"
     },
     {
       "tag": "MARKETS",
@@ -1028,13 +1035,6 @@
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
       "ts": "2026-12-22T02:43:08Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "ts": "2026-12-22T01:14:14Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45435,
+    "last": 45482,
     "high_24h": 46053,
     "low_24h": 44547,
-    "chg_pct": -0.68
+    "chg_pct": -0.63
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.26,
-    "WTI": 81.56,
+    "DXY": 106.3,
+    "WTI": 81.61,
     "VIX": 17.0,
-    "asof": "2026-12-22T02:51:50Z"
+    "asof": "2026-12-22T03:06:49Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T02:52:10Z",
+  "board_asof": "2026-12-22T03:06:49Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
