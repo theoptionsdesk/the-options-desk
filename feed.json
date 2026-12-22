@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:09:44Z",
+  "generated_at": "2026-12-22T21:24:43Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47285,
-      "chg_pct": 5.38,
+      "last": 47395,
+      "chg_pct": 5.61,
       "history": [
-        45340,
         45377,
         45450,
         45490,
@@ -89,16 +88,16 @@
         46285,
         46572,
         46913,
-        47285
+        47285,
+        47395
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1528.83,
-      "chg_pct": 3.65,
+      "last": 1529.29,
+      "chg_pct": 3.63,
       "history": [
-        1472.83,
         1472.0,
         1470.6,
         1471.09,
@@ -137,16 +136,16 @@
         1498.0,
         1510.78,
         1520.29,
-        1528.83
+        1528.83,
+        1529.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.95,
-      "chg_pct": 4.73,
+      "last": 60.18,
+      "chg_pct": 4.82,
       "history": [
-        57.5,
         57.46,
         57.53,
         57.51,
@@ -185,7 +184,8 @@
         58.86,
         59.26,
         59.63,
-        59.95
+        59.95,
+        60.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         728.03,
         727.94,
         728.1,
-        728.69,
+        728.68,
         728.57
       ],
       "status": "watching",
@@ -383,8 +383,8 @@
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 18.35,
-      "chg_pct": 0.99,
+      "last": 18.37,
+      "chg_pct": 1.1,
       "history": [
         18.45,
         18.46,
@@ -425,7 +425,7 @@
         18.32,
         18.35,
         18.35,
-        18.35
+        18.37
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -959,10 +959,9 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 61.44,
-      "chg_pct": 1.46,
+      "last": 61.45,
+      "chg_pct": 1.49,
       "history": [
-        61.39,
         61.42,
         61.4,
         61.38,
@@ -1001,7 +1000,8 @@
         61.49,
         61.51,
         61.53,
-        61.44
+        61.44,
+        61.45
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+      "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "ts": "2026-12-22T21:22:48Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
+      "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "ts": "2026-12-22T21:20:44Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "ts": "2026-12-22T21:19:22Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
       "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
       "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
       "ts": "2026-12-22T21:06:10Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "ts": "2026-12-22T21:02:42Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "ts": "2026-12-22T20:56:26Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-      "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "ts": "2026-12-22T20:53:09Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47260,
+    "last": 47391,
     "high_24h": 46998,
     "low_24h": 44668,
-    "chg_pct": 5.33
+    "chg_pct": 5.56
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.11,
-    "WTI": 84.42,
-    "VIX": 17.35,
-    "asof": "2026-12-22T21:09:44Z"
+    "DXY": 106.12,
+    "WTI": 84.51,
+    "VIX": 17.34,
+    "asof": "2026-12-22T21:24:43Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T21:09:44Z",
+  "board_asof": "2026-12-22T21:24:43Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
