@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:37:45Z",
+  "generated_at": "2026-12-22T10:44:29Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45485,
-      "chg_pct": 0.65,
+      "last": 45601,
+      "chg_pct": 0.97,
       "history": [
-        44784,
         44974,
         45044,
         45081,
@@ -89,16 +88,16 @@
         45335,
         45366,
         45298,
-        45485
+        45485,
+        45601
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1471.93,
-      "chg_pct": -1.32,
+      "last": 1477.99,
+      "chg_pct": -0.9,
       "history": [
-        1476.97,
         1485.6,
         1486.5,
         1487.74,
@@ -137,16 +136,16 @@
         1463.26,
         1466.97,
         1465.31,
-        1471.93
+        1471.93,
+        1477.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.57,
-      "chg_pct": -0.52,
+      "last": 57.84,
+      "chg_pct": -0.1,
       "history": [
-        57.41,
         57.69,
         57.57,
         57.49,
@@ -185,7 +184,8 @@
         57.31,
         57.27,
         57.28,
-        57.57
+        57.57,
+        57.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.55,
+        731.54,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.33,
+        18.34,
         18.32,
         18.27,
         18.23,
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45448,
+    "last": 45552,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.6
+    "chg_pct": 0.83
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.13,
-    "WTI": 82.68,
-    "VIX": 17.77,
-    "asof": "2026-12-22T10:37:45Z"
+    "DXY": 106.09,
+    "WTI": 82.72,
+    "VIX": 17.76,
+    "asof": "2026-12-22T10:44:29Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T10:37:45Z",
+  "board_asof": "2026-12-22T10:44:29Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
