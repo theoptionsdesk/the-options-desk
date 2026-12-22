@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:37:32Z",
+  "generated_at": "2026-12-22T08:52:34Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45349,
-      "chg_pct": -0.48,
+      "last": 45436,
+      "chg_pct": -0.25,
       "history": [
-        44847,
         44997,
         44955,
         44928,
@@ -89,16 +88,16 @@
         44841,
         44963,
         44963,
-        45349
+        45349,
+        45436
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1462.3,
-      "chg_pct": -2.91,
+      "last": 1467.52,
+      "chg_pct": -2.15,
       "history": [
-        1477.98,
         1484.75,
         1484.52,
         1481.65,
@@ -137,16 +136,16 @@
         1447.94,
         1452.16,
         1452.16,
-        1462.3
+        1462.3,
+        1467.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.26,
-      "chg_pct": -1.9,
+      "last": 57.33,
+      "chg_pct": -1.41,
       "history": [
-        57.76,
         57.95,
         58.0,
         57.95,
@@ -185,7 +184,8 @@
         56.79,
         56.85,
         56.85,
-        57.26
+        57.26,
+        57.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "ts": "2026-12-22T08:42:47Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
       "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "ts": "2026-12-22T08:16:30Z"
+      "ts": "2026-12-22T08:39:46Z"
     },
     {
       "tag": "MARKETS",
@@ -1042,13 +1049,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T06:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "ts": "2026-12-22T05:53:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45365,
+    "last": 45433,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": -0.42
+    "chg_pct": -0.26
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.1,
-    "WTI": 81.82,
+    "DXY": 106.13,
+    "WTI": 82.35,
     "VIX": 17.55,
-    "asof": "2026-12-22T08:37:32Z"
+    "asof": "2026-12-22T08:52:34Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T08:37:32Z",
+  "board_asof": "2026-12-22T08:52:34Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
