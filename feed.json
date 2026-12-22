@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:09:50Z",
+  "generated_at": "2026-12-22T22:24:50Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48293,
-      "chg_pct": 7.36,
+      "last": 48869,
+      "chg_pct": 8.73,
       "history": [
-        45355,
         45452,
         45558,
         45475,
@@ -89,16 +88,16 @@
         47395,
         47676,
         47988,
-        48293
+        48293,
+        48869
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1559.82,
-      "chg_pct": 5.46,
+      "last": 1568.89,
+      "chg_pct": 5.87,
       "history": [
-        1467.31,
         1470.76,
         1475.51,
         1474.38,
@@ -137,16 +136,16 @@
         1529.29,
         1537.97,
         1547.01,
-        1559.82
+        1559.82,
+        1568.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.46,
-      "chg_pct": 6.38,
+      "last": 61.88,
+      "chg_pct": 7.21,
       "history": [
-        57.32,
         57.28,
         57.64,
         57.57,
@@ -185,7 +184,8 @@
         60.18,
         60.47,
         61.03,
-        61.46
+        61.46,
+        61.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -210,7 +210,7 @@
         728.22,
         728.2,
         727.99,
-        727.83,
+        727.85,
         727.57,
         727.33,
         727.39,
@@ -230,7 +230,7 @@
         727.87,
         727.87,
         728.03,
-        727.9,
+        727.94,
         728.1,
         728.68,
         728.7
@@ -472,7 +472,7 @@
         342.1,
         341.93,
         341.3,
-        341.6,
+        341.55,
         341.54
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         272.27,
         272.39,
         272.73,
-        272.81,
+        272.85,
         272.83
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         289.61,
         289.27,
         289.55,
-        289.9,
+        289.89,
         289.92
       ],
       "status": "watching",
@@ -725,7 +725,7 @@
         389.45,
         389.4,
         389.05,
-        389.75,
+        389.77,
         389.24,
         390.02,
         390.08,
@@ -807,7 +807,7 @@
         59.61,
         60.15,
         60.01,
-        60.98,
+        60.99,
         61.51,
         61.51
       ],
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "ts": "2026-12-22T22:12:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
       "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
       "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
@@ -1028,13 +1035,6 @@
       "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
       "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
       "ts": "2026-12-22T21:19:22Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "ts": "2026-12-22T21:06:10Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48307,
+    "last": 48905,
     "high_24h": 48078,
     "low_24h": 44668,
-    "chg_pct": 7.36
+    "chg_pct": 8.73
   },
   "macro": {
     "10Y": 5.01,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T22:09:50Z",
+  "board_asof": "2026-12-22T22:24:50Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
