@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:22:58Z",
+  "generated_at": "2026-12-22T09:37:36Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45587,
-      "chg_pct": 0.45,
+      "last": 45384,
+      "chg_pct": 0.02,
       "history": [
-        44928,
         45048,
         45045,
         44837,
@@ -89,16 +88,16 @@
         45349,
         45436,
         45522,
-        45587
+        45587,
+        45384
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1475.68,
-      "chg_pct": -1.39,
+      "last": 1466.65,
+      "chg_pct": -2.06,
       "history": [
-        1481.65,
         1487.34,
         1486.48,
         1478.66,
@@ -137,16 +136,16 @@
         1462.3,
         1467.52,
         1473.19,
-        1475.68
+        1475.68,
+        1466.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.61,
-      "chg_pct": -0.72,
+      "last": 57.44,
+      "chg_pct": -1.03,
       "history": [
-        57.95,
         58.11,
         57.94,
         57.62,
@@ -185,7 +184,8 @@
         57.26,
         57.33,
         57.51,
-        57.61
+        57.61,
+        57.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.55,
+        731.54,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.33,
+        18.34,
         18.32,
         18.27,
         18.23,
@@ -1009,18 +1009,32 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T09:27:56Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "ts": "2026-12-22T09:26:33Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "ts": "2026-12-22T09:23:27Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "ts": "2026-12-22T08:42:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-      "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "ts": "2026-12-22T08:39:46Z"
     },
     {
       "tag": "MARKETS",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-22T07:55:40Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
-      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-      "ts": "2026-12-22T06:00:01Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1056,13 +1063,6 @@
       "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance.",
       "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T03:36:21Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T00:25:54Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45579,
+    "last": 45387,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.37
+    "chg_pct": 0.01
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.05,
-    "WTI": 82.28,
-    "VIX": 17.62,
-    "asof": "2026-12-22T09:22:58Z"
+    "DXY": 106.09,
+    "WTI": 82.24,
+    "VIX": 17.57,
+    "asof": "2026-12-22T09:37:36Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T09:22:58Z",
+  "board_asof": "2026-12-22T09:37:36Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
