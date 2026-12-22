@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:22:56Z",
+  "generated_at": "2026-12-22T12:37:58Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45367,
-      "chg_pct": 0.77,
+      "last": 45462,
+      "chg_pct": 0.88,
       "history": [
-        45566,
         45582,
         45608,
         45768,
@@ -89,16 +88,16 @@
         45466,
         45413,
         45244,
-        45367
+        45367,
+        45462
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1469.87,
-      "chg_pct": -1.53,
+      "last": 1469.32,
+      "chg_pct": -1.55,
       "history": [
-        1506.35,
         1504.47,
         1505.16,
         1505.19,
@@ -137,16 +136,16 @@
         1474.95,
         1473.37,
         1468.99,
-        1469.87
+        1469.87,
+        1469.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.34,
-      "chg_pct": -0.67,
+      "last": 57.44,
+      "chg_pct": -0.59,
       "history": [
-        57.92,
         57.93,
         57.91,
         57.97,
@@ -185,7 +184,8 @@
         57.65,
         57.58,
         57.31,
-        57.34
+        57.34,
+        57.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,34 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "summary": "Timoth\u00e9e Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "ts": "2026-12-22T12:36:52Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "ts": "2026-12-22T12:29:11Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "ts": "2026-12-22T12:26:53Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T12:21:50Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
@@ -1030,39 +1058,11 @@
       "ts": "2026-12-22T11:40:44Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "ts": "2026-12-22T11:09:38Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Eclipse announces wind-down 2 years after mainnet launch",
       "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network\u2019s March 31 shutdown.",
       "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T10:53:12Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "summary": "Bitcoin declined after the US passed a bill limiting China\u2019s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T10:14:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
-      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-      "ts": "2026-12-22T09:23:27Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "ts": "2026-12-22T08:42:47Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45418,
+    "last": 45467,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.91
+    "chg_pct": 0.83
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.14,
-    "WTI": 82.77,
-    "VIX": 17.71,
-    "asof": "2026-12-22T12:22:56Z"
+    "DXY": 106.11,
+    "WTI": 82.94,
+    "VIX": 17.74,
+    "asof": "2026-12-22T12:37:58Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T12:22:56Z",
+  "board_asof": "2026-12-22T12:37:58Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
