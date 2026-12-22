@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:38:09Z",
+  "generated_at": "2026-12-22T11:52:50Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45466,
-      "chg_pct": 1.06,
+      "last": 45413,
+      "chg_pct": 0.58,
       "history": [
-        45455,
         45455,
         45482,
         45566,
@@ -89,16 +88,16 @@
         45593,
         45558,
         45523,
-        45466
+        45466,
+        45413
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1474.95,
-      "chg_pct": -1.19,
+      "last": 1473.37,
+      "chg_pct": -1.5,
       "history": [
-        1502.71,
         1502.71,
         1505.06,
         1506.35,
@@ -137,16 +136,16 @@
         1476.35,
         1476.91,
         1476.76,
-        1474.95
+        1474.95,
+        1473.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.65,
-      "chg_pct": -0.11,
+      "last": 57.58,
+      "chg_pct": -0.52,
       "history": [
-        57.99,
         57.99,
         57.95,
         57.92,
@@ -185,7 +184,8 @@
         57.72,
         57.82,
         57.75,
-        57.65
+        57.65,
+        57.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.55,
+        731.54,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.33,
+        18.34,
         18.32,
         18.27,
         18.23,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "summary": "South Korea\u2019s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin\u2019s short-term recovery.",
+      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T11:40:44Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
@@ -1056,13 +1063,6 @@
       "summary": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
       "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
       "ts": "2026-12-22T08:03:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory",
-      "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-      "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T07:55:40Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45474,
+    "last": 45413,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.97
+    "chg_pct": 0.61
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.17,
-    "WTI": 82.64,
-    "VIX": 17.75,
-    "asof": "2026-12-22T11:38:09Z"
+    "WTI": 82.76,
+    "VIX": 17.76,
+    "asof": "2026-12-22T11:52:50Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T11:38:09Z",
+  "board_asof": "2026-12-22T11:52:50Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
