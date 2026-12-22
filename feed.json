@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:24:50Z",
+  "generated_at": "2026-12-22T22:31:59Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48869,
-      "chg_pct": 8.73,
+      "last": 48714,
+      "chg_pct": 8.25,
       "history": [
-        45452,
         45558,
         45475,
         45510,
@@ -89,16 +88,16 @@
         47676,
         47988,
         48293,
-        48869
+        48869,
+        48714
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1568.89,
-      "chg_pct": 5.87,
+      "last": 1565.87,
+      "chg_pct": 5.43,
       "history": [
-        1470.76,
         1475.51,
         1474.38,
         1475.59,
@@ -137,16 +136,16 @@
         1537.97,
         1547.01,
         1559.82,
-        1568.89
+        1568.89,
+        1565.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.88,
-      "chg_pct": 7.21,
+      "last": 61.62,
+      "chg_pct": 6.63,
       "history": [
-        57.28,
         57.64,
         57.57,
         57.55,
@@ -185,7 +184,8 @@
         60.47,
         61.03,
         61.46,
-        61.88
+        61.88,
+        61.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "ts": "2026-12-22T22:12:24Z"
+      "title": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+      "summary": "Trump said \u201cwe\u2019ll see\u201d when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "ts": "2026-12-22T22:15:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48905,
+    "last": 48731,
     "high_24h": 48078,
     "low_24h": 44668,
-    "chg_pct": 8.73
+    "chg_pct": 8.3
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.13,
+    "DXY": 106.14,
     "WTI": 84.52,
     "VIX": 17.35,
-    "asof": "2026-12-22T22:09:50Z"
+    "asof": "2026-12-22T22:31:59Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T22:24:50Z",
+  "board_asof": "2026-12-22T22:31:59Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
