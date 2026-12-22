@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:52:11Z",
+  "generated_at": "2026-12-22T08:07:14Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44873,
+      "last": 44841,
       "chg_pct": -2.36,
       "history": [
-        44978,
         45103,
         44988,
         45037,
@@ -89,16 +88,16 @@
         44703,
         44831,
         44930,
-        44873
+        44873,
+        44841
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1450.92,
-      "chg_pct": -4.69,
+      "last": 1447.94,
+      "chg_pct": -4.73,
       "history": [
-        1484.53,
         1486.59,
         1479.57,
         1481.75,
@@ -137,16 +136,16 @@
         1447.97,
         1451.54,
         1453.01,
-        1450.92
+        1450.92,
+        1447.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.95,
-      "chg_pct": -3.48,
+      "last": 56.79,
+      "chg_pct": -3.95,
       "history": [
-        57.78,
         58.01,
         57.84,
         57.96,
@@ -185,7 +184,8 @@
         56.51,
         56.8,
         56.98,
-        56.95
+        56.95,
+        56.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. export curbs could\u00a0exacerbate chip shortages, boost China\u2019s push to build its own machines, ASML warns",
+      "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "ts": "2026-12-22T07:57:16Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
       "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
       "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
@@ -1042,13 +1049,6 @@
       "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance.",
       "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T03:36:21Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "ts": "2026-12-22T03:10:35Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44865,
-    "high_24h": 45942,
+    "last": 44841,
+    "high_24h": 45853,
     "low_24h": 44547,
     "chg_pct": -2.36
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.29,
-    "WTI": 81.76,
+    "WTI": 81.72,
     "VIX": 17.0,
-    "asof": "2026-12-22T07:52:11Z"
+    "asof": "2026-12-22T08:07:14Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T07:52:11Z",
+  "board_asof": "2026-12-22T08:07:14Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
