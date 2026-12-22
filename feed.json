@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:51:10Z",
+  "generated_at": "2026-12-22T00:06:24Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44997,
-      "chg_pct": -2.9,
+      "last": 44955,
+      "chg_pct": -3.15,
       "history": [
-        45142,
         45369,
         45168,
         45052,
@@ -89,16 +88,16 @@
         44988,
         45037,
         44847,
-        44997
+        44997,
+        44955
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1484.75,
-      "chg_pct": -3.5,
+      "last": 1484.52,
+      "chg_pct": -3.68,
       "history": [
-        1478.83,
         1483.89,
         1483.52,
         1479.13,
@@ -137,16 +136,16 @@
         1479.57,
         1481.75,
         1477.98,
-        1484.75
+        1484.75,
+        1484.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.95,
-      "chg_pct": -2.36,
+      "last": 58.0,
+      "chg_pct": -2.44,
       "history": [
-        57.57,
         57.76,
         57.64,
         57.34,
@@ -185,7 +184,8 @@
         57.84,
         57.96,
         57.76,
-        57.95
+        57.95,
+        58.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+      "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-21T23:56:36Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
       "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
@@ -1056,13 +1063,6 @@
       "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump\u2019s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
       "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T21:40:33Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-      "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
-      "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T21:00:29Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44988,
-    "high_24h": 46439,
+    "last": 44965,
+    "high_24h": 46181,
     "low_24h": 44547,
-    "chg_pct": -2.9
+    "chg_pct": -3.15
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.14,
-    "WTI": 81.81,
+    "WTI": 81.78,
     "VIX": 17.0,
-    "asof": "2026-12-21T23:51:10Z"
+    "asof": "2026-12-22T00:06:24Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-21T23:51:10Z",
+  "board_asof": "2026-12-22T00:06:24Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
