@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T05:51:58Z",
+  "generated_at": "2026-12-22T06:07:00Z",
   "session": {
-    "day_label": "MON",
+    "day_label": "TUE",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-22T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44784,
-      "chg_pct": -2.11,
+      "last": 44719,
+      "chg_pct": -2.15,
       "history": [
-        44763,
         44903,
         44903,
         44816,
@@ -89,16 +88,16 @@
         45541,
         45529,
         45005,
-        44784
+        44784,
+        44719
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1461.19,
-      "chg_pct": -3.37,
+      "last": 1457.86,
+      "chg_pct": -3.51,
       "history": [
-        1474.33,
         1477.27,
         1477.27,
         1473.1,
@@ -137,16 +136,16 @@
         1487.87,
         1489.23,
         1468.13,
-        1461.19
+        1461.19,
+        1457.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 56.71,
-      "chg_pct": -4.25,
+      "last": 56.66,
+      "chg_pct": -4.31,
       "history": [
-        57.12,
         57.4,
         57.4,
         57.34,
@@ -185,7 +184,8 @@
         57.68,
         57.72,
         57.06,
-        56.71
+        56.71,
+        56.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.54,
+        731.55,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -1010,6 +1010,27 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
+      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic \u201ctotal defense\u201d model, based on cooperation, resilience, and long-term preparation.",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "ts": "2026-12-22T06:00:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T06:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "ts": "2026-12-22T05:53:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
       "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
       "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
@@ -1030,20 +1051,6 @@
       "ts": "2026-12-22T03:10:35Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "ts": "2026-12-22T02:53:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "ts": "2026-12-22T02:48:32Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
@@ -1056,13 +1063,6 @@
       "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
       "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-21T23:56:36Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
-      "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-21T23:08:15Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44801,
+    "last": 44672,
     "high_24h": 46053,
     "low_24h": 44547,
-    "chg_pct": -1.98
+    "chg_pct": -2.27
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.24,
-    "WTI": 81.31,
+    "DXY": 106.23,
+    "WTI": 81.37,
     "VIX": 17.0,
-    "asof": "2026-12-22T05:51:58Z"
+    "asof": "2026-12-22T06:07:00Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T05:51:58Z",
+  "board_asof": "2026-12-22T06:07:00Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
