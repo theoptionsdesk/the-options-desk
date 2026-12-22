@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:52:46Z",
+  "generated_at": "2026-12-22T11:07:45Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45593,
-      "chg_pct": 0.95,
+      "last": 45558,
+      "chg_pct": 0.97,
       "history": [
-        45044,
         45081,
         45504,
         45455,
@@ -89,16 +88,16 @@
         45298,
         45485,
         45601,
-        45593
+        45593,
+        45558
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1476.35,
-      "chg_pct": -1.1,
+      "last": 1476.91,
+      "chg_pct": -0.8,
       "history": [
-        1486.5,
         1487.74,
         1502.4,
         1502.71,
@@ -137,16 +136,16 @@
         1465.31,
         1471.93,
         1477.99,
-        1476.35
+        1476.35,
+        1476.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.72,
-      "chg_pct": -0.33,
+      "last": 57.82,
+      "chg_pct": -0.02,
       "history": [
-        57.57,
         57.49,
         58.02,
         57.99,
@@ -185,7 +184,8 @@
         57.28,
         57.57,
         57.84,
-        57.72
+        57.72,
+        57.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.54,
+        731.55,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network\u2019s March 31 shutdown.",
+      "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-22T10:53:12Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
       "summary": "Bitcoin declined after the US passed a bill limiting China\u2019s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
       "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
       "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T07:55:40Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T06:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45609,
+    "last": 45558,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 1.02
+    "chg_pct": 0.97
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.12,
-    "WTI": 82.64,
-    "VIX": 17.63,
-    "asof": "2026-12-22T10:52:46Z"
+    "DXY": 106.15,
+    "WTI": 82.73,
+    "VIX": 17.7,
+    "asof": "2026-12-22T11:07:45Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T10:52:46Z",
+  "board_asof": "2026-12-22T11:07:45Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
