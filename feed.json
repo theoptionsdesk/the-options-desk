@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:48:13Z",
+  "generated_at": "2026-12-22T13:58:09Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45134,
-      "chg_pct": 0.23,
+      "last": 45107,
+      "chg_pct": 0.11,
       "history": [
-        45642,
         45541,
         45529,
         45005,
@@ -89,16 +88,16 @@
         45155,
         45162,
         45171,
-        45134
+        45134,
+        45107
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1464.25,
-      "chg_pct": -1.17,
+      "last": 1464.3,
+      "chg_pct": -1.27,
       "history": [
-        1493.86,
         1487.87,
         1489.23,
         1468.13,
@@ -137,16 +136,16 @@
         1462.55,
         1464.76,
         1465.12,
-        1464.25
+        1464.25,
+        1464.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.13,
-      "chg_pct": -0.72,
+      "last": 57.09,
+      "chg_pct": -0.93,
       "history": [
-        57.97,
         57.68,
         57.72,
         57.06,
@@ -185,7 +184,8 @@
         57.04,
         57.09,
         57.21,
-        57.13
+        57.13,
+        57.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.55,
+        731.54,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.33,
+        18.34,
         18.32,
         18.27,
         18.23,
@@ -1052,10 +1052,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Four investing themes emerging on Wall Street for 2027",
-      "summary": "Mike Santoli breaks down 'Own the AI adopters' and the other major investing themes that appear to be the consensus views on Wall Street.",
-      "url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
-      "ts": "2026-12-22T12:41:13Z"
+      "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "summary": "Timoth\u00e9e Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "ts": "2026-12-22T12:36:52Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45134,
+    "last": 45107,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.23
+    "chg_pct": 0.05
   },
   "macro": {
     "10Y": 5.02,
     "DXY": 106.09,
-    "WTI": 84.53,
-    "VIX": 17.87,
-    "asof": "2026-12-22T13:48:13Z"
+    "WTI": 84.8,
+    "VIX": 17.72,
+    "asof": "2026-12-22T13:58:09Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,96 +1110,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T13:48:13Z",
+  "board_asof": "2026-12-22T13:58:09Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "premarket",
-    "asof": "7:45 AM CT (premarket)",
+    "asof": "7:55 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 728.17,
-        "chg_pct": -0.46,
-        "ref": 731.55,
+        "price": 727.6,
+        "chg_pct": -0.54,
+        "ref": 731.54,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 668.77,
-        "chg_pct": -1.36,
+        "price": 668.1,
+        "chg_pct": -1.46,
         "ref": 678.0,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 134.18,
-        "chg_pct": -5.16,
+        "price": 133.99,
+        "chg_pct": -5.29,
         "ref": 141.48,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 344.0,
-        "chg_pct": 0.61,
+        "price": 343.63,
+        "chg_pct": 0.5,
         "ref": 341.91,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 460.56,
-        "chg_pct": 0.38,
+        "price": 460.11,
+        "chg_pct": 0.28,
         "ref": 458.82,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 268.7,
-        "chg_pct": -0.29,
+        "price": 268.26,
+        "chg_pct": -0.46,
         "ref": 269.49,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 725.55,
-        "chg_pct": 0.45,
+        "price": 723.26,
+        "chg_pct": 0.13,
         "ref": 722.3,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "GOOGL",
-        "price": 288.43,
-        "chg_pct": -0.58,
+        "price": 287.82,
+        "chg_pct": -0.79,
         "ref": 290.11,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 384.9,
-        "chg_pct": -3.75,
-        "ref": 399.91,
+        "price": 383.7,
+        "chg_pct": -4.07,
+        "ref": 399.99,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 388.85,
-        "chg_pct": -0.65,
+        "price": 388.04,
+        "chg_pct": -0.86,
         "ref": 391.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 442.79,
-        "chg_pct": -4.97,
+        "price": 442.0,
+        "chg_pct": -5.14,
         "ref": 465.93,
         "ref_name": "prior close",
         "state": "below"
@@ -1211,31 +1211,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 733.45,
-          "dist": 5.28
+          "dist": 5.85
         },
         {
           "key": "PDC",
           "name": "Prior close",
-          "px": 731.55,
-          "dist": 3.38
+          "px": 731.54,
+          "dist": 3.94
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 730.27,
-          "dist": 2.1
+          "dist": 2.67
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 728.35,
-          "dist": 0.18
+          "dist": 0.75
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 726.76,
-          "dist": -1.41
+          "dist": -0.84
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 681.6,
-          "dist": 12.83
+          "dist": 13.5
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 678.0,
-          "dist": 9.23
+          "dist": 9.9
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 672.93,
-          "dist": 4.16
+          "dist": 4.83
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 672.3,
-          "dist": 3.53
+          "dist": 4.2
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 666.68,
-          "dist": -2.09
+          "dist": -1.42
         }
       ]
     },
@@ -1277,15 +1277,15 @@
   "desk_notes": {
     "date": "2026-12-22",
     "phase": "premarket",
-    "asof": "7:45 AM CT",
+    "asof": "7:55 AM CT",
     "notes": [
       {
-        "t": "7:45 AM CT",
+        "t": "7:55 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 728.17 (-0.46%), QQQ 668.77 (-1.36%) vs yesterday's close. Range so far: SPY 726.76-730.27, QQQ 666.68-672.30. Leaders: 3 of 9 green; up most AAPL +0.61%, META +0.45%; down most NVDA -5.16%, SMH -4.97%."
+        "text": "Premarket: SPY 727.60 (-0.54%), QQQ 668.10 (-1.46%) vs yesterday's close. Range so far: SPY 726.76-730.27, QQQ 666.68-672.30. Leaders: 3 of 9 green; up most AAPL +0.50%, MSFT +0.28%; down most NVDA -5.29%, SMH -5.14%."
       }
     ]
   },
