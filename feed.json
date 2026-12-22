@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:09:54Z",
+  "generated_at": "2026-12-22T23:24:57Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48629,
-      "chg_pct": 8.11,
+      "last": 48393,
+      "chg_pct": 7.5,
       "history": [
-        45271,
         45310,
         45466,
         45389,
@@ -89,16 +88,16 @@
         48714,
         48360,
         48588,
-        48629
+        48629,
+        48393
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1563.29,
-      "chg_pct": 5.63,
+      "last": 1558.84,
+      "chg_pct": 5.1,
       "history": [
-        1467.37,
         1469.41,
         1472.85,
         1470.96,
@@ -137,16 +136,16 @@
         1565.87,
         1552.69,
         1558.79,
-        1563.29
+        1563.29,
+        1558.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.57,
-      "chg_pct": 6.42,
+      "last": 61.13,
+      "chg_pct": 5.44,
       "history": [
-        57.26,
         57.32,
         57.5,
         57.49,
@@ -185,7 +184,8 @@
         61.62,
         61.23,
         61.5,
-        61.57
+        61.57,
+        61.13
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,9 +1009,23 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "ts": "2026-12-22T23:24:32Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
+      "summary": "CNBC\u2019s Jim Cramer identified five stock market \u201cno-fly zones\u201d: athleisure, gambling, discount retailers, data center builders and packaged food.",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "ts": "2026-12-22T23:12:44Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are in stored in cold wallets.",
+      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T23:02:28Z"
     },
@@ -1035,20 +1049,6 @@
       "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
       "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
       "ts": "2026-12-22T21:22:48Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-      "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "ts": "2026-12-22T21:20:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-      "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "ts": "2026-12-22T21:19:22Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48635,
+    "last": 48418,
     "high_24h": 49271,
     "low_24h": 44668,
-    "chg_pct": 8.09
+    "chg_pct": 7.57
   },
   "macro": {
     "10Y": 5.01,
     "DXY": 106.13,
-    "WTI": 84.52,
+    "WTI": 84.29,
     "VIX": 17.35,
-    "asof": "2026-12-22T22:54:52Z"
+    "asof": "2026-12-22T23:24:57Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T23:09:54Z",
+  "board_asof": "2026-12-22T23:24:57Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
