@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:06:30Z",
+  "generated_at": "2026-12-22T01:21:33Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 44837,
-      "chg_pct": -2.12,
+      "last": 44899,
+      "chg_pct": -2.16,
       "history": [
-        44995,
         44983,
         44927,
         44869,
@@ -89,16 +88,16 @@
         44928,
         45048,
         45045,
-        44837
+        44837,
+        44899
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1478.66,
-      "chg_pct": -2.34,
+      "last": 1480.17,
+      "chg_pct": -2.37,
       "history": [
-        1479.44,
         1480.69,
         1481.19,
         1480.08,
@@ -137,16 +136,16 @@
         1481.65,
         1487.34,
         1486.48,
-        1478.66
+        1478.66,
+        1480.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.62,
-      "chg_pct": -1.61,
+      "last": 57.59,
+      "chg_pct": -1.93,
       "history": [
-        57.28,
         57.27,
         57.31,
         57.22,
@@ -185,7 +184,8 @@
         57.95,
         58.11,
         57.94,
-        57.62
+        57.62,
+        57.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.54,
+        731.55,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "ts": "2026-12-22T01:14:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nike ends lifetime deal with Kevin Durant",
       "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
@@ -1042,13 +1049,6 @@
       "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
       "ts": "2026-12-21T23:37:11Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
-      "summary": "CNBC\u2019s Jim Cramer said Wall Street\u2019s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
-      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-      "ts": "2026-12-21T23:25:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 44822,
+    "last": 44896,
     "high_24h": 46181,
     "low_24h": 44547,
-    "chg_pct": -2.12
+    "chg_pct": -2.16
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.16,
-    "WTI": 81.74,
+    "DXY": 106.2,
+    "WTI": 81.76,
     "VIX": 17.0,
-    "asof": "2026-12-22T01:06:30Z"
+    "asof": "2026-12-22T01:21:33Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T01:06:30Z",
+  "board_asof": "2026-12-22T01:21:33Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
