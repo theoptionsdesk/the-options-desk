@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:07:45Z",
+  "generated_at": "2026-12-22T11:22:49Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45558,
-      "chg_pct": 0.97,
+      "last": 45523,
+      "chg_pct": 0.72,
       "history": [
-        45081,
         45504,
         45455,
         45455,
@@ -89,16 +88,16 @@
         45485,
         45601,
         45593,
-        45558
+        45558,
+        45523
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1476.91,
-      "chg_pct": -0.8,
+      "last": 1476.76,
+      "chg_pct": -0.94,
       "history": [
-        1487.74,
         1502.4,
         1502.71,
         1502.71,
@@ -137,16 +136,16 @@
         1471.93,
         1477.99,
         1476.35,
-        1476.91
+        1476.91,
+        1476.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.82,
-      "chg_pct": -0.02,
+      "last": 57.75,
+      "chg_pct": -0.2,
       "history": [
-        57.49,
         58.02,
         57.99,
         57.99,
@@ -185,7 +184,8 @@
         57.57,
         57.84,
         57.72,
-        57.82
+        57.82,
+        57.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "ts": "2026-12-22T11:09:38Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Eclipse announces wind-down 2 years after mainnet launch",
       "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network\u2019s March 31 shutdown.",
@@ -1021,13 +1028,6 @@
       "summary": "Bitcoin declined after the US passed a bill limiting China\u2019s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
       "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T10:14:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "ts": "2026-12-22T09:50:54Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45558,
+    "last": 45523,
     "high_24h": 45853,
     "low_24h": 44547,
-    "chg_pct": 0.97
+    "chg_pct": 0.72
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.15,
-    "WTI": 82.73,
-    "VIX": 17.7,
-    "asof": "2026-12-22T11:07:45Z"
+    "DXY": 106.17,
+    "WTI": 82.43,
+    "VIX": 17.63,
+    "asof": "2026-12-22T11:22:49Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T11:07:45Z",
+  "board_asof": "2026-12-22T11:22:49Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
