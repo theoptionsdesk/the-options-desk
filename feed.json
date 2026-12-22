@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:06:49Z",
+  "generated_at": "2026-12-22T03:21:45Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45482,
-      "chg_pct": -0.63,
+      "last": 45566,
+      "chg_pct": -0.43,
       "history": [
-        44716,
         44809,
         44776,
         44772,
@@ -89,16 +88,16 @@
         45504,
         45455,
         45455,
-        45482
+        45482,
+        45566
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1505.06,
-      "chg_pct": -0.01,
+      "last": 1506.35,
+      "chg_pct": -0.2,
       "history": [
-        1472.93,
         1478.63,
         1475.91,
         1476.32,
@@ -137,16 +136,16 @@
         1502.4,
         1502.71,
         1502.71,
-        1505.06
+        1505.06,
+        1506.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.95,
-      "chg_pct": -1.68,
+      "last": 57.92,
+      "chg_pct": -2.04,
       "history": [
-        57.19,
         57.33,
         57.13,
         57.13,
@@ -185,7 +184,8 @@
         58.02,
         57.99,
         57.99,
-        57.95
+        57.95,
+        57.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         731.19,
         731.25,
         731.31,
-        731.54,
+        731.55,
         731.48
       ],
       "status": "watching",
@@ -388,7 +388,7 @@
       "history": [
         18.35,
         18.36,
-        18.34,
+        18.33,
         18.32,
         18.27,
         18.23,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "ts": "2026-12-22T03:10:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
       "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
@@ -1028,13 +1035,6 @@
       "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
       "ts": "2026-12-22T02:48:32Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-      "ts": "2026-12-22T02:43:08Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45482,
+    "last": 45566,
     "high_24h": 46053,
     "low_24h": 44547,
-    "chg_pct": -0.63
+    "chg_pct": -0.38
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.3,
-    "WTI": 81.61,
+    "DXY": 106.28,
+    "WTI": 81.5,
     "VIX": 17.0,
-    "asof": "2026-12-22T03:06:49Z"
+    "asof": "2026-12-22T03:21:45Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T03:06:49Z",
+  "board_asof": "2026-12-22T03:21:45Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
