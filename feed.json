@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:51:47Z",
+  "generated_at": "2026-12-22T04:06:51Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 45768,
-      "chg_pct": 0.44,
+      "last": 45738,
+      "chg_pct": 0.39,
       "history": [
-        44792,
         44795,
         44694,
         44766,
@@ -89,16 +88,16 @@
         45566,
         45582,
         45608,
-        45768
+        45768,
+        45738
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1505.19,
-      "chg_pct": 0.06,
+      "last": 1503.98,
+      "chg_pct": -0.02,
       "history": [
-        1477.34,
         1476.98,
         1474.29,
         1476.02,
@@ -137,16 +136,16 @@
         1506.35,
         1504.47,
         1505.16,
-        1505.19
+        1505.19,
+        1503.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.97,
-      "chg_pct": -1.71,
+      "last": 58.01,
+      "chg_pct": -1.59,
       "history": [
-        57.2,
         57.12,
         57.08,
         57.12,
@@ -185,7 +184,8 @@
         57.92,
         57.93,
         57.91,
-        57.97
+        57.97,
+        58.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "ts": "2026-12-22T04:04:18Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "summary": "A Delaware judge rejected Galaxy\u2019s argument that BitGo\u2019s financial statements failed to comply with SEC accounting guidance.",
@@ -1028,13 +1035,6 @@
       "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
       "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
       "ts": "2026-12-22T02:53:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "ts": "2026-12-22T02:52:26Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 45733,
+    "last": 45738,
     "high_24h": 46053,
     "low_24h": 44547,
-    "chg_pct": 0.46
+    "chg_pct": 0.42
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.28,
-    "WTI": 81.31,
+    "DXY": 106.26,
+    "WTI": 81.23,
     "VIX": 17.0,
-    "asof": "2026-12-22T03:51:47Z"
+    "asof": "2026-12-22T04:06:51Z"
   },
   "pulse": null,
   "today_label": "Mon 12/21",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-22T03:51:47Z",
+  "board_asof": "2026-12-22T04:06:51Z",
   "desk_tracker": {
     "date": "2026-12-21",
     "phase": "session",
