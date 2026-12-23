@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:14:07Z",
+  "generated_at": "2026-12-23T21:29:04Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46856,
-      "chg_pct": -1.1,
+      "last": 46872,
+      "chg_pct": -1.73,
       "history": [
-        46560,
         46567,
         46168,
         46294,
@@ -89,16 +88,16 @@
         47239,
         47060,
         47106,
-        46856
+        46856,
+        46872
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1512.68,
-      "chg_pct": -1.13,
+      "last": 1513.25,
+      "chg_pct": -1.32,
       "history": [
-        1494.36,
         1497.12,
         1486.1,
         1490.73,
@@ -137,16 +136,16 @@
         1521.77,
         1518.96,
         1521.83,
-        1512.68
+        1512.68,
+        1513.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.83,
-      "chg_pct": -2.14,
+      "last": 58.67,
+      "chg_pct": -3.01,
       "history": [
-        58.45,
         58.38,
         58.02,
         58.22,
@@ -185,13 +184,14 @@
         59.45,
         59.24,
         59.27,
-        58.83
+        58.83,
+        58.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 734.46,
+      "last": 734.44,
       "chg_pct": 0.79,
       "history": [
         731.77,
@@ -226,14 +226,14 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
         733.69,
         734.33,
         734.46,
-        734.46
+        734.44
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -287,10 +287,9 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 500.21,
-      "chg_pct": 0.62,
+      "last": 500.17,
+      "chg_pct": 0.61,
       "history": [
-        498.73,
         498.74,
         498.61,
         498.41,
@@ -329,7 +328,8 @@
         499.59,
         500.06,
         500.27,
-        500.21
+        500.21,
+        500.17
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -376,17 +376,16 @@
         266.46,
         266.49,
         266.65,
-        266.79,
+        266.78,
         266.82
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 17.99,
-      "chg_pct": -2.07,
+      "last": 17.97,
+      "chg_pct": -2.18,
       "history": [
-        18.1,
         18.11,
         18.11,
         18.11,
@@ -425,7 +424,8 @@
         18.04,
         17.99,
         17.96,
-        17.99
+        17.99,
+        17.97
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,27 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "ts": "2026-12-23T21:27:38Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-23T21:19:00Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "ts": "2026-12-23T21:17:19Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
       "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
       "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
@@ -1021,20 +1042,6 @@
       "summary": "Bitcoin\u2019s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
       "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
       "ts": "2026-12-23T21:02:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "ts": "2026-12-23T20:36:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-      "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
-      "ts": "2026-12-23T20:23:56Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
       "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T17:40:18Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act\u2019s January implementation.",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T17:14:51Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46861,
+    "last": 46875,
     "high_24h": 49271,
     "low_24h": 46148,
-    "chg_pct": -1.1
+    "chg_pct": -1.73
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.34,
-    "WTI": 81.38,
-    "VIX": 15.76,
-    "asof": "2026-12-23T21:14:07Z"
+    "WTI": 81.27,
+    "VIX": 15.69,
+    "asof": "2026-12-23T21:29:04Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T21:14:07Z",
+  "board_asof": "2026-12-23T21:29:04Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
