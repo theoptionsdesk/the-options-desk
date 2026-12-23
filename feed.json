@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:59:09Z",
+  "generated_at": "2026-12-23T22:14:09Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46896,
-      "chg_pct": -2.17,
+      "last": 47152,
+      "chg_pct": -2.54,
       "history": [
-        46272,
         46446,
         46629,
         46649,
@@ -89,16 +88,16 @@
         46872,
         46875,
         46924,
-        46896
+        46896,
+        47152
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1515.66,
-      "chg_pct": -2.08,
+      "last": 1534.85,
+      "chg_pct": -1.68,
       "history": [
-        1487.98,
         1494.23,
         1499.28,
         1498.71,
@@ -137,16 +136,16 @@
         1513.25,
         1515.26,
         1516.8,
-        1515.66
+        1515.66,
+        1534.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.74,
-      "chg_pct": -3.92,
+      "last": 59.19,
+      "chg_pct": -4.01,
       "history": [
-        58.03,
         58.33,
         58.45,
         58.52,
@@ -185,7 +184,8 @@
         58.67,
         58.67,
         58.73,
-        58.74
+        58.74,
+        59.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,31 +1010,31 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "ts": "2026-12-23T21:55:01Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "ts": "2026-12-23T21:47:50Z"
+      "ts": "2026-12-23T22:12:49Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "ts": "2026-12-23T22:07:54Z"
     },
     {
       "tag": "MARKETS",
       "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
       "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "ts": "2026-12-23T21:43:19Z"
+      "ts": "2026-12-23T22:04:35Z"
     },
     {
       "tag": "MARKETS",
-      "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
-      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "ts": "2026-12-23T21:37:12Z"
+      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "ts": "2026-12-23T21:55:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46895,
-    "high_24h": 49271,
+    "last": 47187,
+    "high_24h": 48723,
     "low_24h": 46148,
-    "chg_pct": -2.17
+    "chg_pct": -2.72
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.34,
-    "WTI": 81.26,
+    "WTI": 81.18,
     "VIX": 15.68,
-    "asof": "2026-12-23T21:59:09Z"
+    "asof": "2026-12-23T22:14:09Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T21:59:09Z",
+  "board_asof": "2026-12-23T22:14:09Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
