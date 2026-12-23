@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:26:52Z",
+  "generated_at": "2026-12-23T09:41:52Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47239,
-      "chg_pct": 3.54,
+      "last": 47152,
+      "chg_pct": 4.07,
       "history": [
-        47650,
         47382,
         47430,
         47348,
@@ -89,16 +88,16 @@
         47193,
         47252,
         47337,
-        47239
+        47239,
+        47152
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1519.84,
-      "chg_pct": 2.92,
+      "last": 1517.93,
+      "chg_pct": 3.75,
       "history": [
-        1536.9,
         1526.11,
         1527.46,
         1523.19,
@@ -137,16 +136,16 @@
         1517.79,
         1519.57,
         1522.09,
-        1519.84
+        1519.84,
+        1517.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.95,
-      "chg_pct": 2.2,
+      "last": 58.89,
+      "chg_pct": 2.8,
       "history": [
-        60.01,
         59.51,
         59.36,
         59.11,
@@ -185,7 +184,8 @@
         58.98,
         59.0,
         59.11,
-        58.95
+        58.95,
+        58.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -210,7 +210,7 @@
         728.22,
         728.2,
         727.99,
-        727.85,
+        727.83,
         727.57,
         727.33,
         727.39,
@@ -230,7 +230,7 @@
         727.87,
         727.87,
         728.03,
-        727.94,
+        727.9,
         728.1,
         728.68,
         728.7
@@ -472,7 +472,7 @@
         342.1,
         341.93,
         341.3,
-        341.55,
+        341.6,
         341.54
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         272.27,
         272.39,
         272.73,
-        272.85,
+        272.81,
         272.83
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         289.61,
         289.27,
         289.55,
-        289.89,
+        289.9,
         289.92
       ],
       "status": "watching",
@@ -725,7 +725,7 @@
         389.45,
         389.4,
         389.05,
-        389.77,
+        389.75,
         389.24,
         390.02,
         390.08,
@@ -807,7 +807,7 @@
         59.61,
         60.15,
         60.01,
-        60.99,
+        60.98,
         61.51,
         61.51
       ],
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
+      "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+      "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "ts": "2026-12-23T09:36:08Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "China takes another swing at Bitcoin mining, this time targets rig production",
       "summary": "China\u2019s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
@@ -1042,13 +1049,6 @@
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "ts": "2026-12-23T05:07:39Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
-      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "ts": "2026-12-23T04:45:19Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47239,
+    "last": 47152,
     "high_24h": 49271,
     "low_24h": 44939,
-    "chg_pct": 3.54
+    "chg_pct": 4.07
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.19,
-    "WTI": 82.16,
+    "DXY": 106.26,
+    "WTI": 81.94,
     "VIX": 17.24,
-    "asof": "2026-12-23T09:26:52Z"
+    "asof": "2026-12-23T09:41:52Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T09:26:52Z",
+  "board_asof": "2026-12-23T09:41:52Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
