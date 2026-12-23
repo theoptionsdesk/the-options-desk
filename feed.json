@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:55:46Z",
+  "generated_at": "2026-12-23T05:10:50Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47228,
-      "chg_pct": 3.53,
+      "last": 47154,
+      "chg_pct": 3.54,
       "history": [
-        45416,
         46117,
         46285,
         46572,
@@ -89,16 +88,16 @@
         47039,
         47026,
         47293,
-        47228
+        47228,
+        47154
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1524.56,
-      "chg_pct": 2.11,
+      "last": 1521.98,
+      "chg_pct": 2.18,
       "history": [
-        1478.0,
         1492.94,
         1498.0,
         1510.78,
@@ -137,16 +136,16 @@
         1517.25,
         1518.51,
         1526.27,
-        1524.56
+        1524.56,
+        1521.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.7,
-      "chg_pct": 1.34,
+      "last": 58.52,
+      "chg_pct": 1.36,
       "history": [
-        57.89,
         58.61,
         58.86,
         59.26,
@@ -185,7 +184,8 @@
         58.45,
         58.44,
         58.72,
-        58.7
+        58.7,
+        58.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "ts": "2026-12-23T05:07:39Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say",
       "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
       "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
@@ -1042,13 +1049,6 @@
       "summary": "CNBC\u2019s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
       "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
       "ts": "2026-12-22T23:56:51Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Cramer's lightning round: Buy IBM",
-      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-      "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-      "ts": "2026-12-22T23:55:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47210,
+    "last": 47153,
     "high_24h": 49271,
     "low_24h": 44668,
-    "chg_pct": 3.49
+    "chg_pct": 3.55
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.29,
-    "WTI": 83.84,
+    "DXY": 106.3,
+    "WTI": 83.79,
     "VIX": 17.35,
-    "asof": "2026-12-23T04:55:46Z"
+    "asof": "2026-12-23T05:10:50Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T04:55:46Z",
+  "board_asof": "2026-12-23T05:10:50Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
