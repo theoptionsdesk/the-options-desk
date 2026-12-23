@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:11:54Z",
+  "generated_at": "2026-12-23T07:26:38Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47302,
-      "chg_pct": 5.64,
+      "last": 47392,
+      "chg_pct": 5.67,
       "history": [
-        48869,
         48714,
         48360,
         48588,
@@ -89,16 +88,16 @@
         47076,
         47082,
         47155,
-        47302
+        47302,
+        47392
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1524.03,
-      "chg_pct": 5.18,
+      "last": 1526.27,
+      "chg_pct": 5.15,
       "history": [
-        1568.89,
         1565.87,
         1552.69,
         1558.79,
@@ -137,16 +136,16 @@
         1518.75,
         1518.62,
         1520.62,
-        1524.03
+        1524.03,
+        1526.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.63,
-      "chg_pct": 3.6,
+      "last": 58.88,
+      "chg_pct": 3.57,
       "history": [
-        61.88,
         61.62,
         61.23,
         61.5,
@@ -185,7 +184,8 @@
         58.44,
         58.42,
         58.49,
-        58.63
+        58.63,
+        58.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -210,7 +210,7 @@
         728.22,
         728.2,
         727.99,
-        727.83,
+        727.85,
         727.57,
         727.33,
         727.39,
@@ -230,7 +230,7 @@
         727.87,
         727.87,
         728.03,
-        727.9,
+        727.94,
         728.1,
         728.68,
         728.7
@@ -472,7 +472,7 @@
         342.1,
         341.93,
         341.3,
-        341.6,
+        341.55,
         341.54
       ],
       "status": "watching",
@@ -616,7 +616,7 @@
         272.27,
         272.39,
         272.73,
-        272.81,
+        272.85,
         272.83
       ],
       "status": "watching",
@@ -712,7 +712,7 @@
         289.61,
         289.27,
         289.55,
-        289.9,
+        289.89,
         289.92
       ],
       "status": "watching",
@@ -725,7 +725,7 @@
         389.45,
         389.4,
         389.05,
-        389.75,
+        389.77,
         389.24,
         390.02,
         390.08,
@@ -807,7 +807,7 @@
         59.61,
         60.15,
         60.01,
-        60.98,
+        60.99,
         61.51,
         61.51
       ],
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+      "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+      "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+      "ts": "2026-12-23T07:17:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
       "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
       "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
@@ -1042,13 +1049,6 @@
       "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
       "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T04:07:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "ts": "2026-12-23T03:11:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47302,
+    "last": 47401,
     "high_24h": 49271,
     "low_24h": 44814,
-    "chg_pct": 5.6
+    "chg_pct": 5.74
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.29,
-    "WTI": 83.42,
+    "DXY": 106.27,
+    "WTI": 83.18,
     "VIX": 17.35,
-    "asof": "2026-12-23T07:11:54Z"
+    "asof": "2026-12-23T07:26:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T07:11:54Z",
+  "board_asof": "2026-12-23T07:26:38Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
