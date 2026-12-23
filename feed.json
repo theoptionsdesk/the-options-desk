@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:30:11Z",
+  "generated_at": "2026-12-23T23:44:36Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47035,
-      "chg_pct": -2.52,
+      "last": 46995,
+      "chg_pct": -1.96,
       "history": [
-        46861,
         46833,
         46709,
         46836,
@@ -89,16 +88,16 @@
         46962,
         47016,
         47035,
-        47035
+        47035,
+        46995
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1522.13,
-      "chg_pct": -1.95,
+      "last": 1521.44,
+      "chg_pct": -1.56,
       "history": [
-        1506.47,
         1505.14,
         1501.85,
         1504.67,
@@ -137,16 +136,16 @@
         1516.61,
         1520.52,
         1522.13,
-        1522.13
+        1522.13,
+        1521.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 59.05,
-      "chg_pct": -2.88,
+      "chg_pct": -2.32,
       "history": [
-        58.72,
         58.71,
         58.59,
         58.66,
@@ -184,6 +183,7 @@
         58.94,
         58.77,
         58.92,
+        59.05,
         59.05,
         59.05
       ],
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47035,
+    "last": 46995,
     "high_24h": 48064,
     "low_24h": 46148,
-    "chg_pct": -2.52
+    "chg_pct": -1.96
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.35,
-    "WTI": 81.19,
+    "WTI": 81.23,
     "VIX": 15.68,
-    "asof": "2026-12-23T23:14:17Z"
+    "asof": "2026-12-23T23:44:36Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T23:30:11Z",
+  "board_asof": "2026-12-23T23:44:36Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
