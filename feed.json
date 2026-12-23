@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:29:09Z",
+  "generated_at": "2026-12-23T22:44:25Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47110,
-      "chg_pct": -4.17,
+      "last": 47060,
+      "chg_pct": -2.67,
       "history": [
-        46629,
         46649,
         46738,
         46783,
@@ -89,16 +88,16 @@
         46924,
         46896,
         47152,
-        47110
+        47110,
+        47060
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1525.67,
-      "chg_pct": -3.25,
+      "last": 1520.74,
+      "chg_pct": -1.99,
       "history": [
-        1499.28,
         1498.71,
         1500.04,
         1499.91,
@@ -137,16 +136,16 @@
         1516.8,
         1515.66,
         1534.85,
-        1525.67
+        1525.67,
+        1520.74
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.18,
-      "chg_pct": -4.67,
+      "last": 58.94,
+      "chg_pct": -3.77,
       "history": [
-        58.45,
         58.52,
         58.59,
         58.63,
@@ -185,7 +184,8 @@
         58.73,
         58.74,
         59.19,
-        59.18
+        59.18,
+        58.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.09,
+        733.1,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.89,
+        265.9,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.2,
+        730.23,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "ts": "2026-12-23T22:31:49Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
       "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
       "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
@@ -1021,13 +1028,6 @@
       "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
       "ts": "2026-12-23T22:12:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "ts": "2026-12-23T22:04:35Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47116,
+    "last": 47041,
     "high_24h": 48723,
     "low_24h": 46148,
-    "chg_pct": -4.07
+    "chg_pct": -2.7
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T22:29:09Z",
+  "board_asof": "2026-12-23T22:44:25Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
