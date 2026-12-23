@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:42:23Z",
+  "generated_at": "2026-12-23T12:57:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47276,
-      "chg_pct": 4.33,
+      "last": 47247,
+      "chg_pct": 4.53,
       "history": [
-        46986,
         47026,
         47039,
         47026,
@@ -89,16 +88,16 @@
         47206,
         47206,
         47325,
-        47276
+        47276,
+        47247
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1521.41,
-      "chg_pct": 3.79,
+      "last": 1520.79,
+      "chg_pct": 3.86,
       "history": [
-        1516.0,
         1517.52,
         1517.25,
         1518.51,
@@ -137,16 +136,16 @@
         1519.88,
         1519.88,
         1523.4,
-        1521.41
+        1521.41,
+        1520.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.25,
-      "chg_pct": 3.35,
+      "last": 59.1,
+      "chg_pct": 3.33,
       "history": [
-        58.36,
         58.44,
         58.45,
         58.44,
@@ -185,7 +184,8 @@
         59.01,
         59.01,
         59.19,
-        59.25
+        59.25,
+        59.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-23T12:54:54Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
       "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-23T11:00:00Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T10:44:56Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Treasury yields are little changed ahead of PCE inflation data",
       "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47283,
+    "last": 47241,
     "high_24h": 49271,
     "low_24h": 44939,
-    "chg_pct": 4.36
+    "chg_pct": 4.54
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.35,
-    "WTI": 82.1,
-    "VIX": 17.21,
-    "asof": "2026-12-23T12:42:23Z"
+    "DXY": 106.32,
+    "WTI": 82.03,
+    "VIX": 17.18,
+    "asof": "2026-12-23T12:57:24Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T12:42:23Z",
+  "board_asof": "2026-12-23T12:57:24Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
