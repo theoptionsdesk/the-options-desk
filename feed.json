@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:56:53Z",
+  "generated_at": "2026-12-23T07:11:54Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47155,
-      "chg_pct": 5.43,
+      "last": 47302,
+      "chg_pct": 5.64,
       "history": [
-        48293,
         48869,
         48714,
         48360,
@@ -89,16 +88,16 @@
         47193,
         47076,
         47082,
-        47155
+        47155,
+        47302
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1520.62,
-      "chg_pct": 4.59,
+      "last": 1524.03,
+      "chg_pct": 5.18,
       "history": [
-        1559.82,
         1568.89,
         1565.87,
         1552.69,
@@ -137,16 +136,16 @@
         1523.47,
         1518.75,
         1518.62,
-        1520.62
+        1520.62,
+        1524.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.49,
-      "chg_pct": 3.15,
+      "last": 58.63,
+      "chg_pct": 3.6,
       "history": [
-        61.46,
         61.88,
         61.62,
         61.23,
@@ -185,7 +184,8 @@
         58.49,
         58.44,
         58.42,
-        58.49
+        58.49,
+        58.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1060,7 +1060,7 @@
     {
       "tag": "CRYPTO",
       "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+      "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-22T23:02:28Z"
     }
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47153,
+    "last": 47302,
     "high_24h": 49271,
-    "low_24h": 44703,
-    "chg_pct": 5.28
+    "low_24h": 44814,
+    "chg_pct": 5.6
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.32,
-    "WTI": 83.56,
+    "DXY": 106.29,
+    "WTI": 83.42,
     "VIX": 17.35,
-    "asof": "2026-12-23T06:56:53Z"
+    "asof": "2026-12-23T07:11:54Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T06:56:53Z",
+  "board_asof": "2026-12-23T07:11:54Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
