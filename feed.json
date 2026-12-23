@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:56:43Z",
+  "generated_at": "2026-12-23T09:11:47Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47252,
-      "chg_pct": 3.75,
+      "last": 47337,
+      "chg_pct": 3.88,
       "history": [
-        47999,
         47842,
         47650,
         47382,
@@ -89,16 +88,16 @@
         47332,
         47269,
         47193,
-        47252
+        47252,
+        47337
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1519.57,
-      "chg_pct": 3.1,
+      "last": 1522.09,
+      "chg_pct": 3.22,
       "history": [
-        1547.27,
         1540.32,
         1536.9,
         1526.11,
@@ -137,16 +136,16 @@
         1524.95,
         1521.39,
         1517.79,
-        1519.57
+        1519.57,
+        1522.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.0,
-      "chg_pct": 2.59,
+      "last": 59.11,
+      "chg_pct": 2.71,
       "history": [
-        60.38,
         60.29,
         60.01,
         59.51,
@@ -185,7 +184,8 @@
         59.14,
         59.18,
         58.98,
-        59.0
+        59.0,
+        59.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "summary": "China\u2019s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-23T09:00:17Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
       "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
@@ -1056,13 +1063,6 @@
       "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
       "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T00:55:18Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-22T23:02:28Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47252,
+    "last": 47341,
     "high_24h": 49271,
     "low_24h": 44939,
-    "chg_pct": 3.83
+    "chg_pct": 3.94
   },
   "macro": {
     "10Y": 5.01,
-    "DXY": 106.31,
-    "WTI": 82.62,
-    "VIX": 17.34,
-    "asof": "2026-12-23T08:56:43Z"
+    "DXY": 106.22,
+    "WTI": 82.31,
+    "VIX": 17.2,
+    "asof": "2026-12-23T09:11:47Z"
   },
   "pulse": null,
   "today_label": "Tue 12/22",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-23T08:56:43Z",
+  "board_asof": "2026-12-23T09:11:47Z",
   "desk_tracker": {
     "date": "2026-12-22",
     "phase": "session",
