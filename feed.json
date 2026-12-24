@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:29:45Z",
+  "generated_at": "2026-12-24T01:44:43Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47078,
-      "chg_pct": -0.46,
+      "last": 47071,
+      "chg_pct": -0.26,
       "history": [
-        47030,
         47057,
         46889,
         46816,
@@ -89,16 +88,16 @@
         47077,
         46918,
         47109,
-        47078
+        47078,
+        47071
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1527.07,
-      "chg_pct": 0.32,
+      "last": 1528.36,
+      "chg_pct": 0.56,
       "history": [
-        1514.16,
         1514.66,
         1512.69,
         1511.91,
@@ -137,16 +136,16 @@
         1530.01,
         1523.39,
         1527.57,
-        1527.07
+        1527.07,
+        1528.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.06,
-      "chg_pct": -0.1,
+      "last": 59.02,
+      "chg_pct": 0.17,
       "history": [
-        59.06,
         59.08,
         59.04,
         59.04,
@@ -185,7 +184,8 @@
         59.08,
         58.86,
         58.99,
-        59.06
+        59.06,
+        59.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T01:28:26Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
@@ -1056,13 +1063,6 @@
       "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
       "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T19:00:13Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
-      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits.",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T18:08:28Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47096,
+    "last": 47071,
     "high_24h": 47422,
     "low_24h": 46148,
-    "chg_pct": -0.44
+    "chg_pct": -0.21
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.33,
-    "WTI": 81.3,
+    "WTI": 81.38,
     "VIX": 15.68,
-    "asof": "2026-12-24T01:29:45Z"
+    "asof": "2026-12-24T01:44:43Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T01:29:45Z",
+  "board_asof": "2026-12-24T01:44:43Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
