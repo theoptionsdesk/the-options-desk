@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:30:17Z",
+  "generated_at": "2026-12-24T04:45:00Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47166,
-      "chg_pct": 0.09,
+      "last": 47160,
+      "chg_pct": -0.22,
       "history": [
-        47059,
         47119,
         47050,
         47113,
@@ -89,16 +88,16 @@
         47001,
         47133,
         47119,
-        47166
+        47166,
+        47160
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1530.68,
-      "chg_pct": 0.56,
+      "last": 1531.14,
+      "chg_pct": 0.36,
       "history": [
-        1513.06,
         1515.87,
         1515.09,
         1515.11,
@@ -137,16 +136,16 @@
         1525.67,
         1528.62,
         1527.25,
-        1530.68
+        1530.68,
+        1531.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.08,
-      "chg_pct": 0.89,
+      "last": 59.09,
+      "chg_pct": 0.72,
       "history": [
-        59.35,
         59.35,
         59.25,
         59.24,
@@ -185,7 +184,8 @@
         58.9,
         59.05,
         59.0,
-        59.08
+        59.08,
+        59.09
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T04:27:05Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
       "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
       "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
       "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "ts": "2026-12-23T22:19:53Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T21:19:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47164,
+    "last": 47159,
     "high_24h": 47422,
     "low_24h": 46148,
-    "chg_pct": 0.06
+    "chg_pct": -0.21
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.22,
-    "WTI": 80.94,
+    "WTI": 80.85,
     "VIX": 15.68,
-    "asof": "2026-12-24T04:30:17Z"
+    "asof": "2026-12-24T04:45:00Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T04:30:17Z",
+  "board_asof": "2026-12-24T04:45:00Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
