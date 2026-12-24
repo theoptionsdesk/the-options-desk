@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:35:12Z",
+  "generated_at": "2026-12-24T20:35:32Z",
   "session": {
     "day_label": "THU",
     "market_state": "OPEN",
@@ -50,7 +50,6 @@
       "last": 48331,
       "chg_pct": 2.49,
       "history": [
-        48462,
         48258,
         48386,
         48816,
@@ -89,6 +88,7 @@
         48304,
         48209,
         48356,
+        48331,
         48331
       ],
       "status": "tracked",
@@ -98,7 +98,6 @@
       "last": 1537.02,
       "chg_pct": 1.29,
       "history": [
-        1568.4,
         1562.62,
         1562.61,
         1571.71,
@@ -137,6 +136,7 @@
         1530.7,
         1528.6,
         1536.82,
+        1537.02,
         1537.02
       ],
       "status": "tracked",
@@ -146,7 +146,6 @@
       "last": 59.91,
       "chg_pct": 1.03,
       "history": [
-        60.53,
         60.36,
         60.39,
         60.87,
@@ -185,6 +184,7 @@
         59.72,
         59.66,
         59.9,
+        59.91,
         59.91
       ],
       "status": "tracked",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T20:35:10Z",
+  "board_asof": "2026-12-24T20:35:29Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
@@ -1126,8 +1126,8 @@
       },
       {
         "sym": "QQQ",
-        "price": 679.52,
-        "chg_pct": 0.34,
+        "price": 679.4,
+        "chg_pct": 0.32,
         "ref": 682.24,
         "ref_name": "VWAP",
         "state": "below"
@@ -1174,7 +1174,7 @@
       },
       {
         "sym": "GOOGL",
-        "price": 291.81,
+        "price": 291.83,
         "chg_pct": 0.85,
         "ref": 292.54,
         "ref_name": "VWAP",
@@ -1243,31 +1243,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.59,
-          "dist": 1.07
+          "dist": 1.19
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 677.94,
-          "dist": -1.58
+          "dist": -1.46
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 677.74,
-          "dist": -1.78
+          "dist": -1.66
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 677.23,
-          "dist": -2.29
+          "dist": -2.17
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 666.4,
-          "dist": -13.12
+          "dist": -13.0
         }
       ]
     },
