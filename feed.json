@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T05:15:21Z",
+  "generated_at": "2026-12-24T09:17:51Z",
   "session": {
-    "day_label": "WED",
+    "day_label": "THU",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-24T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47190,
-      "chg_pct": 0.14,
+      "last": 48088,
+      "chg_pct": 1.64,
       "history": [
-        47179,
         47239,
         47060,
         47106,
@@ -89,16 +88,16 @@
         47160,
         47186,
         47186,
-        47190
+        47190,
+        48088
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1531.83,
-      "chg_pct": 0.72,
+      "last": 1568.21,
+      "chg_pct": 3.04,
       "history": [
-        1517.73,
         1521.77,
         1518.96,
         1521.83,
@@ -137,16 +136,16 @@
         1531.14,
         1531.49,
         1531.49,
-        1531.83
+        1531.83,
+        1568.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.15,
-      "chg_pct": 1.24,
+      "last": 60.32,
+      "chg_pct": 2.14,
       "history": [
-        59.28,
         59.45,
         59.24,
         59.27,
@@ -185,7 +184,8 @@
         59.09,
         59.08,
         59.08,
-        59.15
+        59.15,
+        60.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,41 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T09:08:08Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "summary": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "ts": "2026-12-24T06:41:17Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "ts": "2026-12-24T06:07:43Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
+      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "ts": "2026-12-24T06:00:02Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T06:00:00Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
       "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1023,46 +1058,11 @@
       "ts": "2026-12-24T02:53:07Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T01:28:26Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
       "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
       "ts": "2026-12-24T00:40:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "ts": "2026-12-24T00:27:47Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "5 unsettling ways AI could change privacy forever",
-      "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
-      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T00:20:48Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
-      "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "ts": "2026-12-23T23:58:09Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "ts": "2026-12-23T22:19:53Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47194,
-    "high_24h": 47422,
+    "last": 48088,
+    "high_24h": 48210,
     "low_24h": 46148,
-    "chg_pct": 0.18
+    "chg_pct": 1.62
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.25,
-    "WTI": 80.79,
-    "VIX": 15.68,
-    "asof": "2026-12-24T05:15:21Z"
+    "DXY": 106.33,
+    "WTI": 80.91,
+    "VIX": 15.61,
+    "asof": "2026-12-24T09:17:51Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T05:15:21Z",
+  "board_asof": "2026-12-24T09:17:51Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
