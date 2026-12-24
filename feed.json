@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:29:56Z",
+  "generated_at": "2026-12-24T00:44:37Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47097,
+      "last": 47077,
       "chg_pct": -1.05,
       "history": [
-        46836,
         46832,
         46895,
         46922,
@@ -89,16 +88,16 @@
         47035,
         46995,
         46951,
-        47097
+        47097,
+        47077
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1531.36,
-      "chg_pct": -0.19,
+      "last": 1530.01,
+      "chg_pct": -0.14,
       "history": [
-        1504.67,
         1504.79,
         1507.41,
         1509.88,
@@ -137,16 +136,16 @@
         1522.13,
         1521.44,
         1524.78,
-        1531.36
+        1531.36,
+        1530.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.21,
-      "chg_pct": -1.19,
+      "last": 59.08,
+      "chg_pct": -0.91,
       "history": [
-        58.66,
         58.69,
         58.75,
         58.86,
@@ -185,7 +184,8 @@
         59.05,
         59.05,
         59.06,
-        59.21
+        59.21,
+        59.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "ts": "2026-12-24T00:40:47Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
       "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
@@ -1035,13 +1042,6 @@
       "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
       "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "ts": "2026-12-23T22:19:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "ts": "2026-12-23T22:12:49Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47097,
+    "last": 47074,
     "high_24h": 47510,
     "low_24h": 46148,
-    "chg_pct": -1.05
+    "chg_pct": -0.82
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.35,
-    "WTI": 81.25,
+    "WTI": 81.19,
     "VIX": 15.68,
-    "asof": "2026-12-24T00:29:56Z"
+    "asof": "2026-12-24T00:44:37Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T00:29:56Z",
+  "board_asof": "2026-12-24T00:44:37Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
