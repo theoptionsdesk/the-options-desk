@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:54:37Z",
+  "generated_at": "2026-12-24T17:04:44Z",
   "session": {
     "day_label": "THU",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49840,
-      "chg_pct": 6.44,
+      "last": 49630,
+      "chg_pct": 6.19,
       "history": [
-        48173,
         48181,
         48199,
         48177,
@@ -89,16 +88,16 @@
         49761,
         49785,
         49795,
-        49840
+        49840,
+        49630
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1583.35,
-      "chg_pct": 5.19,
+      "last": 1577.73,
+      "chg_pct": 5.0,
       "history": [
-        1570.43,
         1567.35,
         1571.57,
         1567.26,
@@ -137,16 +136,16 @@
         1581.5,
         1581.24,
         1581.22,
-        1583.35
+        1583.35,
+        1577.73
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.66,
-      "chg_pct": 5.05,
+      "last": 61.39,
+      "chg_pct": 4.73,
       "history": [
-        60.45,
         60.35,
         60.4,
         60.42,
@@ -185,14 +184,15 @@
         61.57,
         61.53,
         61.53,
-        61.66
+        61.66,
+        61.39
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 739.58,
-      "chg_pct": 0.7,
+      "last": 740.28,
+      "chg_pct": 0.8,
       "history": [
         737.38,
         738.27,
@@ -219,18 +219,20 @@
         740.27,
         740.25,
         740.23,
-        739.5,
+        739.51,
         739.34,
         739.38,
-        739.59,
-        739.58
+        739.74,
+        739.84,
+        740.28,
+        740.29
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "QQQ": {
-      "last": 682.22,
-      "chg_pct": 0.73,
+      "last": 682.77,
+      "chg_pct": 0.81,
       "history": [
         680.7,
         681.14,
@@ -260,15 +262,17 @@
         682.07,
         681.91,
         681.91,
-        682.17,
-        682.22
+        682.35,
+        682.22,
+        682.74,
+        682.78
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 504.04,
-      "chg_pct": 0.77,
+      "last": 504.6,
+      "chg_pct": 0.89,
       "history": [
         502.02,
         503.05,
@@ -298,15 +302,17 @@
         504.1,
         503.85,
         503.9,
-        504.04,
-        504.04
+        504.13,
+        504.34,
+        504.59,
+        504.6
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 268.36,
-      "chg_pct": 0.6,
+      "last": 268.6,
+      "chg_pct": 0.69,
       "history": [
         267.21,
         268.07,
@@ -334,17 +340,19 @@
         268.73,
         268.67,
         268.51,
-        268.39,
+        268.38,
         268.35,
         268.34,
-        268.36
+        268.48,
+        268.62,
+        268.6
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 17.61,
-      "chg_pct": -2.0,
+      "last": 17.57,
+      "chg_pct": -2.25,
       "history": [
         17.62,
         17.57,
@@ -374,15 +382,17 @@
         17.64,
         17.62,
         17.61,
-        17.58,
-        17.61
+        17.61,
+        17.61,
+        17.57,
+        17.57
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "AAPL": {
-      "last": 344.75,
-      "chg_pct": 0.68,
+      "last": 344.79,
+      "chg_pct": 0.69,
       "history": [
         342.92,
         343.16,
@@ -412,15 +422,17 @@
         344.9,
         344.78,
         344.66,
-        344.67,
-        344.75
+        344.77,
+        344.64,
+        344.82,
+        344.79
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSFT": {
-      "last": 464.36,
-      "chg_pct": 0.9,
+      "last": 464.6,
+      "chg_pct": 0.95,
       "history": [
         464.44,
         464.12,
@@ -450,15 +462,17 @@
         464.29,
         464.05,
         464.39,
-        464.36,
-        464.36
+        464.45,
+        464.28,
+        464.47,
+        464.6
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "NVDA": {
-      "last": 142.5,
-      "chg_pct": 1.2,
+      "last": 142.71,
+      "chg_pct": 1.35,
       "history": [
         141.9,
         141.41,
@@ -488,15 +502,17 @@
         142.44,
         142.27,
         142.3,
-        142.48,
-        142.5
+        142.53,
+        142.46,
+        142.74,
+        142.71
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "AMZN": {
-      "last": 273.82,
-      "chg_pct": 0.21,
+      "last": 273.92,
+      "chg_pct": 0.25,
       "history": [
         274.89,
         274.33,
@@ -526,15 +542,17 @@
         273.77,
         273.63,
         273.61,
-        273.89,
-        273.83
+        273.93,
+        273.84,
+        273.9,
+        273.92
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "META": {
-      "last": 737.67,
-      "chg_pct": 1.02,
+      "last": 737.49,
+      "chg_pct": 1.0,
       "history": [
         736.74,
         738.68,
@@ -564,15 +582,17 @@
         737.55,
         736.92,
         736.9,
-        737.48,
-        737.67
+        737.87,
+        737.32,
+        737.54,
+        737.49
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "GOOGL": {
-      "last": 292.74,
-      "chg_pct": 1.15,
+      "last": 292.92,
+      "chg_pct": 1.21,
       "history": [
         291.68,
         292.08,
@@ -602,15 +622,17 @@
         292.32,
         292.04,
         292.39,
-        292.83,
-        292.74
+        293.05,
+        292.72,
+        292.92,
+        292.92
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "TSLA": {
-      "last": 394.66,
-      "chg_pct": 0.16,
+      "last": 394.83,
+      "chg_pct": 0.21,
       "history": [
         395.85,
         395.13,
@@ -640,15 +662,17 @@
         394.5,
         394.44,
         394.38,
-        394.67,
-        394.66
+        394.64,
+        394.4,
+        394.72,
+        394.83
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "MSTR": {
-      "last": 66.0,
-      "chg_pct": 7.47,
+      "last": 65.9,
+      "chg_pct": 7.31,
       "history": [
         63.23,
         63.44,
@@ -678,15 +702,17 @@
         66.28,
         66.2,
         65.96,
-        66.02,
-        66.0
+        65.96,
+        66.16,
+        65.81,
+        65.9
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "COIN": {
-      "last": 102.05,
-      "chg_pct": 3.89,
+      "last": 102.01,
+      "chg_pct": 3.85,
       "history": [
         99.58,
         100.38,
@@ -717,14 +743,16 @@
         102.05,
         102.15,
         102.04,
-        102.05
+        102.14,
+        101.9,
+        102.01
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "IBIT": {
-      "last": 28.19,
-      "chg_pct": 5.71,
+      "last": 28.08,
+      "chg_pct": 5.29,
       "history": [
         27.27,
         27.35,
@@ -754,15 +782,17 @@
         28.2,
         28.15,
         28.2,
-        28.2,
-        28.19
+        28.18,
+        28.17,
+        28.08,
+        28.08
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "IREN": {
-      "last": 13.64,
-      "chg_pct": 7.87,
+      "last": 13.71,
+      "chg_pct": 8.38,
       "history": [
         12.69,
         12.84,
@@ -792,15 +822,17 @@
         13.73,
         13.69,
         13.66,
-        13.68,
-        13.65
+        13.64,
+        13.7,
+        13.72,
+        13.71
       ],
       "status": "ruled out",
       "why": "Not in play."
     },
     "XLE": {
-      "last": 61.99,
-      "chg_pct": 0.73,
+      "last": 62.02,
+      "chg_pct": 0.78,
       "history": [
         61.88,
         61.96,
@@ -830,8 +862,10 @@
         62.03,
         62.03,
         62.0,
-        61.99,
-        61.99
+        61.98,
+        62.03,
+        62.03,
+        62.02
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -922,17 +956,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49840,
-    "high_24h": 49807,
-    "low_24h": 46696,
-    "chg_pct": 6.18
+    "last": 49630,
+    "high_24h": 49866,
+    "low_24h": 46807,
+    "chg_pct": 6.23
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.09,
-    "WTI": 80.83,
-    "VIX": 14.99,
-    "asof": "2026-12-24T16:54:35Z"
+    "DXY": 106.08,
+    "WTI": 80.81,
+    "VIX": 14.98,
+    "asof": "2026-12-24T17:04:38Z"
   },
   "pulse": null,
   "today_label": "Thu 12/24",
@@ -940,87 +974,87 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T16:54:35Z",
+  "board_asof": "2026-12-24T17:04:38Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
-    "asof": "10:50 AM CT (5-minute bars)",
+    "asof": "11:00 AM CT (5-minute bars)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 739.38,
-        "chg_pct": 0.67,
-        "ref": 739.03,
+        "price": 739.84,
+        "chg_pct": 0.73,
+        "ref": 739.07,
+        "ref_name": "VWAP",
+        "state": "above"
+      },
+      {
+        "sym": "QQQ",
+        "price": 682.22,
+        "chg_pct": 0.74,
+        "ref": 682.5,
         "ref_name": "VWAP",
         "state": "at"
       },
       {
-        "sym": "QQQ",
-        "price": 681.91,
-        "chg_pct": 0.69,
-        "ref": 682.51,
-        "ref_name": "VWAP",
-        "state": "below"
-      },
-      {
         "sym": "NVDA",
-        "price": 142.31,
-        "chg_pct": 1.13,
+        "price": 142.47,
+        "chg_pct": 1.24,
         "ref": 142.44,
         "ref_name": "VWAP",
-        "state": "below"
+        "state": "at"
       },
       {
         "sym": "AAPL",
-        "price": 344.66,
-        "chg_pct": 0.68,
+        "price": 344.64,
+        "chg_pct": 0.67,
         "ref": 344.38,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 464.39,
-        "chg_pct": 0.93,
-        "ref": 463.99,
+        "price": 464.28,
+        "chg_pct": 0.91,
+        "ref": 464.01,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 273.61,
-        "chg_pct": 0.15,
-        "ref": 274.3,
+        "price": 273.84,
+        "chg_pct": 0.23,
+        "ref": 274.29,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 736.89,
-        "chg_pct": 0.92,
-        "ref": 738.5,
+        "price": 737.32,
+        "chg_pct": 0.97,
+        "ref": 738.47,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 292.39,
-        "chg_pct": 1.05,
-        "ref": 292.17,
+        "price": 292.72,
+        "chg_pct": 1.16,
+        "ref": 292.27,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 399.25,
-        "chg_pct": -0.03,
-        "ref": 399.11,
+        "price": 398.85,
+        "chg_pct": -0.13,
+        "ref": 399.1,
         "ref_name": "VWAP",
-        "state": "at"
+        "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 394.38,
+        "price": 394.4,
         "chg_pct": 0.11,
         "ref": 394.89,
         "ref_name": "VWAP",
@@ -1028,9 +1062,9 @@
       },
       {
         "sym": "SMH",
-        "price": 452.04,
-        "chg_pct": 0.05,
-        "ref": 452.48,
+        "price": 451.92,
+        "chg_pct": 0.02,
+        "ref": 452.45,
         "ref_name": "VWAP",
         "state": "below"
       }
@@ -1041,31 +1075,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 737.07,
-          "dist": -2.31
+          "dist": -2.77
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.77,
-          "dist": -3.61
+          "dist": -4.07
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 734.82,
-          "dist": -4.56
+          "dist": -5.02
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 734.46,
-          "dist": -4.92
+          "dist": -5.38
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 726.94,
-          "dist": -12.44
+          "dist": -12.9
         }
       ],
       "QQQ": [
@@ -1073,31 +1107,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.59,
-          "dist": -1.32
+          "dist": -1.63
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 677.94,
-          "dist": -3.97
+          "dist": -4.28
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 677.74,
-          "dist": -4.17
+          "dist": -4.48
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 677.23,
-          "dist": -4.68
+          "dist": -4.99
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 666.4,
-          "dist": -15.51
+          "dist": -15.82
         }
       ]
     },
@@ -1106,7 +1140,7 @@
   },
   "desk_notes": {
     "date": "2026-12-24",
-    "asof": "10:50 AM CT",
+    "asof": "11:00 AM CT",
     "notes": [
       {
         "t": "8:30 AM CT",
@@ -1179,6 +1213,14 @@
         "kind": "vwap",
         "tone": "bad",
         "text": "QQQ slipped below VWAP (682.51) and stayed there."
+      },
+      {
+        "t": "11:00 AM CT",
+        "iso": "2026-12-24T17:00:00Z",
+        "sym": "",
+        "kind": "breadth",
+        "tone": "bad",
+        "text": "Leaders: 3 of 9 above their VWAP. Strongest NVDA +1.24%, weakest AVGO -0.13% on the day."
       }
     ]
   },
