@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:35:34Z",
+  "generated_at": "2026-12-24T22:50:36Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49326,
-      "chg_pct": 4.7,
+      "last": 48860,
+      "chg_pct": 3.95,
       "history": [
-        49426,
         49591,
         49694,
         49761,
@@ -89,16 +88,16 @@
         48496,
         48540,
         49023,
-        49326
+        49326,
+        48860
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1562.77,
-      "chg_pct": 2.45,
+      "last": 1552.82,
+      "chg_pct": 2.25,
       "history": [
-        1577.13,
         1580.95,
         1583.34,
         1581.5,
@@ -137,16 +136,16 @@
         1546.8,
         1545.8,
         1561.62,
-        1562.77
+        1562.77,
+        1552.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.26,
-      "chg_pct": 3.67,
+      "last": 60.78,
+      "chg_pct": 3.32,
       "history": [
-        61.39,
         61.62,
         61.76,
         61.57,
@@ -185,7 +184,8 @@
         60.26,
         60.26,
         61.03,
-        61.26
+        61.26,
+        60.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Business is booming in the year-round Christmas town",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "ts": "2026-12-24T22:34:58Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
       "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "ts": "2026-12-24T22:32:31Z"
+      "ts": "2026-12-24T22:37:03Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "ts": "2026-12-24T22:35:24Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49371,
+    "last": 48842,
     "high_24h": 49866,
     "low_24h": 46901,
-    "chg_pct": 4.82
+    "chg_pct": 3.89
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T22:35:34Z",
+  "board_asof": "2026-12-24T22:50:36Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
