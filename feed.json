@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:20:31Z",
+  "generated_at": "2026-12-24T22:35:34Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49023,
-      "chg_pct": 3.91,
+      "last": 49326,
+      "chg_pct": 4.7,
       "history": [
-        49380,
         49426,
         49591,
         49694,
@@ -89,16 +88,16 @@
         48435,
         48496,
         48540,
-        49023
+        49023,
+        49326
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1561.62,
-      "chg_pct": 2.05,
+      "last": 1562.77,
+      "chg_pct": 2.45,
       "history": [
-        1576.75,
         1577.13,
         1580.95,
         1583.34,
@@ -137,16 +136,16 @@
         1545.25,
         1546.8,
         1545.8,
-        1561.62
+        1561.62,
+        1562.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.03,
-      "chg_pct": 3.04,
+      "last": 61.26,
+      "chg_pct": 3.67,
       "history": [
-        61.43,
         61.39,
         61.62,
         61.76,
@@ -185,7 +184,8 @@
         60.19,
         60.26,
         60.26,
-        61.03
+        61.03,
+        61.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "ts": "2026-12-24T22:34:58Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
       "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "ts": "2026-12-24T21:23:37Z"
+      "ts": "2026-12-24T22:32:31Z"
     },
     {
       "tag": "CRYPTO",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-24T16:26:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "summary": "CNBC\u2019s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "ts": "2026-12-24T16:11:59Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48994,
+    "last": 49371,
     "high_24h": 49866,
     "low_24h": 46901,
-    "chg_pct": 3.83
+    "chg_pct": 4.82
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T22:20:31Z",
+  "board_asof": "2026-12-24T22:35:34Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
