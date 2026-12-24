@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:48:45Z",
+  "generated_at": "2026-12-24T11:03:32Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48289,
-      "chg_pct": 2.27,
+      "last": 48133,
+      "chg_pct": 2.06,
       "history": [
-        46896,
         47152,
         47110,
         47060,
@@ -89,16 +88,16 @@
         48199,
         48177,
         48291,
-        48289
+        48289,
+        48133
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1569.38,
-      "chg_pct": 3.52,
+      "last": 1563.44,
+      "chg_pct": 3.22,
       "history": [
-        1515.66,
         1534.85,
         1525.67,
         1520.74,
@@ -137,16 +136,16 @@
         1571.57,
         1567.26,
         1569.34,
-        1569.38
+        1569.38,
+        1563.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.34,
-      "chg_pct": 2.42,
+      "last": 60.29,
+      "chg_pct": 2.47,
       "history": [
-        58.74,
         59.19,
         59.18,
         58.94,
@@ -185,7 +184,8 @@
         60.4,
         60.42,
         60.45,
-        60.34
+        60.34,
+        60.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T10:56:22Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
       "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
       "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-24T04:27:05Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
-      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T02:53:07Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48294,
+    "last": 48132,
     "high_24h": 48270,
     "low_24h": 46148,
-    "chg_pct": 2.3
+    "chg_pct": 2.02
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.26,
-    "WTI": 81.09,
+    "DXY": 106.28,
+    "WTI": 81.11,
     "VIX": 15.58,
-    "asof": "2026-12-24T10:48:45Z"
+    "asof": "2026-12-24T11:03:32Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T10:48:45Z",
+  "board_asof": "2026-12-24T11:03:32Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
