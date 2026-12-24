@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:05:10Z",
+  "generated_at": "2026-12-24T20:15:22Z",
   "session": {
     "day_label": "THU",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48304,
-      "chg_pct": 2.52,
+      "last": 48209,
+      "chg_pct": 2.47,
       "history": [
-        48577,
         48513,
         48504,
         48462,
@@ -89,16 +88,16 @@
         48441,
         48332,
         48347,
-        48304
+        48304,
+        48209
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1530.7,
-      "chg_pct": 0.96,
+      "last": 1528.6,
+      "chg_pct": 0.89,
       "history": [
-        1565.2,
         1565.15,
         1564.86,
         1568.4,
@@ -137,16 +136,16 @@
         1535.78,
         1534.07,
         1533.28,
-        1530.7
+        1530.7,
+        1528.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.72,
-      "chg_pct": 0.63,
+      "last": 59.66,
+      "chg_pct": 0.6,
       "history": [
-        60.4,
         60.46,
         60.55,
         60.53,
@@ -185,7 +184,8 @@
         59.79,
         59.76,
         59.79,
-        59.72
+        59.72,
+        59.66
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48262,
+    "last": 48220,
     "high_24h": 49866,
     "low_24h": 46836,
-    "chg_pct": 2.43
+    "chg_pct": 2.54
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,39 +1110,39 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T20:05:06Z",
+  "board_asof": "2026-12-24T20:15:18Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
-    "asof": "2:05 PM CT (5-minute bars)",
+    "asof": "2:15 PM CT (5-minute bars)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 739.94,
-        "chg_pct": 0.75,
+        "price": 739.83,
+        "chg_pct": 0.73,
         "ref": 739.24,
         "ref_name": "VWAP",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 679.64,
-        "chg_pct": 0.36,
+        "price": 679.55,
+        "chg_pct": 0.34,
         "ref": 682.27,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 140.52,
-        "chg_pct": -0.14,
+        "price": 140.3,
+        "chg_pct": -0.3,
         "ref": 142.3,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 345.86,
+        "price": 345.85,
         "chg_pct": 1.03,
         "ref": 344.84,
         "ref_name": "VWAP",
@@ -1150,56 +1150,56 @@
       },
       {
         "sym": "MSFT",
-        "price": 464.6,
-        "chg_pct": 0.98,
+        "price": 464.69,
+        "chg_pct": 1.0,
         "ref": 464.74,
         "ref_name": "VWAP",
         "state": "at"
       },
       {
         "sym": "AMZN",
-        "price": 273.92,
-        "chg_pct": 0.26,
+        "price": 274.0,
+        "chg_pct": 0.29,
         "ref": 274.13,
         "ref_name": "VWAP",
-        "state": "below"
+        "state": "at"
       },
       {
         "sym": "META",
-        "price": 735.5,
-        "chg_pct": 0.72,
+        "price": 735.75,
+        "chg_pct": 0.76,
         "ref": 737.93,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 291.73,
-        "chg_pct": 0.82,
+        "price": 291.77,
+        "chg_pct": 0.83,
         "ref": 292.54,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 396.81,
-        "chg_pct": -0.64,
+        "price": 396.21,
+        "chg_pct": -0.79,
         "ref": 399.06,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 392.06,
-        "chg_pct": -0.48,
+        "price": 392.0,
+        "chg_pct": -0.5,
         "ref": 394.78,
         "ref_name": "VWAP",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 446.49,
-        "chg_pct": -1.18,
+        "price": 445.98,
+        "chg_pct": -1.29,
         "ref": 451.0,
         "ref_name": "VWAP",
         "state": "below"
@@ -1211,31 +1211,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 737.07,
-          "dist": -2.87
+          "dist": -2.76
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.77,
-          "dist": -4.17
+          "dist": -4.06
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 734.82,
-          "dist": -5.12
+          "dist": -5.01
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 734.46,
-          "dist": -5.48
+          "dist": -5.37
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 726.94,
-          "dist": -13.0
+          "dist": -12.89
         }
       ],
       "QQQ": [
@@ -1243,31 +1243,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.59,
-          "dist": 0.95
+          "dist": 1.04
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 677.94,
-          "dist": -1.7
+          "dist": -1.61
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 677.74,
-          "dist": -1.9
+          "dist": -1.81
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 677.23,
-          "dist": -2.41
+          "dist": -2.32
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 666.4,
-          "dist": -13.24
+          "dist": -13.15
         }
       ]
     },
@@ -1276,7 +1276,7 @@
   },
   "desk_notes": {
     "date": "2026-12-24",
-    "asof": "2:05 PM CT",
+    "asof": "2:15 PM CT",
     "notes": [
       {
         "t": "8:30 AM CT",
@@ -1404,7 +1404,7 @@
         "sym": "",
         "kind": "breadth",
         "tone": "bad",
-        "text": "Leaders: 1 of 9 above their VWAP. Strongest AAPL +1.05%, weakest SMH -1.18% on the day."
+        "text": "Leaders: 1 of 9 above their VWAP. Strongest AAPL +1.05%, weakest SMH -1.16% on the day."
       }
     ]
   },
