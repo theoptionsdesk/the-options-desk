@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:59:53Z",
+  "generated_at": "2026-12-24T03:15:15Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47120,
-      "chg_pct": -0.34,
+      "last": 47095,
+      "chg_pct": -0.23,
       "history": [
-        46929,
         46863,
         46961,
         46952,
@@ -89,16 +88,16 @@
         47127,
         47152,
         47120,
-        47120
+        47120,
+        47095
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1532.44,
-      "chg_pct": 0.48,
+      "last": 1530.41,
+      "chg_pct": 0.61,
       "history": [
-        1510.63,
         1510.44,
         1514.5,
         1512.25,
@@ -137,16 +136,16 @@
         1530.59,
         1530.91,
         1529.5,
-        1532.44
+        1532.44,
+        1530.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.06,
-      "chg_pct": 0.4,
+      "last": 58.98,
+      "chg_pct": 0.54,
       "history": [
-        59.54,
         59.48,
         59.49,
         59.27,
@@ -185,7 +184,8 @@
         59.09,
         59.09,
         59.07,
-        59.06
+        59.06,
+        58.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T02:53:07Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
       "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T21:19:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T19:00:13Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47121,
+    "last": 47096,
     "high_24h": 47422,
     "low_24h": 46148,
-    "chg_pct": -0.34
+    "chg_pct": -0.23
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.23,
-    "WTI": 81.11,
+    "DXY": 106.22,
+    "WTI": 81.01,
     "VIX": 15.68,
-    "asof": "2026-12-24T02:59:53Z"
+    "asof": "2026-12-24T03:15:15Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T02:59:53Z",
+  "board_asof": "2026-12-24T03:15:15Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
