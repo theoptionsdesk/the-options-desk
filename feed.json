@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:04:11Z",
+  "generated_at": "2026-12-24T13:13:50Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48645,
-      "chg_pct": 3.02,
+      "last": 48538,
+      "chg_pct": 2.81,
       "history": [
-        46951,
         47097,
         47077,
         46918,
@@ -89,16 +88,16 @@
         48227,
         48339,
         48404,
-        48645
+        48645,
+        48538
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1572.9,
-      "chg_pct": 3.37,
+      "last": 1567.3,
+      "chg_pct": 3.12,
       "history": [
-        1524.78,
         1531.36,
         1530.01,
         1523.39,
@@ -137,16 +136,16 @@
         1561.03,
         1563.79,
         1564.49,
-        1572.9
+        1572.9,
+        1567.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.77,
-      "chg_pct": 2.87,
+      "last": 60.49,
+      "chg_pct": 2.55,
       "history": [
-        59.06,
         59.21,
         59.08,
         58.86,
@@ -185,7 +184,8 @@
         60.53,
         60.52,
         60.46,
-        60.77
+        60.77,
+        60.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1016,6 +1016,13 @@
       "ts": "2026-12-24T13:03:24Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "Business is booming in the year-round Christmas town",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "ts": "2026-12-24T13:00:02Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
       "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
@@ -1049,13 +1056,6 @@
       "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
       "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
       "ts": "2026-12-24T06:07:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "ts": "2026-12-24T06:00:02Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48485,
-    "high_24h": 48397,
+    "last": 48537,
+    "high_24h": 48636,
     "low_24h": 46148,
-    "chg_pct": 3.01
+    "chg_pct": 2.81
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.22,
-    "WTI": 80.79,
-    "VIX": 15.62,
-    "asof": "2026-12-24T13:04:11Z"
+    "DXY": 106.21,
+    "WTI": 80.65,
+    "VIX": 15.59,
+    "asof": "2026-12-24T13:13:50Z"
   },
   "pulse": null,
   "today_label": "Thu 12/24",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T13:04:11Z",
+  "board_asof": "2026-12-24T13:13:50Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
