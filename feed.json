@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:00:24Z",
+  "generated_at": "2026-12-24T00:14:36Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46995,
-      "chg_pct": -1.96,
+      "last": 46951,
+      "chg_pct": -1.84,
       "history": [
-        46833,
         46709,
         46836,
         46832,
@@ -89,16 +88,16 @@
         47016,
         47035,
         47035,
-        46995
+        46995,
+        46951
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1521.44,
-      "chg_pct": -1.56,
+      "last": 1524.78,
+      "chg_pct": -0.97,
       "history": [
-        1505.14,
         1501.85,
         1504.67,
         1504.79,
@@ -137,16 +136,16 @@
         1520.52,
         1522.13,
         1522.13,
-        1521.44
+        1521.44,
+        1524.78
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.05,
-      "chg_pct": -2.32,
+      "last": 59.06,
+      "chg_pct": -2.18,
       "history": [
-        58.71,
         58.59,
         58.66,
         58.69,
@@ -185,7 +184,8 @@
         58.92,
         59.05,
         59.05,
-        59.05
+        59.05,
+        59.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.1,
+        733.09,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.9,
+        265.89,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.23,
+        730.2,
         730.22
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
+      "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "ts": "2026-12-23T23:58:09Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
       "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
@@ -1028,13 +1035,6 @@
       "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
       "ts": "2026-12-23T22:12:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "ts": "2026-12-23T21:55:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46995,
-    "high_24h": 48064,
+    "last": 46949,
+    "high_24h": 47510,
     "low_24h": 46148,
-    "chg_pct": -1.96
+    "chg_pct": -1.8
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.35,
-    "WTI": 81.2,
+    "WTI": 81.27,
     "VIX": 15.68,
-    "asof": "2026-12-24T00:00:24Z"
+    "asof": "2026-12-24T00:14:36Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T00:00:24Z",
+  "board_asof": "2026-12-24T00:14:36Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
