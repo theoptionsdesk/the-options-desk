@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:33:56Z",
+  "generated_at": "2026-12-24T13:43:57Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48581,
-      "chg_pct": 3.27,
+      "last": 48578,
+      "chg_pct": 3.5,
       "history": [
-        46918,
         47109,
         47078,
         47071,
@@ -89,16 +88,16 @@
         48645,
         48538,
         48503,
-        48581
+        48581,
+        48578
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1567.89,
-      "chg_pct": 3.77,
+      "last": 1569.11,
+      "chg_pct": 4.06,
       "history": [
-        1523.39,
         1527.57,
         1527.07,
         1528.36,
@@ -137,16 +136,16 @@
         1572.9,
         1567.3,
         1567.78,
-        1567.89
+        1567.89,
+        1569.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.53,
-      "chg_pct": 3.26,
+      "last": 60.61,
+      "chg_pct": 3.47,
       "history": [
-        58.86,
         58.99,
         59.06,
         59.02,
@@ -185,7 +184,8 @@
         60.77,
         60.49,
         60.45,
-        60.53
+        60.53,
+        60.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "ts": "2026-12-24T13:43:10Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "ts": "2026-12-24T13:37:52Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1017,24 +1031,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "ts": "2026-12-24T13:16:17Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "From \u2018Home Alone\u2019 to \u2018The Santa Clause,\u2019 what Christmas movies reveal about an insurance gap",
       "summary": "Characters in popular Christmas movies endure several accidents and near misses \u2014 a seasonal reminder of the importance of disability coverage.",
       "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
       "ts": "2026-12-24T13:15:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "ts": "2026-12-24T13:03:24Z"
     },
     {
       "tag": "MARKETS",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48557,
+    "last": 48606,
     "high_24h": 48636,
     "low_24h": 46148,
-    "chg_pct": 3.55
+    "chg_pct": 3.54
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.2,
-    "WTI": 80.66,
-    "VIX": 15.56,
-    "asof": "2026-12-24T13:33:56Z"
+    "DXY": 106.16,
+    "WTI": 80.68,
+    "VIX": 15.49,
+    "asof": "2026-12-24T13:43:57Z"
   },
   "pulse": null,
   "today_label": "Thu 12/24",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T13:33:56Z",
+  "board_asof": "2026-12-24T13:43:57Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
