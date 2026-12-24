@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:18:57Z",
+  "generated_at": "2026-12-24T12:33:43Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48227,
-      "chg_pct": 1.96,
+      "last": 48339,
+      "chg_pct": 2.18,
       "history": [
-        47035,
         47035,
         46995,
         46951,
@@ -89,16 +88,16 @@
         48234,
         48231,
         48224,
-        48227
+        48227,
+        48339
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1561.03,
-      "chg_pct": 2.53,
+      "last": 1563.79,
+      "chg_pct": 2.65,
       "history": [
-        1522.13,
         1522.13,
         1521.44,
         1524.78,
@@ -137,16 +136,16 @@
         1561.84,
         1560.02,
         1561.08,
-        1561.03
+        1561.03,
+        1563.79
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.53,
-      "chg_pct": 2.37,
+      "last": 60.52,
+      "chg_pct": 2.08,
       "history": [
-        59.05,
         59.05,
         59.05,
         59.06,
@@ -185,7 +184,8 @@
         60.38,
         60.33,
         60.42,
-        60.53
+        60.53,
+        60.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T12:24:16Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
       "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-24T06:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T04:27:05Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48227,
+    "last": 48349,
     "high_24h": 48397,
     "low_24h": 46148,
-    "chg_pct": 1.91
+    "chg_pct": 2.18
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.26,
-    "WTI": 81.05,
-    "VIX": 15.63,
-    "asof": "2026-12-24T12:18:57Z"
+    "DXY": 106.2,
+    "WTI": 80.83,
+    "VIX": 15.57,
+    "asof": "2026-12-24T12:33:43Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T12:18:57Z",
+  "board_asof": "2026-12-24T12:33:43Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
