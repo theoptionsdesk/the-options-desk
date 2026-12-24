@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:13:58Z",
+  "generated_at": "2026-12-24T14:24:05Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48504,
-      "chg_pct": 3.41,
+      "last": 48462,
+      "chg_pct": 3.55,
       "history": [
-        47089,
         47185,
         47127,
         47152,
@@ -89,16 +88,16 @@
         48578,
         48577,
         48513,
-        48504
+        48504,
+        48462
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1564.86,
-      "chg_pct": 3.64,
+      "last": 1568.4,
+      "chg_pct": 4.09,
       "history": [
-        1530.26,
         1533.05,
         1530.59,
         1530.91,
@@ -137,16 +136,16 @@
         1569.11,
         1565.2,
         1565.15,
-        1564.86
+        1564.86,
+        1568.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.55,
+      "last": 60.53,
       "chg_pct": 3.17,
       "history": [
-        59.07,
         59.14,
         59.09,
         59.09,
@@ -185,7 +184,8 @@
         60.61,
         60.4,
         60.46,
-        60.55
+        60.55,
+        60.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.09,
+        733.1,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.89,
+        265.9,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.2,
+        730.23,
         730.22
       ],
       "status": "watching",
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "ts": "2026-12-24T14:18:35Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
       "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
       "ts": "2026-12-24T13:43:10Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "ts": "2026-12-24T13:37:52Z"
     },
     {
       "tag": "CRYPTO",
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48490,
+    "last": 48432,
     "high_24h": 48690,
     "low_24h": 46148,
-    "chg_pct": 3.41
+    "chg_pct": 3.55
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.14,
-    "WTI": 80.64,
-    "VIX": 15.44,
-    "asof": "2026-12-24T14:13:58Z"
+    "DXY": 106.12,
+    "WTI": 80.44,
+    "VIX": 15.42,
+    "asof": "2026-12-24T14:24:05Z"
   },
   "pulse": null,
   "today_label": "Thu 12/24",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T14:13:58Z",
+  "board_asof": "2026-12-24T14:24:05Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
