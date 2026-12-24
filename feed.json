@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:14:36Z",
+  "generated_at": "2026-12-24T00:29:56Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46951,
-      "chg_pct": -1.84,
+      "last": 47097,
+      "chg_pct": -1.05,
       "history": [
-        46709,
         46836,
         46832,
         46895,
@@ -89,16 +88,16 @@
         47035,
         47035,
         46995,
-        46951
+        46951,
+        47097
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1524.78,
-      "chg_pct": -0.97,
+      "last": 1531.36,
+      "chg_pct": -0.19,
       "history": [
-        1501.85,
         1504.67,
         1504.79,
         1507.41,
@@ -137,16 +136,16 @@
         1522.13,
         1522.13,
         1521.44,
-        1524.78
+        1524.78,
+        1531.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.06,
-      "chg_pct": -2.18,
+      "last": 59.21,
+      "chg_pct": -1.19,
       "history": [
-        58.59,
         58.66,
         58.69,
         58.75,
@@ -185,7 +184,8 @@
         59.05,
         59.05,
         59.05,
-        59.06
+        59.06,
+        59.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -226,7 +226,7 @@
         733.18,
         733.15,
         733.24,
-        733.09,
+        733.1,
         733.15,
         733.28,
         733.01,
@@ -344,7 +344,7 @@
         265.57,
         265.68,
         265.73,
-        265.89,
+        265.9,
         266.0,
         266.21,
         266.27,
@@ -664,7 +664,7 @@
         729.58,
         729.71,
         731.1,
-        730.2,
+        730.23,
         730.22
       ],
       "status": "watching",
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "ts": "2026-12-24T00:27:47Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T00:20:48Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Inside India newsletter: One of the world\u2019s biggest digital markets moves to curb social media, AI use by children",
       "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
       "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
       "ts": "2026-12-23T23:58:09Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "ts": "2026-12-23T23:02:13Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors\u2019 profits.",
       "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-23T18:08:28Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-23T17:40:18Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46949,
+    "last": 47097,
     "high_24h": 47510,
     "low_24h": 46148,
-    "chg_pct": -1.8
+    "chg_pct": -1.05
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.35,
-    "WTI": 81.27,
+    "WTI": 81.25,
     "VIX": 15.68,
-    "asof": "2026-12-24T00:14:36Z"
+    "asof": "2026-12-24T00:29:56Z"
   },
   "pulse": null,
   "today_label": "Wed 12/23",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T00:14:36Z",
+  "board_asof": "2026-12-24T00:29:56Z",
   "desk_tracker": {
     "date": "2026-12-23",
     "phase": "session",
