@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:23:50Z",
+  "generated_at": "2026-12-24T13:33:56Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48503,
-      "chg_pct": 2.81,
+      "last": 48581,
+      "chg_pct": 3.27,
       "history": [
-        47077,
         46918,
         47109,
         47078,
@@ -89,16 +88,16 @@
         48404,
         48645,
         48538,
-        48503
+        48503,
+        48581
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1567.78,
-      "chg_pct": 3.39,
+      "last": 1567.89,
+      "chg_pct": 3.77,
       "history": [
-        1530.01,
         1523.39,
         1527.57,
         1527.07,
@@ -137,16 +136,16 @@
         1564.49,
         1572.9,
         1567.3,
-        1567.78
+        1567.78,
+        1567.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.45,
-      "chg_pct": 2.55,
+      "last": 60.53,
+      "chg_pct": 3.26,
       "history": [
-        59.08,
         58.86,
         58.99,
         59.06,
@@ -185,7 +184,8 @@
         60.46,
         60.77,
         60.49,
-        60.45
+        60.45,
+        60.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-24T13:25:01Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
       "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
       "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-24T09:08:08Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T06:00:00Z"
     }
   ],
   "calendar": [
@@ -1092,17 +1092,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48514,
+    "last": 48557,
     "high_24h": 48636,
     "low_24h": 46148,
-    "chg_pct": 2.81
+    "chg_pct": 3.55
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.2,
-    "WTI": 80.72,
-    "VIX": 15.58,
-    "asof": "2026-12-24T13:23:50Z"
+    "WTI": 80.66,
+    "VIX": 15.56,
+    "asof": "2026-12-24T13:33:56Z"
   },
   "pulse": null,
   "today_label": "Thu 12/24",
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-24T13:23:50Z",
+  "board_asof": "2026-12-24T13:33:56Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
