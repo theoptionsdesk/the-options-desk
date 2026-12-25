@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:18:50Z",
+  "generated_at": "2026-12-25T19:28:49Z",
   "session": {
     "day_label": "FRI",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49410,
-      "chg_pct": 2.05,
+      "last": 49384,
+      "chg_pct": 1.98,
       "history": [
-        49615,
         49545,
         49430,
         49592,
@@ -89,16 +88,16 @@
         49454,
         49454,
         49424,
-        49410
+        49410,
+        49384
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.85,
-      "chg_pct": 2.34,
+      "last": 1574.58,
+      "chg_pct": 2.43,
       "history": [
-        1589.0,
         1585.62,
         1583.88,
         1585.76,
@@ -137,16 +136,16 @@
         1575.52,
         1575.52,
         1575.63,
-        1573.85
+        1573.85,
+        1574.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.93,
-      "chg_pct": 1.65,
+      "chg_pct": 1.72,
       "history": [
-        61.59,
         61.52,
         61.32,
         61.41,
@@ -185,6 +184,7 @@
         61.01,
         61.01,
         61.03,
+        60.93,
         60.93
       ],
       "status": "tracked",
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49410,
+    "last": 49384,
     "high_24h": 50633,
     "low_24h": 48182,
-    "chg_pct": 2.05
+    "chg_pct": 1.98
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T19:18:46Z",
+  "board_asof": "2026-12-25T19:28:45Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
