@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:37:58Z",
+  "generated_at": "2026-12-25T13:47:45Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49592,
-      "chg_pct": 2.23,
+      "last": 49619,
+      "chg_pct": 2.02,
       "history": [
-        49317,
         49331,
         49649,
         49724,
@@ -89,16 +88,16 @@
         49615,
         49545,
         49430,
-        49592
+        49592,
+        49619
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1585.76,
-      "chg_pct": 1.16,
+      "last": 1584.97,
+      "chg_pct": 1.04,
       "history": [
-        1563.29,
         1564.09,
         1570.88,
         1573.29,
@@ -137,16 +136,16 @@
         1589.0,
         1585.62,
         1583.88,
-        1585.76
+        1585.76,
+        1584.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.41,
-      "chg_pct": 1.37,
+      "last": 61.43,
+      "chg_pct": 1.51,
       "history": [
-        61.32,
         61.37,
         61.62,
         61.68,
@@ -185,7 +184,8 @@
         61.59,
         61.52,
         61.32,
-        61.41
+        61.41,
+        61.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T13:33:38Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
       "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1035,13 +1042,6 @@
       "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-25T08:44:07Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T06:00:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49637,
+    "last": 49619,
     "high_24h": 50633,
     "low_24h": 48160,
-    "chg_pct": 2.35
+    "chg_pct": 2.02
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T13:37:58Z",
+  "board_asof": "2026-12-25T13:47:45Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
