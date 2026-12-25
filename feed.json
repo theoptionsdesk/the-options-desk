@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:37:01Z",
+  "generated_at": "2026-12-25T08:52:04Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49800,
-      "chg_pct": 3.41,
+      "last": 49941,
+      "chg_pct": 4.14,
       "history": [
-        49085,
         49100,
         49076,
         49134,
@@ -89,16 +88,16 @@
         49629,
         49902,
         49631,
-        49800
+        49800,
+        49941
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1584.57,
-      "chg_pct": 1.1,
+      "last": 1589.32,
+      "chg_pct": 1.58,
       "history": [
-        1558.42,
         1559.89,
         1557.15,
         1558.24,
@@ -137,16 +136,16 @@
         1570.12,
         1579.32,
         1576.0,
-        1584.57
+        1584.57,
+        1589.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.86,
-      "chg_pct": 2.55,
+      "last": 61.95,
+      "chg_pct": 3.1,
       "history": [
-        60.95,
         61.14,
         61.02,
         61.15,
@@ -185,7 +184,8 @@
         61.49,
         61.85,
         61.6,
-        61.86
+        61.86,
+        61.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T08:44:07Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-24T18:00:00Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T17:31:54Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49821,
+    "last": 49943,
     "high_24h": 50103,
     "low_24h": 48015,
-    "chg_pct": 3.39
+    "chg_pct": 4.12
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T08:37:01Z",
+  "board_asof": "2026-12-25T08:52:04Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
