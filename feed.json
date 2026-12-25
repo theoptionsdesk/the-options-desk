@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:58:25Z",
+  "generated_at": "2026-12-25T18:08:24Z",
   "session": {
     "day_label": "FRI",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49321,
-      "chg_pct": -0.34,
+      "last": 49354,
+      "chg_pct": 0.3,
       "history": [
-        50271,
         50226,
         50230,
         50264,
@@ -89,16 +88,16 @@
         49458,
         49359,
         49368,
-        49321
+        49321,
+        49354
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1568.65,
-      "chg_pct": -0.06,
+      "last": 1570.19,
+      "chg_pct": 0.39,
       "history": [
-        1607.6,
         1607.4,
         1605.65,
         1606.2,
@@ -137,16 +136,16 @@
         1570.49,
         1568.94,
         1568.82,
-        1568.65
+        1568.65,
+        1570.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.78,
-      "chg_pct": -0.24,
+      "last": 60.83,
+      "chg_pct": 0.08,
       "history": [
-        62.3,
         62.3,
         62.32,
         62.31,
@@ -185,7 +184,8 @@
         60.82,
         60.85,
         60.79,
-        60.78
+        60.78,
+        60.83
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T18:00:00Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1035,13 +1042,6 @@
       "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
       "ts": "2026-12-25T12:00:01Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \u201cdeath cross\u201d in January could signal further weakness.",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T09:42:25Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49326,
+    "last": 49355,
     "high_24h": 50633,
     "low_24h": 48182,
-    "chg_pct": -0.34
+    "chg_pct": 0.28
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T17:58:22Z",
+  "board_asof": "2026-12-25T18:08:21Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
