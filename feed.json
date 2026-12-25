@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:50:54Z",
+  "generated_at": "2026-12-25T01:56:42Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49461,
-      "chg_pct": 5.04,
+      "last": 49494,
+      "chg_pct": 5.08,
       "history": [
-        49822,
         49671,
         49412,
         49189,
@@ -89,16 +88,16 @@
         49366,
         49402,
         49332,
-        49461
+        49461,
+        49494
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1565.86,
-      "chg_pct": 2.45,
+      "last": 1567.21,
+      "chg_pct": 2.46,
       "history": [
-        1582.11,
         1575.8,
         1568.52,
         1567.23,
@@ -137,16 +136,16 @@
         1560.7,
         1563.85,
         1562.56,
-        1565.86
+        1565.86,
+        1567.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 61.39,
-      "chg_pct": 3.96,
+      "chg_pct": 3.91,
       "history": [
-        61.43,
         61.17,
         60.95,
         60.94,
@@ -185,6 +184,7 @@
         61.33,
         61.42,
         61.2,
+        61.39,
         61.39
       ],
       "status": "tracked",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "6 of the biggest crypto security questions this year",
+      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders\u2019 minds heading into 2027.",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T01:49:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
       "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
       "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-24T16:26:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T13:25:01Z"
     }
   ],
   "calendar": [
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49463,
+    "last": 49520,
     "high_24h": 49866,
     "low_24h": 46961,
-    "chg_pct": 5.05
+    "chg_pct": 5.1
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T01:50:54Z",
+  "board_asof": "2026-12-25T01:56:42Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
