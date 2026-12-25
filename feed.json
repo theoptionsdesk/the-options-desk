@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:21:10Z",
+  "generated_at": "2026-12-25T02:36:32Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49461,
-      "chg_pct": 4.83,
+      "last": 49544,
+      "chg_pct": 5.02,
       "history": [
-        48880,
         48825,
         48612,
         48622,
@@ -89,16 +88,16 @@
         49494,
         49496,
         49496,
-        49461
+        49461,
+        49544
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1568.83,
+      "last": 1568.23,
       "chg_pct": 2.34,
       "history": [
-        1555.95,
         1555.25,
         1545.53,
         1543.22,
@@ -137,16 +136,16 @@
         1567.21,
         1567.57,
         1567.57,
-        1568.83
+        1568.83,
+        1568.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.56,
-      "chg_pct": 4.1,
+      "last": 61.55,
+      "chg_pct": 4.12,
       "history": [
-        60.64,
         60.53,
         60.24,
         60.03,
@@ -185,7 +184,8 @@
         61.39,
         61.46,
         61.46,
-        61.56
+        61.56,
+        61.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "ts": "2026-12-25T02:26:05Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "6 of the biggest crypto security questions this year",
       "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders\u2019 minds heading into 2027.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-24T16:44:04Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "ts": "2026-12-24T16:34:28Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49461,
+    "last": 49546,
     "high_24h": 49866,
     "low_24h": 46961,
-    "chg_pct": 4.87
+    "chg_pct": 5.03
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T02:21:10Z",
+  "board_asof": "2026-12-25T02:36:32Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
