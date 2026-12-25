@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T14:28:02Z",
+  "generated_at": "2026-12-25T14:38:06Z",
   "session": {
     "day_label": "FRI",
-    "market_state": "CLOSED",
-    "next_open": "TODAY 8:30 CT",
-    "next_open_iso": "2026-12-25T14:30:00Z",
+    "market_state": "OPEN",
+    "next_open": "MON 8:30 CT",
+    "next_open_iso": "2026-12-28T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
   },
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49612,
-      "chg_pct": 2.52,
+      "last": 49569,
+      "chg_pct": 2.57,
       "history": [
-        49748,
         49736,
         49769,
         49700,
@@ -89,16 +88,16 @@
         49762,
         49776,
         49792,
-        49612
+        49612,
+        49569
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1586.05,
-      "chg_pct": 1.31,
+      "last": 1582.18,
+      "chg_pct": 1.17,
       "history": [
-        1575.27,
         1573.09,
         1574.45,
         1572.39,
@@ -137,16 +136,16 @@
         1588.89,
         1588.42,
         1591.31,
-        1586.05
+        1586.05,
+        1582.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.51,
-      "chg_pct": 1.75,
+      "last": 61.45,
+      "chg_pct": 1.77,
       "history": [
-        61.81,
         61.68,
         61.8,
         61.67,
@@ -185,7 +184,8 @@
         61.63,
         61.68,
         61.72,
-        61.51
+        61.51,
+        61.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49603,
+    "last": 49569,
     "high_24h": 50633,
     "low_24h": 48182,
-    "chg_pct": 2.49
+    "chg_pct": 2.57
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T14:28:02Z",
+  "board_asof": "2026-12-25T14:38:03Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
