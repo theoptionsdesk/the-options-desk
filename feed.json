@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:22:15Z",
+  "generated_at": "2026-12-25T08:37:01Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49631,
+      "last": 49800,
       "chg_pct": 3.41,
       "history": [
-        48860,
         49085,
         49100,
         49076,
@@ -89,16 +88,16 @@
         49574,
         49629,
         49902,
-        49631
+        49631,
+        49800
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1576.0,
-      "chg_pct": 0.89,
+      "last": 1584.57,
+      "chg_pct": 1.1,
       "history": [
-        1552.82,
         1558.42,
         1559.89,
         1557.15,
@@ -137,16 +136,16 @@
         1568.92,
         1570.12,
         1579.32,
-        1576.0
+        1576.0,
+        1584.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.6,
-      "chg_pct": 2.53,
+      "last": 61.86,
+      "chg_pct": 2.55,
       "history": [
-        60.78,
         60.95,
         61.14,
         61.02,
@@ -185,7 +184,8 @@
         61.47,
         61.49,
         61.85,
-        61.6
+        61.6,
+        61.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49656,
+    "last": 49821,
     "high_24h": 50103,
     "low_24h": 48015,
-    "chg_pct": 3.56
+    "chg_pct": 3.39
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T08:22:15Z",
+  "board_asof": "2026-12-25T08:37:01Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
