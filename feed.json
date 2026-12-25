@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:08:08Z",
+  "generated_at": "2026-12-25T16:18:08Z",
   "session": {
     "day_label": "FRI",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49351,
-      "chg_pct": -0.11,
+      "last": 49422,
+      "chg_pct": -0.62,
       "history": [
-        49631,
         49800,
         49941,
         50028,
@@ -89,16 +88,16 @@
         49300,
         49237,
         49329,
-        49351
+        49351,
+        49422
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1571.15,
-      "chg_pct": -0.2,
+      "last": 1574.46,
+      "chg_pct": -0.61,
       "history": [
-        1576.0,
         1584.57,
         1589.32,
         1592.15,
@@ -137,16 +136,16 @@
         1569.68,
         1565.6,
         1569.78,
-        1571.15
+        1571.15,
+        1574.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.84,
-      "chg_pct": -0.79,
+      "last": 60.98,
+      "chg_pct": -1.23,
       "history": [
-        61.6,
         61.86,
         61.95,
         62.01,
@@ -185,7 +184,8 @@
         60.96,
         60.73,
         60.85,
-        60.84
+        60.84,
+        60.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T16:04:58Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1035,13 +1042,6 @@
       "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \u201cdeath cross\u201d in January could signal further weakness.",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-25T09:42:25Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T08:44:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49379,
+    "last": 49411,
     "high_24h": 50633,
     "low_24h": 48182,
-    "chg_pct": -0.11
+    "chg_pct": -0.67
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T16:08:05Z",
+  "board_asof": "2026-12-25T16:18:06Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
