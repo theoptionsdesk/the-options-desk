@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:37:08Z",
+  "generated_at": "2026-12-25T09:52:09Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50098,
-      "chg_pct": 4.0,
+      "last": 50360,
+      "chg_pct": 4.46,
       "history": [
-        49227,
         49366,
         49402,
         49332,
@@ -89,16 +88,16 @@
         50028,
         49981,
         50005,
-        50098
+        50098,
+        50360
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1594.49,
-      "chg_pct": 1.56,
+      "last": 1597.3,
+      "chg_pct": 1.75,
       "history": [
-        1559.71,
         1560.7,
         1563.85,
         1562.56,
@@ -137,16 +136,16 @@
         1592.15,
         1593.21,
         1592.93,
-        1594.49
+        1594.49,
+        1597.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.95,
-      "chg_pct": 2.43,
+      "last": 62.17,
+      "chg_pct": 2.98,
       "history": [
-        61.24,
         61.33,
         61.42,
         61.2,
@@ -185,7 +184,8 @@
         62.01,
         61.96,
         61.82,
-        61.95
+        61.95,
+        62.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential \u201cdeath cross\u201d in January could signal further weakness.",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-25T09:42:25Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-24T22:35:24Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
-      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-24T18:00:00Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -1092,10 +1092,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50098,
+    "last": 50360,
     "high_24h": 50103,
     "low_24h": 48077,
-    "chg_pct": 4.0
+    "chg_pct": 4.44
   },
   "macro": {
     "10Y": 5.03,
@@ -1110,7 +1110,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T09:37:08Z",
+  "board_asof": "2026-12-25T09:52:09Z",
   "desk_tracker": {
     "date": "2026-12-24",
     "phase": "session",
