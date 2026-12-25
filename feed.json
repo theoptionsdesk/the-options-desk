@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:24:03Z",
+  "generated_at": "2026-12-25T22:39:03Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50063,
-      "chg_pct": 1.75,
+      "last": 49878,
+      "chg_pct": 1.49,
       "history": [
-        49329,
         49351,
         49422,
         49402,
@@ -89,16 +88,16 @@
         49766,
         49749,
         50118,
-        50063
+        50063,
+        49878
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1596.85,
-      "chg_pct": 2.1,
+      "last": 1591.02,
+      "chg_pct": 1.9,
       "history": [
-        1569.78,
         1571.15,
         1574.46,
         1575.1,
@@ -137,16 +136,16 @@
         1585.18,
         1587.53,
         1597.56,
-        1596.85
+        1596.85,
+        1591.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.72,
-      "chg_pct": 0.92,
+      "last": 61.45,
+      "chg_pct": 0.65,
       "history": [
-        60.85,
         60.84,
         60.98,
         60.93,
@@ -185,7 +184,8 @@
         61.2,
         61.31,
         61.61,
-        61.72
+        61.72,
+        61.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1056,13 +1056,6 @@
       "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
       "ts": "2026-12-25T00:22:25Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Business is booming in the year-round Christmas town",
-      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "ts": "2026-12-24T22:35:24Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50063,
+    "last": 49878,
     "high_24h": 50633,
     "low_24h": 49011,
-    "chg_pct": 1.75
+    "chg_pct": 1.4
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-25T22:24:03Z",
+  "board_asof": "2026-12-25T22:39:03Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
