@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T05:54:58Z",
+  "generated_at": "2026-12-26T06:09:59Z",
   "session": {
-    "day_label": "FRI",
-    "market_state": "CLOSED",
+    "day_label": "SAT",
+    "market_state": "WEEKEND",
     "next_open": "MON 8:30 CT",
     "next_open_iso": "2026-12-28T14:30:00Z",
     "position": "FLAT",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48960,
-      "chg_pct": -1.44,
+      "last": 48938,
+      "chg_pct": -1.6,
       "history": [
-        49336,
         49405,
         49450,
         49690,
@@ -89,16 +88,16 @@
         49002,
         48957,
         48977,
-        48960
+        48960,
+        48938
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1559.72,
-      "chg_pct": -0.86,
+      "last": 1559.05,
+      "chg_pct": -1.07,
       "history": [
-        1572.47,
         1573.76,
         1574.36,
         1583.24,
@@ -137,16 +136,16 @@
         1559.12,
         1558.57,
         1559.45,
-        1559.72
+        1559.72,
+        1559.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 59.86,
-      "chg_pct": -2.94,
+      "chg_pct": -3.04,
       "history": [
-        60.79,
         60.87,
         60.93,
         61.18,
@@ -185,6 +184,7 @@
         59.83,
         59.76,
         59.83,
+        59.86,
         59.86
       ],
       "status": "tracked",
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
+      "summary": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "ts": "2026-12-26T06:00:01Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
@@ -1065,10 +1072,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48960,
+    "last": 48938,
     "high_24h": 50633,
     "low_24h": 48749,
-    "chg_pct": -1.42
+    "chg_pct": -1.59
   },
   "macro": {
     "10Y": 5.03,
@@ -1083,7 +1090,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T05:54:58Z",
+  "board_asof": "2026-12-26T06:09:59Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
