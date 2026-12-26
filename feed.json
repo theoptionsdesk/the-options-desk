@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:57:01Z",
+  "generated_at": "2026-12-26T21:12:01Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49417,
-      "chg_pct": 0.15,
+      "last": 49376,
+      "chg_pct": -0.17,
       "history": [
-        49252,
         49279,
         49222,
         49190,
@@ -89,16 +88,16 @@
         49383,
         49358,
         49424,
-        49417
+        49417,
+        49376
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1578.49,
-      "chg_pct": 0.38,
+      "last": 1576.44,
+      "chg_pct": 0.12,
       "history": [
-        1572.6,
         1574.65,
         1571.57,
         1570.41,
@@ -137,16 +136,16 @@
         1576.73,
         1575.92,
         1579.44,
-        1578.49
+        1578.49,
+        1576.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.25,
-      "chg_pct": -0.89,
+      "last": 60.17,
+      "chg_pct": -1.19,
       "history": [
-        60.0,
         60.02,
         59.91,
         59.9,
@@ -185,7 +184,8 @@
         60.18,
         60.12,
         60.29,
-        60.25
+        60.25,
+        60.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,18 +1009,18 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "ts": "2026-12-26T21:04:40Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
       "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
       "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-26T18:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "ts": "2026-12-26T17:15:53Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49412,
+    "last": 49376,
     "high_24h": 50169,
     "low_24h": 48698,
-    "chg_pct": 0.13
+    "chg_pct": -0.17
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T20:57:01Z",
+  "board_asof": "2026-12-26T21:12:01Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
