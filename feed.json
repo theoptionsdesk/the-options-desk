@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:56:09Z",
+  "generated_at": "2026-12-26T14:11:10Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49343,
-      "chg_pct": -0.81,
+      "last": 49418,
+      "chg_pct": -0.74,
       "history": [
-        48934,
         49002,
         48957,
         48977,
@@ -89,16 +88,16 @@
         49321,
         49366,
         49361,
-        49343
+        49343,
+        49418
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.65,
-      "chg_pct": -0.8,
+      "last": 1576.8,
+      "chg_pct": -0.93,
       "history": [
-        1556.67,
         1559.12,
         1558.57,
         1559.45,
@@ -137,16 +136,16 @@
         1578.43,
         1578.0,
         1576.38,
-        1575.65
+        1575.65,
+        1576.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.16,
-      "chg_pct": -2.4,
+      "last": 60.2,
+      "chg_pct": -2.51,
       "history": [
-        59.74,
         59.83,
         59.76,
         59.83,
@@ -185,7 +184,8 @@
         60.09,
         60.21,
         60.2,
-        60.16
+        60.16,
+        60.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "ts": "2026-12-26T14:06:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Buffett's children remain in control at Berkshire... for now",
       "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
       "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
@@ -1072,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49343,
+    "last": 49418,
     "high_24h": 50169,
     "low_24h": 48698,
-    "chg_pct": -0.81
+    "chg_pct": -0.74
   },
   "macro": {
     "10Y": 5.03,
@@ -1090,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T13:56:09Z",
+  "board_asof": "2026-12-26T14:11:10Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
