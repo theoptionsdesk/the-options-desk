@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:24:43Z",
+  "generated_at": "2026-12-26T02:39:43Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49995,
-      "chg_pct": 1.15,
+      "last": 50024,
+      "chg_pct": 0.97,
       "history": [
-        49444,
         49454,
         49454,
         49424,
@@ -89,16 +88,16 @@
         50030,
         49988,
         49987,
-        49995
+        49995,
+        50024
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1588.57,
+      "last": 1588.56,
       "chg_pct": 1.33,
       "history": [
-        1575.41,
         1575.52,
         1575.52,
         1575.63,
@@ -137,16 +136,16 @@
         1592.22,
         1590.24,
         1588.81,
-        1588.57
+        1588.57,
+        1588.56
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.21,
-      "chg_pct": -0.47,
+      "last": 61.2,
+      "chg_pct": -0.54,
       "history": [
-        61.06,
         61.01,
         61.01,
         61.03,
@@ -185,7 +184,8 @@
         61.46,
         61.42,
         61.29,
-        61.21
+        61.21,
+        61.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1042,13 +1042,6 @@
       "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
       "ts": "2026-12-25T12:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "ts": "2026-12-25T02:26:05Z"
     }
   ],
   "calendar": [],
@@ -1072,10 +1065,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50003,
+    "last": 50024,
     "high_24h": 50633,
     "low_24h": 49167,
-    "chg_pct": 1.19
+    "chg_pct": 1.02
   },
   "macro": {
     "10Y": 5.03,
@@ -1090,7 +1083,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T02:24:43Z",
+  "board_asof": "2026-12-26T02:39:43Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
