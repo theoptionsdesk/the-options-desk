@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:55:57Z",
+  "generated_at": "2026-12-26T12:10:58Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49252,
-      "chg_pct": -2.13,
+      "last": 49279,
+      "chg_pct": -2.11,
       "history": [
-        49596,
         49538,
         49442,
         49469,
@@ -89,16 +88,16 @@
         49274,
         49245,
         49243,
-        49252
+        49252,
+        49279
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1572.6,
-      "chg_pct": -2.16,
+      "last": 1574.65,
+      "chg_pct": -2.34,
       "history": [
-        1579.95,
         1572.35,
         1571.5,
         1572.23,
@@ -137,16 +136,16 @@
         1573.13,
         1572.31,
         1572.28,
-        1572.6
+        1572.6,
+        1574.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.0,
-      "chg_pct": -3.77,
+      "last": 60.02,
+      "chg_pct": -3.76,
       "history": [
-        60.67,
         60.57,
         60.53,
         60.51,
@@ -185,7 +184,8 @@
         60.06,
         59.92,
         59.92,
-        60.0
+        60.0,
+        60.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+      "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-26T12:00:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "An AI attack on a central bank and UBS in Miami? One bank\u2019s 10 wild predictions for 2027",
       "summary": "Syz Group\u2019s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
@@ -1035,13 +1042,6 @@
       "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-25T16:04:58Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T13:33:38Z"
     }
   ],
   "calendar": [],
@@ -1065,10 +1065,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49257,
-    "high_24h": 50371,
+    "last": 49288,
+    "high_24h": 50254,
     "low_24h": 48698,
-    "chg_pct": -2.15
+    "chg_pct": -2.11
   },
   "macro": {
     "10Y": 5.03,
@@ -1083,7 +1083,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T11:55:57Z",
+  "board_asof": "2026-12-26T12:10:58Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
