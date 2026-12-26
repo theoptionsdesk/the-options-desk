@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:41:22Z",
+  "generated_at": "2026-12-26T16:56:24Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49302,
-      "chg_pct": -0.15,
+      "last": 49299,
+      "chg_pct": -0.26,
       "history": [
-        49000,
         49018,
         49170,
         49181,
@@ -89,16 +88,16 @@
         49339,
         49368,
         49354,
-        49302
+        49302,
+        49299
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1574.12,
-      "chg_pct": -0.04,
+      "last": 1575.04,
+      "chg_pct": -0.03,
       "history": [
-        1559.61,
         1560.35,
         1565.5,
         1566.69,
@@ -137,16 +136,16 @@
         1574.1,
         1575.81,
         1576.05,
-        1574.12
+        1574.12,
+        1575.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.03,
-      "chg_pct": -1.47,
+      "last": 60.07,
+      "chg_pct": -1.4,
       "history": [
-        59.72,
         59.77,
         59.86,
         59.85,
@@ -185,7 +184,8 @@
         60.03,
         59.98,
         60.06,
-        60.03
+        60.03,
+        60.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "ts": "2026-12-26T16:55:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
       "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
       "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
@@ -1079,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49302,
+    "last": 49297,
     "high_24h": 50169,
     "low_24h": 48698,
-    "chg_pct": -0.1
+    "chg_pct": -0.26
   },
   "macro": {
     "10Y": 5.03,
@@ -1097,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T16:41:22Z",
+  "board_asof": "2026-12-26T16:56:24Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
