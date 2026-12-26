@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:09:12Z",
+  "generated_at": "2026-12-26T00:24:25Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49842,
-      "chg_pct": 1.44,
+      "last": 49776,
+      "chg_pct": 1.15,
       "history": [
-        49447,
         49493,
         49419,
         49458,
@@ -89,16 +88,16 @@
         49853,
         49858,
         49898,
-        49842
+        49842,
+        49776
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1586.85,
-      "chg_pct": 1.86,
+      "last": 1583.22,
+      "chg_pct": 1.59,
       "history": [
-        1575.91,
         1576.21,
         1569.47,
         1570.49,
@@ -137,16 +136,16 @@
         1589.22,
         1587.41,
         1590.47,
-        1586.85
+        1586.85,
+        1583.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.28,
-      "chg_pct": 0.33,
+      "last": 61.2,
+      "chg_pct": -0.01,
       "history": [
-        60.95,
         60.97,
         60.82,
         60.82,
@@ -185,7 +184,8 @@
         61.4,
         61.34,
         61.45,
-        61.28
+        61.28,
+        61.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1049,13 +1049,6 @@
       "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
       "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
       "ts": "2026-12-25T02:26:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE\u2019s investment in Trump\u2019s World Liberty Financial and subsequent U.S. policy decisions.",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "ts": "2026-12-25T00:22:25Z"
     }
   ],
   "calendar": [],
@@ -1079,10 +1072,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49854,
+    "last": 49772,
     "high_24h": 50633,
     "low_24h": 49167,
-    "chg_pct": 1.44
+    "chg_pct": 1.15
   },
   "macro": {
     "10Y": 5.03,
@@ -1097,7 +1090,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-26T00:09:12Z",
+  "board_asof": "2026-12-26T00:24:25Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
