@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:44:28Z",
+  "generated_at": "2026-12-27T12:59:25Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49775,
-      "chg_pct": 1.12,
+      "last": 49777,
+      "chg_pct": 1.14,
       "history": [
-        49251,
         49257,
         49344,
         49356,
@@ -89,16 +88,16 @@
         50047,
         49956,
         49736,
-        49775
+        49775,
+        49777
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1591.98,
-      "chg_pct": 1.31,
+      "last": 1592.0,
+      "chg_pct": 1.24,
       "history": [
-        1577.94,
         1578.43,
         1580.41,
         1580.74,
@@ -137,16 +136,16 @@
         1598.24,
         1598.26,
         1590.99,
-        1591.98
+        1591.98,
+        1592.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.36,
+      "last": 60.41,
       "chg_pct": 0.77,
       "history": [
-        59.76,
         59.79,
         59.96,
         59.99,
@@ -185,7 +184,8 @@
         60.61,
         60.51,
         60.33,
-        60.36
+        60.36,
+        60.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49779,
+    "last": 49776,
     "high_24h": 50063,
     "low_24h": 49011,
-    "chg_pct": 1.12
+    "chg_pct": 1.14
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T12:44:28Z",
+  "board_asof": "2026-12-27T12:59:25Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
