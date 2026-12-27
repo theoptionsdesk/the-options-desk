@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:59:33Z",
+  "generated_at": "2026-12-27T14:14:55Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49574,
-      "chg_pct": 0.37,
+      "last": 49791,
+      "chg_pct": 0.78,
       "history": [
-        49257,
         49161,
         49197,
         49188,
@@ -89,16 +88,16 @@
         49822,
         49843,
         49422,
-        49574
+        49574,
+        49791
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1585.78,
-      "chg_pct": 0.59,
+      "last": 1593.21,
+      "chg_pct": 1.07,
       "history": [
-        1578.25,
         1576.0,
         1577.24,
         1576.85,
@@ -137,16 +136,16 @@
         1593.77,
         1594.62,
         1577.12,
-        1585.78
+        1585.78,
+        1593.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.13,
-      "chg_pct": -0.08,
+      "last": 60.42,
+      "chg_pct": 0.39,
       "history": [
-        59.9,
         59.88,
         59.87,
         59.89,
@@ -185,7 +184,8 @@
         60.43,
         60.52,
         59.92,
-        60.13
+        60.13,
+        60.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "The West is building walls. Build your plan B first",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-27T14:00:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
       "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
@@ -1044,25 +1051,11 @@
       "ts": "2026-12-26T18:00:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
-      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-      "ts": "2026-12-26T14:06:01Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
       "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
       "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-26T12:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T21:50:46Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49561,
+    "last": 49791,
     "high_24h": 50063,
     "low_24h": 49011,
-    "chg_pct": 0.35
+    "chg_pct": 0.78
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T13:59:33Z",
+  "board_asof": "2026-12-27T14:14:55Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
