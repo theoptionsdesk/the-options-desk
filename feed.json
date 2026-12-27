@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:15:51Z",
+  "generated_at": "2026-12-27T22:30:46Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49802,
-      "chg_pct": 1.15,
+      "last": 49626,
+      "chg_pct": 1.06,
       "history": [
-        49843,
         49422,
         49574,
         49791,
@@ -89,16 +88,16 @@
         49585,
         49547,
         49642,
-        49802
+        49802,
+        49626
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1591.05,
-      "chg_pct": 1.04,
+      "last": 1585.26,
+      "chg_pct": 0.88,
       "history": [
-        1594.62,
         1577.12,
         1585.78,
         1593.21,
@@ -137,16 +136,16 @@
         1584.94,
         1583.2,
         1584.94,
-        1591.05
+        1591.05,
+        1585.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.45,
-      "chg_pct": 0.79,
+      "last": 60.19,
+      "chg_pct": 0.63,
       "history": [
-        60.52,
         59.92,
         60.13,
         60.42,
@@ -185,7 +184,8 @@
         60.27,
         60.22,
         60.24,
-        60.45
+        60.45,
+        60.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,25 +1009,18 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "ts": "2026-12-27T22:30:10Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "The $10B question: Where is crypto safe after 2026?",
       "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
       "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-27T18:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "ts": "2026-12-27T14:17:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
-      "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-      "ts": "2026-12-27T14:15:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49806,
+    "last": 49626,
     "high_24h": 50285,
     "low_24h": 49119,
-    "chg_pct": 1.17
+    "chg_pct": 1.0
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T22:15:51Z",
+  "board_asof": "2026-12-27T22:30:46Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
