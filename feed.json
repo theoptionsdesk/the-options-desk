@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:59:21Z",
+  "generated_at": "2026-12-27T12:14:22Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50047,
-      "chg_pct": 1.61,
+      "last": 49956,
+      "chg_pct": 1.45,
       "history": [
-        49190,
         49224,
         49216,
         49251,
@@ -89,16 +88,16 @@
         49757,
         49725,
         49795,
-        50047
+        50047,
+        49956
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1598.24,
-      "chg_pct": 1.62,
+      "last": 1598.26,
+      "chg_pct": 1.57,
       "history": [
-        1575.77,
         1576.48,
         1576.45,
         1577.94,
@@ -137,16 +136,16 @@
         1592.19,
         1591.83,
         1591.45,
-        1598.24
+        1598.24,
+        1598.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.61,
-      "chg_pct": 1.05,
+      "last": 60.51,
+      "chg_pct": 0.87,
       "history": [
-        59.51,
         59.68,
         59.7,
         59.76,
@@ -185,7 +184,8 @@
         60.3,
         60.27,
         60.29,
-        60.61
+        60.61,
+        60.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-27T12:00:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
       "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
@@ -1056,13 +1063,6 @@
       "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-25T21:50:46Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-25T18:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50037,
-    "high_24h": 49858,
+    "last": 49941,
+    "high_24h": 50063,
     "low_24h": 49011,
-    "chg_pct": 1.61
+    "chg_pct": 1.45
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T11:59:21Z",
+  "board_asof": "2026-12-27T12:14:22Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
