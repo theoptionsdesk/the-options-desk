@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:14:40Z",
+  "generated_at": "2026-12-27T15:14:58Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -50,7 +50,6 @@
       "last": 49764,
       "chg_pct": 0.85,
       "history": [
-        49227,
         49199,
         49251,
         49297,
@@ -89,6 +88,7 @@
         49740,
         49889,
         49830,
+        49764,
         49764
       ],
       "status": "tracked",
@@ -98,7 +98,6 @@
       "last": 1592.0,
       "chg_pct": 0.92,
       "history": [
-        1577.51,
         1576.32,
         1577.64,
         1580.57,
@@ -137,6 +136,7 @@
         1595.58,
         1595.5,
         1594.62,
+        1592.0,
         1592.0
       ],
       "status": "tracked",
@@ -146,7 +146,6 @@
       "last": 60.42,
       "chg_pct": 0.47,
       "history": [
-        59.9,
         59.9,
         59.91,
         60.09,
@@ -185,6 +184,7 @@
         60.36,
         60.54,
         60.43,
+        60.42,
         60.42
       ],
       "status": "tracked",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49771,
+    "last": 49764,
     "high_24h": 50063,
     "low_24h": 49011,
-    "chg_pct": 0.87
+    "chg_pct": 0.85
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T15:14:40Z",
+  "board_asof": "2026-12-27T15:14:58Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
