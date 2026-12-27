@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:45:48Z",
+  "generated_at": "2026-12-27T23:00:48Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49444,
-      "chg_pct": 0.61,
+      "last": 49538,
+      "chg_pct": 0.65,
       "history": [
-        49574,
         49791,
         49740,
         49889,
@@ -89,16 +88,16 @@
         49642,
         49802,
         49626,
-        49444
+        49444,
+        49538
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1580.79,
-      "chg_pct": 0.57,
+      "last": 1586.13,
+      "chg_pct": 0.71,
       "history": [
-        1585.78,
         1593.21,
         1595.58,
         1595.5,
@@ -137,16 +136,16 @@
         1584.94,
         1591.05,
         1585.26,
-        1580.79
+        1580.79,
+        1586.13
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.95,
-      "chg_pct": 0.23,
+      "last": 60.08,
+      "chg_pct": 0.26,
       "history": [
-        60.13,
         60.42,
         60.36,
         60.54,
@@ -185,7 +184,8 @@
         60.24,
         60.45,
         60.19,
-        59.95
+        59.95,
+        60.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1013,7 +1013,14 @@
       "title": "Trump says he will let export-control bill become law without his signature",
       "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "ts": "2026-12-27T22:40:57Z"
+      "ts": "2026-12-27T22:58:31Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "ts": "2026-12-27T22:45:36Z"
     },
     {
       "tag": "MARKETS",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-27T12:00:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
-      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-      "ts": "2026-12-27T06:00:01Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
       "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49442,
+    "last": 49549,
     "high_24h": 50285,
     "low_24h": 49119,
-    "chg_pct": 0.61
+    "chg_pct": 0.65
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T22:45:48Z",
+  "board_asof": "2026-12-27T23:00:48Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
