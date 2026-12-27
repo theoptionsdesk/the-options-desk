@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:57:50Z",
+  "generated_at": "2026-12-27T03:12:54Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49190,
-      "chg_pct": -0.68,
+      "last": 49224,
+      "chg_pct": -0.24,
       "history": [
-        49565,
         49594,
         49672,
         49598,
@@ -89,16 +88,16 @@
         49165,
         49188,
         49130,
-        49190
+        49190,
+        49224
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.77,
-      "chg_pct": 0.15,
+      "last": 1576.48,
+      "chg_pct": 0.51,
       "history": [
-        1584.25,
         1583.57,
         1584.12,
         1581.76,
@@ -137,16 +136,16 @@
         1576.16,
         1576.85,
         1575.1,
-        1575.77
+        1575.77,
+        1576.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.51,
-      "chg_pct": -1.83,
+      "last": 59.68,
+      "chg_pct": -1.24,
       "history": [
-        60.25,
         60.25,
         60.4,
         60.32,
@@ -185,7 +184,8 @@
         59.56,
         59.58,
         59.56,
-        59.51
+        59.51,
+        59.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49193,
+    "last": 49229,
     "high_24h": 49678,
     "low_24h": 48698,
-    "chg_pct": -0.68
+    "chg_pct": -0.24
   },
   "macro": {
     "10Y": 5.03,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T02:57:50Z",
+  "board_asof": "2026-12-27T03:12:54Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
