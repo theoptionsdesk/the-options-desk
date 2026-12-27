@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:14:55Z",
+  "generated_at": "2026-12-27T14:29:35Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49791,
-      "chg_pct": 0.78,
+      "last": 49740,
+      "chg_pct": 0.85,
       "history": [
-        49161,
         49197,
         49188,
         49252,
@@ -89,16 +88,16 @@
         49843,
         49422,
         49574,
-        49791
+        49791,
+        49740
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1593.21,
-      "chg_pct": 1.07,
+      "last": 1595.58,
+      "chg_pct": 1.29,
       "history": [
-        1576.0,
         1577.24,
         1576.85,
         1578.77,
@@ -137,16 +136,16 @@
         1594.62,
         1577.12,
         1585.78,
-        1593.21
+        1593.21,
+        1595.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.42,
-      "chg_pct": 0.39,
+      "last": 60.36,
+      "chg_pct": 0.41,
       "history": [
-        59.88,
         59.87,
         59.89,
         60.0,
@@ -185,7 +184,8 @@
         60.52,
         59.92,
         60.13,
-        60.42
+        60.42,
+        60.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+      "ts": "2026-12-27T14:17:41Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "I\u2019ve worked with over 1,000 kids. The best way to help when your child is nervous\u2014at every age",
+      "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
+      "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+      "ts": "2026-12-27T14:15:01Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "The West is building walls. Build your plan B first",
       "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
@@ -1035,13 +1049,6 @@
       "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery\u2019s Jaecoo 7, which resembles the Evoque, has topped Britain\u2019s new-car charts.",
       "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
       "ts": "2026-12-27T06:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "ts": "2026-12-26T21:04:40Z"
     },
     {
       "tag": "CRYPTO",
@@ -1079,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49791,
+    "last": 49731,
     "high_24h": 50063,
     "low_24h": 49011,
-    "chg_pct": 0.78
+    "chg_pct": 0.81
   },
   "macro": {
     "10Y": 5.03,
@@ -1097,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T14:14:55Z",
+  "board_asof": "2026-12-27T14:29:35Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
