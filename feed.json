@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:23:30Z",
+  "generated_at": "2026-12-28T13:33:00Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48517,
-      "chg_pct": -2.63,
+      "last": 48515,
+      "chg_pct": -2.53,
       "history": [
-        48280,
         48339,
         48313,
         48287,
@@ -89,16 +88,16 @@
         48283,
         48311,
         48517,
-        48517
+        48517,
+        48515
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1539.81,
-      "chg_pct": -3.35,
+      "last": 1538.76,
+      "chg_pct": -3.39,
       "history": [
-        1555.17,
         1556.92,
         1557.45,
         1554.94,
@@ -137,16 +136,16 @@
         1534.24,
         1536.33,
         1539.81,
-        1539.81
+        1539.81,
+        1538.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.02,
-      "chg_pct": -2.44,
+      "last": 58.96,
+      "chg_pct": -2.45,
       "history": [
-        59.0,
         59.1,
         59.22,
         59.18,
@@ -185,7 +184,8 @@
         58.79,
         58.85,
         59.02,
-        59.02
+        59.02,
+        58.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": "2026-12-28T13:25:15Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -1031,17 +1038,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "U.S. closes Cuba airspace to commercial flights after attack",
-      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "ts": "2026-12-28T13:00:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T12:48:41Z"
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "ts": "2026-12-28T13:00:41Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48366,
+    "last": 48522,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -2.63
+    "chg_pct": -2.61
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.34,
-    "WTI": 81.09,
-    "VIX": 17.16,
-    "asof": "2026-12-28T13:23:30Z"
+    "DXY": 106.33,
+    "WTI": 81.02,
+    "VIX": 17.08,
+    "asof": "2026-12-28T13:33:00Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,96 +1104,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T13:23:30Z",
+  "board_asof": "2026-12-28T13:33:00Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:22 AM CT (premarket)",
+    "asof": "7:30 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 735.76,
-        "chg_pct": -0.51,
+        "price": 736.0,
+        "chg_pct": -0.48,
         "ref": 739.52,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 674.38,
-        "chg_pct": -0.74,
+        "price": 674.87,
+        "chg_pct": -0.67,
         "ref": 679.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 138.92,
-        "chg_pct": -1.27,
+        "price": 139.01,
+        "chg_pct": -1.2,
         "ref": 140.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 346.11,
-        "chg_pct": 0.15,
+        "price": 346.22,
+        "chg_pct": 0.19,
         "ref": 345.58,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 463.33,
-        "chg_pct": -0.29,
+        "price": 463.89,
+        "chg_pct": -0.17,
         "ref": 464.68,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 271.75,
-        "chg_pct": -0.77,
+        "price": 272.11,
+        "chg_pct": -0.64,
         "ref": 273.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 727.93,
-        "chg_pct": -1.03,
+        "price": 728.57,
+        "chg_pct": -0.94,
         "ref": 735.51,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 288.3,
-        "chg_pct": -1.24,
+        "price": 288.6,
+        "chg_pct": -1.14,
         "ref": 291.92,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 394.23,
-        "chg_pct": -0.45,
+        "price": 394.76,
+        "chg_pct": -0.32,
         "ref": 396.01,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 387.15,
-        "chg_pct": -1.45,
+        "price": 387.53,
+        "chg_pct": -1.35,
         "ref": 392.83,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 439.88,
-        "chg_pct": -1.54,
+        "price": 440.02,
+        "chg_pct": -1.51,
         "ref": 446.77,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 740.47,
-          "dist": 4.71
+          "dist": 4.47
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 739.52,
-          "dist": 3.76
+          "dist": 3.52
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 736.7,
-          "dist": 0.94
+          "dist": 0.7
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 736.28,
-          "dist": 0.52
+          "dist": 0.28
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.09,
-          "dist": -0.67
+          "dist": -0.91
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 683.49,
-          "dist": 9.11
+          "dist": 8.62
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.84,
-          "dist": 6.46
+          "dist": 5.97
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 679.4,
-          "dist": 5.02
+          "dist": 4.53
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 678.54,
-          "dist": 4.16
+          "dist": 3.67
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 672.76,
-          "dist": -1.62
+          "dist": -2.11
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:22 AM CT",
+    "asof": "7:30 AM CT",
     "notes": [
       {
-        "t": "7:22 AM CT",
+        "t": "7:30 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 735.76 (-0.51%), QQQ 674.38 (-0.74%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-680.84. Leaders: 1 of 9 green; up most AAPL +0.15%; down most SMH -1.54%, TSLA -1.45%."
+        "text": "Premarket: SPY 736.00 (-0.48%), QQQ 674.87 (-0.67%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-680.84. Leaders: 1 of 9 green; up most AAPL +0.19%; down most SMH -1.51%, TSLA -1.35%."
       }
     ]
   },
