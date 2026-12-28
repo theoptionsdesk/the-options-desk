@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:46:30Z",
+  "generated_at": "2026-12-28T04:01:35Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48490,
-      "chg_pct": -1.59,
+      "last": 48572,
+      "chg_pct": -1.44,
       "history": [
-        50165,
         50127,
         50214,
         50153,
@@ -89,16 +88,16 @@
         48488,
         48519,
         48515,
-        48490
+        48490,
+        48572
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1560.82,
-      "chg_pct": -1.15,
+      "last": 1564.11,
+      "chg_pct": -0.93,
       "history": [
-        1607.18,
         1607.99,
         1609.54,
         1607.52,
@@ -137,16 +136,16 @@
         1558.14,
         1559.26,
         1559.0,
-        1560.82
+        1560.82,
+        1564.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.2,
-      "chg_pct": -1.0,
+      "last": 59.36,
+      "chg_pct": -0.76,
       "history": [
-        61.07,
         61.11,
         61.24,
         61.12,
@@ -185,7 +184,8 @@
         59.1,
         59.14,
         59.18,
-        59.2
+        59.2,
+        59.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "summary": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "ts": "2026-12-28T03:51:54Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
       "summary": "Bitcoin has fallen between Christmas and New Year\u2019s Eve in seven out of the past 10 years.",
@@ -1042,13 +1049,6 @@
       "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
       "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T01:41:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "ts": "2026-12-27T22:58:31Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48496,
+    "last": 48566,
     "high_24h": 50285,
     "low_24h": 48432,
-    "chg_pct": -1.59
+    "chg_pct": -1.47
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.25,
-    "WTI": 80.56,
+    "DXY": 106.29,
+    "WTI": 80.94,
     "VIX": 14.82,
-    "asof": "2026-12-28T03:46:30Z"
+    "asof": "2026-12-28T04:01:35Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T03:46:30Z",
+  "board_asof": "2026-12-28T04:01:35Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
