@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:44:28Z",
+  "generated_at": "2026-12-28T23:00:31Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48664,
-      "chg_pct": -1.55,
+      "last": 48718,
+      "chg_pct": -1.65,
       "history": [
-        48500,
         48515,
         48316,
         48263,
@@ -89,16 +88,16 @@
         48641,
         48657,
         48590,
-        48664
+        48664,
+        48718
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1558.2,
-      "chg_pct": -1.42,
+      "last": 1560.07,
+      "chg_pct": -1.65,
       "history": [
-        1539.45,
         1539.95,
         1534.81,
         1533.38,
@@ -137,16 +136,16 @@
         1554.92,
         1557.96,
         1555.77,
-        1558.2
+        1558.2,
+        1560.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.46,
-      "chg_pct": -0.81,
+      "last": 59.58,
+      "chg_pct": -0.84,
       "history": [
-        58.82,
         58.81,
         58.73,
         58.54,
@@ -185,7 +184,8 @@
         59.23,
         59.29,
         59.31,
-        59.46
+        59.46,
+        59.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": "2026-12-28T22:49:48Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
       "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
       "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-28T19:56:55Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-      "ts": "2026-12-28T19:49:20Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
       "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48664,
+    "last": 48718,
     "high_24h": 49615,
     "low_24h": 47719,
-    "chg_pct": -1.6
+    "chg_pct": -1.66
   },
   "macro": {
     "10Y": 5.04,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T22:44:28Z",
+  "board_asof": "2026-12-28T23:00:31Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
