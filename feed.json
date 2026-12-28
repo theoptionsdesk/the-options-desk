@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:01:04Z",
+  "generated_at": "2026-12-28T02:16:28Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48801,
-      "chg_pct": -0.94,
+      "last": 48709,
+      "chg_pct": -1.01,
       "history": [
-        49908,
         49869,
         49909,
         49934,
@@ -89,16 +88,16 @@
         49235,
         48986,
         48964,
-        48801
+        48801,
+        48709
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1563.57,
-      "chg_pct": -1.0,
+      "last": 1564.6,
+      "chg_pct": -0.85,
       "history": [
-        1595.14,
         1594.96,
         1596.71,
         1597.68,
@@ -137,16 +136,16 @@
         1578.01,
         1569.86,
         1568.54,
-        1563.57
+        1563.57,
+        1564.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.35,
-      "chg_pct": -0.74,
+      "last": 59.52,
+      "chg_pct": -0.19,
       "history": [
-        60.59,
         60.54,
         60.56,
         60.58,
@@ -185,7 +184,8 @@
         59.87,
         59.59,
         59.55,
-        59.35
+        59.35,
+        59.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "ts": "2026-12-28T02:01:54Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
       "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
       "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
@@ -1021,13 +1028,6 @@
       "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
       "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T01:41:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "ts": "2026-12-28T01:22:23Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48786,
+    "last": 48709,
     "high_24h": 50285,
-    "low_24h": 48968,
-    "chg_pct": -0.95
+    "low_24h": 48744,
+    "chg_pct": -1.02
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.28,
-    "WTI": 80.75,
+    "DXY": 106.25,
+    "WTI": 80.54,
     "VIX": 14.82,
-    "asof": "2026-12-28T02:01:04Z"
+    "asof": "2026-12-28T02:16:28Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T02:01:04Z",
+  "board_asof": "2026-12-28T02:16:28Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
