@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:46:42Z",
+  "generated_at": "2026-12-28T05:02:01Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48339,
-      "chg_pct": -1.71,
+      "last": 48313,
+      "chg_pct": -1.76,
       "history": [
-        50193,
         50062,
         50172,
         50010,
@@ -89,16 +88,16 @@
         48572,
         48414,
         48280,
-        48339
+        48339,
+        48313
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1556.92,
-      "chg_pct": -1.29,
+      "last": 1557.45,
+      "chg_pct": -1.25,
       "history": [
-        1607.63,
         1604.25,
         1606.38,
         1600.63,
@@ -137,16 +136,16 @@
         1564.11,
         1559.42,
         1555.17,
-        1556.92
+        1556.92,
+        1557.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.1,
-      "chg_pct": -1.23,
+      "last": 59.22,
+      "chg_pct": -1.13,
       "history": [
-        61.13,
         60.91,
         60.95,
         60.74,
@@ -185,7 +184,8 @@
         59.36,
         59.22,
         59.0,
-        59.1
+        59.1,
+        59.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
+      "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T04:50:19Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
       "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
@@ -1056,13 +1063,6 @@
       "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
       "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-27T18:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "The West is building walls. Build your plan B first",
-      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-27T14:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48332,
+    "last": 48309,
     "high_24h": 50285,
     "low_24h": 48432,
-    "chg_pct": -1.73
+    "chg_pct": -1.78
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.31,
-    "WTI": 80.97,
+    "DXY": 106.3,
+    "WTI": 80.99,
     "VIX": 14.82,
-    "asof": "2026-12-28T04:46:42Z"
+    "asof": "2026-12-28T05:02:01Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T04:46:42Z",
+  "board_asof": "2026-12-28T05:02:01Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
