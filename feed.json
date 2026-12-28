@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:31:01Z",
+  "generated_at": "2026-12-28T01:46:04Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48986,
-      "chg_pct": -0.59,
+      "last": 48964,
+      "chg_pct": -0.57,
       "history": [
-        49866,
         49857,
         49908,
         49869,
@@ -89,16 +88,16 @@
         49110,
         49193,
         49235,
-        48986
+        48986,
+        48964
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1569.86,
-      "chg_pct": -0.61,
+      "last": 1568.54,
+      "chg_pct": -0.67,
       "history": [
-        1594.03,
         1594.56,
         1595.14,
         1594.96,
@@ -137,16 +136,16 @@
         1573.87,
         1575.72,
         1578.01,
-        1569.86
+        1569.86,
+        1568.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.59,
-      "chg_pct": -0.35,
+      "last": 59.55,
+      "chg_pct": -0.38,
       "history": [
-        60.56,
         60.58,
         60.59,
         60.54,
@@ -185,7 +184,8 @@
         59.7,
         59.76,
         59.87,
-        59.59
+        59.59,
+        59.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
+      "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T01:41:23Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
@@ -1056,13 +1063,6 @@
       "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
       "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-27T12:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
-      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-26T18:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48983,
+    "last": 48964,
     "high_24h": 50285,
     "low_24h": 48968,
-    "chg_pct": -0.6
+    "chg_pct": -0.59
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.15,
-    "WTI": 80.05,
+    "DXY": 106.14,
+    "WTI": 80.47,
     "VIX": 14.82,
-    "asof": "2026-12-28T01:31:01Z"
+    "asof": "2026-12-28T01:46:04Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T01:31:01Z",
+  "board_asof": "2026-12-28T01:46:04Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
