@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:33:00Z",
+  "generated_at": "2026-12-28T13:43:01Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48515,
-      "chg_pct": -2.53,
+      "last": 48813,
+      "chg_pct": -1.25,
       "history": [
-        48339,
         48313,
         48287,
         48313,
@@ -89,16 +88,16 @@
         48311,
         48517,
         48517,
-        48515
+        48515,
+        48813
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1538.76,
-      "chg_pct": -3.39,
+      "last": 1548.82,
+      "chg_pct": -1.81,
       "history": [
-        1556.92,
         1557.45,
         1554.94,
         1555.48,
@@ -137,16 +136,16 @@
         1536.33,
         1539.81,
         1539.81,
-        1538.76
+        1538.76,
+        1548.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.96,
-      "chg_pct": -2.45,
+      "last": 59.28,
+      "chg_pct": -1.09,
       "history": [
-        59.1,
         59.22,
         59.18,
         59.18,
@@ -185,7 +184,8 @@
         58.85,
         59.02,
         59.02,
-        58.96
+        58.96,
+        59.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T13:25:15Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "ts": "2026-12-28T13:15:25Z"
+      "ts": "2026-12-28T13:39:26Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": "2026-12-28T13:39:19Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T13:30:05Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
       "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T12:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
-      "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T11:56:31Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48522,
+    "last": 48827,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -2.61
+    "chg_pct": -1.19
   },
   "macro": {
-    "10Y": 5.03,
-    "DXY": 106.33,
-    "WTI": 81.02,
-    "VIX": 17.08,
-    "asof": "2026-12-28T13:33:00Z"
+    "10Y": 5.02,
+    "DXY": 106.37,
+    "WTI": 81.08,
+    "VIX": 17.06,
+    "asof": "2026-12-28T13:43:01Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,96 +1104,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T13:33:00Z",
+  "board_asof": "2026-12-28T13:43:01Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:30 AM CT (premarket)",
+    "asof": "7:40 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 736.0,
-        "chg_pct": -0.48,
+        "price": 736.15,
+        "chg_pct": -0.46,
         "ref": 739.52,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 674.87,
-        "chg_pct": -0.67,
+        "price": 675.35,
+        "chg_pct": -0.6,
         "ref": 679.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 139.01,
-        "chg_pct": -1.2,
+        "price": 139.15,
+        "chg_pct": -1.1,
         "ref": 140.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 346.22,
-        "chg_pct": 0.19,
+        "price": 345.93,
+        "chg_pct": 0.1,
         "ref": 345.58,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 463.89,
-        "chg_pct": -0.17,
+        "price": 463.7,
+        "chg_pct": -0.21,
         "ref": 464.68,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 272.11,
-        "chg_pct": -0.64,
+        "price": 272.19,
+        "chg_pct": -0.61,
         "ref": 273.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 728.57,
-        "chg_pct": -0.94,
+        "price": 728.93,
+        "chg_pct": -0.89,
         "ref": 735.51,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 288.6,
-        "chg_pct": -1.14,
+        "price": 289.09,
+        "chg_pct": -0.97,
         "ref": 291.92,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 394.76,
-        "chg_pct": -0.32,
+        "price": 396.09,
+        "chg_pct": 0.02,
         "ref": 396.01,
         "ref_name": "prior close",
-        "state": "below"
+        "state": "at"
       },
       {
         "sym": "TSLA",
-        "price": 387.53,
-        "chg_pct": -1.35,
+        "price": 387.57,
+        "chg_pct": -1.34,
         "ref": 392.83,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 440.02,
-        "chg_pct": -1.51,
+        "price": 441.5,
+        "chg_pct": -1.18,
         "ref": 446.77,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 740.47,
-          "dist": 4.47
+          "dist": 4.32
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 739.52,
-          "dist": 3.52
+          "dist": 3.37
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 736.7,
-          "dist": 0.7
+          "dist": 0.55
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 736.28,
-          "dist": 0.28
+          "dist": 0.13
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.09,
-          "dist": -0.91
+          "dist": -1.06
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 683.49,
-          "dist": 8.62
+          "dist": 8.14
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.84,
-          "dist": 5.97
+          "dist": 5.49
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 679.4,
-          "dist": 4.53
+          "dist": 4.05
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 678.54,
-          "dist": 3.67
+          "dist": 3.19
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 672.76,
-          "dist": -2.11
+          "dist": -2.59
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:30 AM CT",
+    "asof": "7:40 AM CT",
     "notes": [
       {
-        "t": "7:30 AM CT",
+        "t": "7:40 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 736.00 (-0.48%), QQQ 674.87 (-0.67%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-680.84. Leaders: 1 of 9 green; up most AAPL +0.19%; down most SMH -1.51%, TSLA -1.35%."
+        "text": "Premarket: SPY 736.15 (-0.46%), QQQ 675.35 (-0.60%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-680.84. Leaders: 2 of 9 green; up most AAPL +0.10%, AVGO +0.02%; down most TSLA -1.34%, SMH -1.18%."
       }
     ]
   },
