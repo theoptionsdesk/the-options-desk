@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:32:22Z",
+  "generated_at": "2026-12-28T10:47:28Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48244,
-      "chg_pct": -3.17,
+      "last": 48127,
+      "chg_pct": -3.21,
       "history": [
-        48986,
         48964,
         48801,
         48709,
@@ -89,16 +88,16 @@
         48288,
         48300,
         48278,
-        48244
+        48244,
+        48127
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1534.92,
-      "chg_pct": -3.71,
+      "last": 1532.38,
+      "chg_pct": -3.67,
       "history": [
-        1569.86,
         1568.54,
         1563.57,
         1564.6,
@@ -137,16 +136,16 @@
         1535.22,
         1535.66,
         1533.89,
-        1534.92
+        1534.92,
+        1532.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.63,
-      "chg_pct": -2.99,
+      "last": 58.49,
+      "chg_pct": -3.03,
       "history": [
-        59.59,
         59.55,
         59.35,
         59.52,
@@ -185,7 +184,8 @@
         58.76,
         58.71,
         58.68,
-        58.63
+        58.63,
+        58.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,11 +1009,18 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T10:36:35Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T10:21:19Z"
+      "ts": "2026-12-28T10:33:33Z"
     },
     {
       "tag": "CRYPTO",
@@ -1042,13 +1049,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T06:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
-      "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T04:50:19Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48246,
+    "last": 48127,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -3.17
+    "chg_pct": -3.21
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.34,
-    "WTI": 81.29,
-    "VIX": 17.08,
-    "asof": "2026-12-28T10:32:22Z"
+    "DXY": 106.36,
+    "WTI": 81.22,
+    "VIX": 17.13,
+    "asof": "2026-12-28T10:47:28Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T10:32:22Z",
+  "board_asof": "2026-12-28T10:47:28Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
