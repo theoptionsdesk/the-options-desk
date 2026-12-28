@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:01:47Z",
+  "generated_at": "2026-12-28T06:16:45Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48347,
-      "chg_pct": -1.78,
+      "last": 48358,
+      "chg_pct": -1.8,
       "history": [
-        49711,
         49711,
         49793,
         49585,
@@ -89,16 +88,16 @@
         48287,
         48313,
         48329,
-        48347
+        48347,
+        48358
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1555.04,
-      "chg_pct": -1.43,
+      "last": 1554.22,
+      "chg_pct": -1.47,
       "history": [
-        1589.08,
         1589.08,
         1589.76,
         1584.94,
@@ -137,16 +136,16 @@
         1554.94,
         1555.48,
         1555.67,
-        1555.04
+        1555.04,
+        1554.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.06,
-      "chg_pct": -1.45,
+      "last": 59.05,
+      "chg_pct": -1.52,
       "history": [
-        60.39,
         60.39,
         60.48,
         60.27,
@@ -185,7 +184,8 @@
         59.18,
         59.18,
         59.13,
-        59.06
+        59.06,
+        59.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1017,6 +1017,13 @@
     },
     {
       "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T06:00:00Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
       "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
       "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1056,13 +1063,6 @@
       "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
       "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T01:41:23Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-27T18:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48352,
+    "last": 48365,
     "high_24h": 50285,
-    "low_24h": 48233,
-    "chg_pct": -1.78
+    "low_24h": 48217,
+    "chg_pct": -1.8
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.34,
-    "WTI": 81.04,
+    "DXY": 106.32,
+    "WTI": 81.13,
     "VIX": 14.82,
-    "asof": "2026-12-28T06:01:47Z"
+    "asof": "2026-12-28T06:16:45Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T06:01:47Z",
+  "board_asof": "2026-12-28T06:16:45Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
