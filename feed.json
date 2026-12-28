@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:32:31Z",
+  "generated_at": "2026-12-28T11:47:30Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48295,
-      "chg_pct": -2.92,
+      "last": 48250,
+      "chg_pct": -3.16,
       "history": [
-        48693,
         48715,
         48661,
         48488,
@@ -89,16 +88,16 @@
         48127,
         48158,
         48323,
-        48295
+        48295,
+        48250
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1536.27,
-      "chg_pct": -3.43,
+      "last": 1535.48,
+      "chg_pct": -3.58,
       "history": [
-        1564.03,
         1563.49,
         1561.3,
         1558.14,
@@ -137,16 +136,16 @@
         1532.38,
         1533.48,
         1538.27,
-        1536.27
+        1536.27,
+        1535.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.69,
-      "chg_pct": -2.62,
+      "last": 58.68,
+      "chg_pct": -2.74,
       "history": [
-        59.49,
         59.46,
         59.32,
         59.1,
@@ -185,7 +184,8 @@
         58.49,
         58.54,
         58.78,
-        58.69
+        58.69,
+        58.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T11:39:47Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
       "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-28T06:00:01Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T06:00:00Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
       "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48294,
+    "last": 48259,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -2.89
+    "chg_pct": -3.14
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.38,
-    "WTI": 81.27,
-    "VIX": 17.16,
-    "asof": "2026-12-28T11:32:31Z"
+    "DXY": 106.4,
+    "WTI": 81.2,
+    "VIX": 17.15,
+    "asof": "2026-12-28T11:47:30Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T11:32:31Z",
+  "board_asof": "2026-12-28T11:47:30Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
