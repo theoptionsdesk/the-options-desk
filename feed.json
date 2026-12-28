@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:17:33Z",
+  "generated_at": "2026-12-28T12:32:34Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48142,
-      "chg_pct": -3.47,
+      "last": 48152,
+      "chg_pct": -3.13,
       "history": [
-        48488,
         48519,
         48515,
         48490,
@@ -89,16 +88,16 @@
         48295,
         48250,
         48118,
-        48142
+        48142,
+        48152
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1531.54,
-      "chg_pct": -4.06,
+      "last": 1530.7,
+      "chg_pct": -3.8,
       "history": [
-        1558.14,
         1559.26,
         1559.0,
         1560.82,
@@ -137,16 +136,16 @@
         1536.27,
         1535.48,
         1528.71,
-        1531.54
+        1531.54,
+        1530.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.52,
-      "chg_pct": -3.17,
+      "last": 58.57,
+      "chg_pct": -2.9,
       "history": [
-        59.1,
         59.14,
         59.18,
         59.2,
@@ -185,7 +184,8 @@
         58.69,
         58.68,
         58.49,
-        58.52
+        58.52,
+        58.57
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. closes Cuba airspace to commercial flights after attack",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "ts": "2026-12-28T12:25:14Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases",
+      "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
+      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T12:16:09Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
@@ -1044,25 +1058,11 @@
       "ts": "2026-12-28T11:00:01Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T10:36:35Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
       "summary": "The world\u2019s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
       "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
       "ts": "2026-12-28T06:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "ts": "2026-12-28T04:04:59Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48173,
+    "last": 48140,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -3.48
+    "chg_pct": -3.13
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.41,
-    "WTI": 80.99,
-    "VIX": 17.23,
-    "asof": "2026-12-28T12:17:33Z"
+    "DXY": 106.43,
+    "WTI": 81.04,
+    "VIX": 17.27,
+    "asof": "2026-12-28T12:32:34Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T12:17:33Z",
+  "board_asof": "2026-12-28T12:32:34Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
