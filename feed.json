@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:16:51Z",
+  "generated_at": "2026-12-28T07:32:12Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47981,
-      "chg_pct": -3.04,
+      "last": 47893,
+      "chg_pct": -3.18,
       "history": [
-        49642,
         49802,
         49626,
         49444,
@@ -89,16 +88,16 @@
         48383,
         48225,
         48358,
-        47981
+        47981,
+        47893
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1536.38,
-      "chg_pct": -3.1,
+      "last": 1531.45,
+      "chg_pct": -3.34,
       "history": [
-        1584.94,
         1591.05,
         1585.26,
         1580.79,
@@ -137,16 +136,16 @@
         1555.39,
         1546.24,
         1548.27,
-        1536.38
+        1536.38,
+        1531.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.45,
-      "chg_pct": -2.86,
+      "last": 58.23,
+      "chg_pct": -3.25,
       "history": [
-        60.24,
         60.45,
         60.19,
         59.95,
@@ -185,7 +184,8 @@
         59.13,
         58.91,
         58.93,
-        58.45
+        58.45,
+        58.23
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": "2026-12-28T07:21:25Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
       "summary": "The world\u2019s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
       "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-28T03:28:24Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "ts": "2026-12-28T02:29:02Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
       "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47981,
+    "last": 47893,
     "high_24h": 50285,
     "low_24h": 48195,
-    "chg_pct": -3.04
+    "chg_pct": -3.27
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.27,
-    "WTI": 81.24,
+    "DXY": 106.37,
+    "WTI": 80.93,
     "VIX": 14.82,
-    "asof": "2026-12-28T07:16:51Z"
+    "asof": "2026-12-28T07:32:12Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T07:16:51Z",
+  "board_asof": "2026-12-28T07:32:12Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
