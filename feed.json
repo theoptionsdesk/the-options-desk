@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:59:23Z",
+  "generated_at": "2026-12-28T22:14:27Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48641,
-      "chg_pct": -2.01,
+      "last": 48657,
+      "chg_pct": -2.29,
       "history": [
-        48824,
         48690,
         48607,
         48500,
@@ -89,16 +88,16 @@
         48652,
         48831,
         48730,
-        48641
+        48641,
+        48657
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1554.92,
-      "chg_pct": -1.88,
+      "last": 1557.96,
+      "chg_pct": -2.08,
       "history": [
-        1547.12,
         1542.39,
         1540.9,
         1539.45,
@@ -137,16 +136,16 @@
         1557.96,
         1563.49,
         1560.66,
-        1554.92
+        1554.92,
+        1557.96
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.23,
-      "chg_pct": -1.67,
+      "last": 59.29,
+      "chg_pct": -1.86,
       "history": [
-        59.2,
         59.04,
         58.94,
         58.82,
@@ -185,7 +184,8 @@
         59.37,
         59.62,
         59.35,
-        59.23
+        59.23,
+        59.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,14 @@
       "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
       "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
       "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "ts": "2026-12-28T21:20:46Z"
+      "ts": "2026-12-28T22:02:35Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T21:59:07Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
       "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T19:40:06Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "summary": "Central bank buying and ETF inflows have cushioned gold\u2019s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T19:17:10Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48648,
-    "high_24h": 49881,
+    "last": 48657,
+    "high_24h": 49615,
     "low_24h": 47719,
-    "chg_pct": -2.0
+    "chg_pct": -2.26
   },
   "macro": {
     "10Y": 5.04,
     "DXY": 106.43,
-    "WTI": 80.11,
+    "WTI": 80.12,
     "VIX": 15.43,
-    "asof": "2026-12-28T21:59:23Z"
+    "asof": "2026-12-28T22:14:27Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T21:59:23Z",
+  "board_asof": "2026-12-28T22:14:27Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
