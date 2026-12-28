@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:13:04Z",
+  "generated_at": "2026-12-28T14:23:26Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48582,
-      "chg_pct": -2.41,
+      "last": 48418,
+      "chg_pct": -2.66,
       "history": [
-        48329,
         48347,
         48358,
         48383,
@@ -89,16 +88,16 @@
         48813,
         48587,
         48565,
-        48582
+        48582,
+        48418
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1542.77,
-      "chg_pct": -3.16,
+      "last": 1536.31,
+      "chg_pct": -3.42,
       "history": [
-        1555.67,
         1555.04,
         1554.22,
         1555.39,
@@ -137,16 +136,16 @@
         1548.82,
         1541.51,
         1541.8,
-        1542.77
+        1542.77,
+        1536.31
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.1,
-      "chg_pct": -2.2,
+      "last": 58.88,
+      "chg_pct": -2.4,
       "history": [
-        59.13,
         59.06,
         59.05,
         59.13,
@@ -185,7 +184,8 @@
         59.28,
         59.05,
         59.04,
-        59.1
+        59.1,
+        58.88
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,10 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "ts": "2026-12-28T14:21:13Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "ts": "2026-12-28T14:07:55Z"
+      "ts": "2026-12-28T14:15:59Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": "2026-12-28T14:15:27Z"
     },
     {
       "tag": "MARKETS",
@@ -1030,25 +1044,11 @@
       "ts": "2026-12-28T13:48:41Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T13:45:44Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T13:30:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
-      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "ts": "2026-12-28T13:29:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48570,
+    "last": 48406,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -2.47
+    "chg_pct": -2.66
   },
   "macro": {
     "10Y": 5.02,
-    "DXY": 106.42,
-    "WTI": 80.93,
-    "VIX": 16.98,
-    "asof": "2026-12-28T14:13:04Z"
+    "DXY": 106.38,
+    "WTI": 81.04,
+    "VIX": 16.93,
+    "asof": "2026-12-28T14:23:26Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,96 +1104,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T14:13:04Z",
+  "board_asof": "2026-12-28T14:23:26Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "8:10 AM CT (premarket)",
+    "asof": "8:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 736.72,
-        "chg_pct": -0.38,
+        "price": 736.83,
+        "chg_pct": -0.36,
         "ref": 739.52,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 676.2,
-        "chg_pct": -0.47,
+        "price": 676.33,
+        "chg_pct": -0.45,
         "ref": 679.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 139.19,
-        "chg_pct": -1.07,
+        "price": 139.15,
+        "chg_pct": -1.1,
         "ref": 140.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 347.41,
-        "chg_pct": 0.53,
+        "price": 347.17,
+        "chg_pct": 0.46,
         "ref": 345.58,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 464.8,
-        "chg_pct": 0.03,
+        "price": 465.17,
+        "chg_pct": 0.11,
         "ref": 464.68,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 273.03,
-        "chg_pct": -0.3,
+        "price": 273.06,
+        "chg_pct": -0.29,
         "ref": 273.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 731.41,
-        "chg_pct": -0.56,
+        "price": 731.89,
+        "chg_pct": -0.49,
         "ref": 735.51,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 289.22,
-        "chg_pct": -0.92,
+        "price": 289.54,
+        "chg_pct": -0.82,
         "ref": 291.92,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 396.3,
-        "chg_pct": 0.07,
+        "price": 397.2,
+        "chg_pct": 0.3,
         "ref": 396.01,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 388.29,
-        "chg_pct": -1.16,
+        "price": 388.22,
+        "chg_pct": -1.17,
         "ref": 392.83,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 440.5,
-        "chg_pct": -1.4,
+        "price": 441.42,
+        "chg_pct": -1.2,
         "ref": 446.77,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 740.47,
-          "dist": 3.75
+          "dist": 3.64
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 739.52,
-          "dist": 2.8
+          "dist": 2.69
         },
         {
           "key": "PMH",
           "name": "Premarket high",
-          "px": 736.91,
+          "px": 737.02,
           "dist": 0.19
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 736.28,
-          "dist": -0.44
+          "dist": -0.55
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.09,
-          "dist": -1.63
+          "dist": -1.74
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 683.49,
-          "dist": 7.29
+          "dist": 7.16
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 680.84,
-          "dist": 4.64
+          "dist": 4.51
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 679.4,
-          "dist": 3.2
+          "dist": 3.07
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 678.54,
-          "dist": 2.34
+          "dist": 2.21
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 672.76,
-          "dist": -3.44
+          "dist": -3.57
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "8:10 AM CT",
+    "asof": "8:20 AM CT",
     "notes": [
       {
-        "t": "8:10 AM CT",
+        "t": "8:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 736.72 (-0.38%), QQQ 676.20 (-0.47%) vs yesterday's close. Range so far: SPY 735.09-736.91, QQQ 672.76-680.84. Leaders: 3 of 9 green; up most AAPL +0.53%, AVGO +0.07%; down most SMH -1.40%, TSLA -1.16%."
+        "text": "Premarket: SPY 736.83 (-0.36%), QQQ 676.33 (-0.45%) vs yesterday's close. Range so far: SPY 735.09-737.02, QQQ 672.76-680.84. Leaders: 3 of 9 green; up most AAPL +0.46%, AVGO +0.30%; down most SMH -1.20%, TSLA -1.17%."
       }
     ]
   },
