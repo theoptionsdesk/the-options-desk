@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:01:35Z",
+  "generated_at": "2026-12-28T04:16:34Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48572,
-      "chg_pct": -1.44,
+      "last": 48414,
+      "chg_pct": -1.83,
       "history": [
-        50127,
         50214,
         50153,
         50193,
@@ -89,16 +88,16 @@
         48519,
         48515,
         48490,
-        48572
+        48572,
+        48414
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1564.11,
-      "chg_pct": -0.93,
+      "last": 1559.42,
+      "chg_pct": -1.28,
       "history": [
-        1607.99,
         1609.54,
         1607.52,
         1607.63,
@@ -137,16 +136,16 @@
         1559.26,
         1559.0,
         1560.82,
-        1564.11
+        1564.11,
+        1559.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.36,
-      "chg_pct": -0.76,
+      "last": 59.22,
+      "chg_pct": -1.17,
       "history": [
-        61.11,
         61.24,
         61.12,
         61.13,
@@ -185,7 +184,8 @@
         59.14,
         59.18,
         59.2,
-        59.36
+        59.36,
+        59.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "ts": "2026-12-28T04:04:59Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "summary": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -1035,13 +1042,6 @@
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "ts": "2026-12-28T02:01:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
-      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "ts": "2026-12-28T01:54:58Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48566,
+    "last": 48405,
     "high_24h": 50285,
     "low_24h": 48432,
-    "chg_pct": -1.47
+    "chg_pct": -1.85
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.29,
-    "WTI": 80.94,
+    "DXY": 106.35,
+    "WTI": 81.05,
     "VIX": 14.82,
-    "asof": "2026-12-28T04:01:35Z"
+    "asof": "2026-12-28T04:16:34Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T04:01:35Z",
+  "board_asof": "2026-12-28T04:16:34Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
