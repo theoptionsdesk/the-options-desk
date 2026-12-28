@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:02:19Z",
+  "generated_at": "2026-12-28T10:17:24Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48300,
-      "chg_pct": -2.77,
+      "last": 48278,
+      "chg_pct": -2.96,
       "history": [
-        49193,
         49235,
         48986,
         48964,
@@ -89,16 +88,16 @@
         48148,
         48327,
         48288,
-        48300
+        48300,
+        48278
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1535.66,
-      "chg_pct": -3.62,
+      "last": 1533.89,
+      "chg_pct": -3.7,
       "history": [
-        1575.72,
         1578.01,
         1569.86,
         1568.54,
@@ -137,16 +136,16 @@
         1532.24,
         1536.57,
         1535.22,
-        1535.66
+        1535.66,
+        1533.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.71,
-      "chg_pct": -2.68,
+      "last": 58.68,
+      "chg_pct": -2.72,
       "history": [
-        59.76,
         59.87,
         59.59,
         59.55,
@@ -185,7 +184,8 @@
         58.59,
         58.81,
         58.76,
-        58.71
+        58.71,
+        58.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1013,7 +1013,14 @@
       "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T09:51:42Z"
+      "ts": "2026-12-28T10:16:06Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+      "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T10:02:14Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "ts": "2026-12-28T03:51:54Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "summary": "Bitcoin has fallen between Christmas and New Year\u2019s Eve in seven out of the past 10 years.",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T03:28:24Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48300,
+    "last": 48278,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -2.85
+    "chg_pct": -2.96
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.38,
-    "WTI": 81.18,
-    "VIX": 17.19,
-    "asof": "2026-12-28T10:02:19Z"
+    "DXY": 106.36,
+    "WTI": 81.15,
+    "VIX": 17.1,
+    "asof": "2026-12-28T10:17:24Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T10:02:19Z",
+  "board_asof": "2026-12-28T10:17:24Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
