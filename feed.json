@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:02:20Z",
+  "generated_at": "2026-12-28T08:17:20Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47973,
-      "chg_pct": -3.2,
+      "last": 47964,
+      "chg_pct": -3.34,
       "history": [
-        49195,
         49134,
         49150,
         49233,
@@ -89,16 +88,16 @@
         47758,
         47758,
         47912,
-        47973
+        47973,
+        47964
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1530.04,
-      "chg_pct": -3.74,
+      "last": 1529.37,
+      "chg_pct": -3.93,
       "history": [
-        1575.69,
         1573.29,
         1573.78,
         1577.38,
@@ -137,16 +136,16 @@
         1524.28,
         1524.28,
         1528.68,
-        1530.04
+        1530.04,
+        1529.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.43,
-      "chg_pct": -2.95,
+      "last": 58.45,
+      "chg_pct": -2.99,
       "history": [
-        59.72,
         59.5,
         59.63,
         59.76,
@@ -185,7 +184,8 @@
         58.12,
         58.12,
         58.37,
-        58.43
+        58.43,
+        58.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.02,
+        504.03,
         503.9,
         504.18,
         504.22,
@@ -1013,7 +1013,7 @@
       "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T07:49:31Z"
+      "ts": "2026-12-28T08:06:21Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47973,
+    "last": 47978,
     "high_24h": 50285,
-    "low_24h": 48195,
-    "chg_pct": -3.22
+    "low_24h": 47719,
+    "chg_pct": -3.28
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.39,
-    "WTI": 82.02,
+    "DXY": 106.41,
+    "WTI": 81.02,
     "VIX": 14.82,
-    "asof": "2026-12-28T08:02:20Z"
+    "asof": "2026-12-28T08:17:20Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T08:02:20Z",
+  "board_asof": "2026-12-28T08:17:20Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
