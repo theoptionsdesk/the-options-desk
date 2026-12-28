@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:32:11Z",
+  "generated_at": "2026-12-28T08:47:11Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47949,
-      "chg_pct": -3.48,
+      "last": 48142,
+      "chg_pct": -3.23,
       "history": [
-        49150,
         49233,
         49054,
         49192,
@@ -89,16 +88,16 @@
         47912,
         47973,
         47964,
-        47949
+        47949,
+        48142
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1529.74,
-      "chg_pct": -4.11,
+      "last": 1535.14,
+      "chg_pct": -3.85,
       "history": [
-        1573.78,
         1577.38,
         1573.07,
         1577.22,
@@ -137,16 +136,16 @@
         1528.68,
         1530.04,
         1529.37,
-        1529.74
+        1529.74,
+        1535.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.39,
-      "chg_pct": -3.41,
+      "last": 58.63,
+      "chg_pct": -3.04,
       "history": [
-        59.63,
         59.76,
         59.52,
         59.7,
@@ -185,7 +184,8 @@
         58.37,
         58.43,
         58.45,
-        58.39
+        58.39,
+        58.63
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
+      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T08:33:45Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
@@ -1056,13 +1063,6 @@
       "summary": "Bitcoin has fallen between Christmas and New Year\u2019s Eve in seven out of the past 10 years.",
       "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T03:28:24Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
-      "summary": "Crypto hackers didn\u2019t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T01:41:23Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47949,
+    "last": 48142,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -3.48
+    "chg_pct": -3.23
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.38,
-    "WTI": 81.15,
-    "VIX": 17.13,
-    "asof": "2026-12-28T08:32:11Z"
+    "DXY": 106.4,
+    "WTI": 80.87,
+    "VIX": 17.14,
+    "asof": "2026-12-28T08:47:11Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T08:32:11Z",
+  "board_asof": "2026-12-28T08:47:11Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
