@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T05:46:41Z",
+  "generated_at": "2026-12-28T06:01:47Z",
   "session": {
-    "day_label": "SUN",
-    "market_state": "WEEKEND",
-    "next_open": "MON 8:30 CT",
+    "day_label": "MON",
+    "market_state": "CLOSED",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-28T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48329,
-      "chg_pct": -1.83,
+      "last": 48347,
+      "chg_pct": -1.78,
       "history": [
-        50010,
         49711,
         49711,
         49793,
@@ -89,16 +88,16 @@
         48313,
         48287,
         48313,
-        48329
+        48329,
+        48347
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1555.67,
-      "chg_pct": -1.42,
+      "last": 1555.04,
+      "chg_pct": -1.43,
       "history": [
-        1600.63,
         1589.08,
         1589.08,
         1589.76,
@@ -137,16 +136,16 @@
         1557.45,
         1554.94,
         1555.48,
-        1555.67
+        1555.67,
+        1555.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.13,
-      "chg_pct": -1.4,
+      "last": 59.06,
+      "chg_pct": -1.45,
       "history": [
-        60.74,
         60.39,
         60.39,
         60.48,
@@ -185,7 +184,8 @@
         59.22,
         59.18,
         59.18,
-        59.13
+        59.13,
+        59.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
+      "summary": "The world\u2019s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+      "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "ts": "2026-12-28T06:00:01Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
       "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
@@ -1042,13 +1049,6 @@
       "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "ts": "2026-12-28T02:29:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "ts": "2026-12-28T02:01:54Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48318,
+    "last": 48352,
     "high_24h": 50285,
     "low_24h": 48233,
-    "chg_pct": -1.83
+    "chg_pct": -1.78
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.34,
-    "WTI": 81.05,
+    "WTI": 81.04,
     "VIX": 14.82,
-    "asof": "2026-12-28T05:46:41Z"
+    "asof": "2026-12-28T06:01:47Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T05:46:41Z",
+  "board_asof": "2026-12-28T06:01:47Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
