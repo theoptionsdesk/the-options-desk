@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:14:19Z",
+  "generated_at": "2026-12-28T21:29:21Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48652,
-      "chg_pct": -2.29,
+      "last": 48831,
+      "chg_pct": -1.53,
       "history": [
-        48507,
         48467,
         48549,
         48824,
@@ -89,16 +88,16 @@
         48564,
         48544,
         48643,
-        48652
+        48652,
+        48831
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1557.96,
-      "chg_pct": -2.03,
+      "last": 1563.49,
+      "chg_pct": -1.36,
       "history": [
-        1538.63,
         1537.1,
         1539.24,
         1547.12,
@@ -137,16 +136,16 @@
         1550.92,
         1550.54,
         1555.22,
-        1557.96
+        1557.96,
+        1563.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.37,
-      "chg_pct": -1.83,
+      "last": 59.62,
+      "chg_pct": -1.08,
       "history": [
-        58.96,
         58.9,
         58.94,
         59.2,
@@ -185,7 +184,8 @@
         59.22,
         59.13,
         59.28,
-        59.37
+        59.37,
+        59.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -232,7 +232,7 @@
         738.3,
         738.03,
         737.85,
-        738.72,
+        738.65,
         738.64
       ],
       "status": "watching",
@@ -287,7 +287,7 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 504.07,
+      "last": 504.08,
       "chg_pct": -0.09,
       "history": [
         504.41,
@@ -328,17 +328,16 @@
         504.07,
         503.77,
         503.6,
-        504.08,
-        504.07
+        504.06,
+        504.08
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
     },
     "IWM": {
-      "last": 267.22,
+      "last": 267.21,
       "chg_pct": -0.32,
       "history": [
-        266.98,
         266.96,
         266.83,
         266.92,
@@ -377,14 +376,15 @@
         266.76,
         266.75,
         266.77,
-        267.22
+        267.22,
+        267.21
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     },
     "VIXY": {
-      "last": 16.91,
-      "chg_pct": -3.43,
+      "last": 16.9,
+      "chg_pct": -3.48,
       "history": [
         17.21,
         17.21,
@@ -424,8 +424,8 @@
         17.01,
         16.97,
         16.93,
-        16.92,
-        16.91
+        16.91,
+        16.9
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -959,10 +959,9 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.31,
-      "chg_pct": 0.37,
+      "last": 62.3,
+      "chg_pct": 0.35,
       "history": [
-        62.22,
         62.26,
         62.28,
         62.33,
@@ -1001,13 +1000,28 @@
         62.22,
         62.22,
         62.19,
-        62.31
+        62.32,
+        62.3
       ],
       "status": "watching",
       "why": "On the list. No ticket."
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "ts": "2026-12-28T21:20:46Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers.",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T21:14:45Z"
+    },
     {
       "tag": "CRYPTO",
       "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
@@ -1049,20 +1063,6 @@
       "summary": "Central bank buying and ETF inflows have cushioned gold\u2019s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
       "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T19:17:10Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "ts": "2026-12-28T19:13:57Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T16:43:29Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48659,
+    "last": 48837,
     "high_24h": 49881,
     "low_24h": 47719,
-    "chg_pct": -2.29
+    "chg_pct": -1.55
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.45,
-    "WTI": 80.2,
-    "VIX": 15.44,
-    "asof": "2026-12-28T21:14:19Z"
+    "DXY": 106.43,
+    "WTI": 80.19,
+    "VIX": 15.43,
+    "asof": "2026-12-28T21:29:21Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T21:14:19Z",
+  "board_asof": "2026-12-28T21:29:21Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
