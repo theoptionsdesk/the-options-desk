@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:47:30Z",
+  "generated_at": "2026-12-28T12:02:50Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48250,
-      "chg_pct": -3.16,
+      "last": 48118,
+      "chg_pct": -3.74,
       "history": [
-        48715,
         48661,
         48488,
         48519,
@@ -89,16 +88,16 @@
         48158,
         48323,
         48295,
-        48250
+        48250,
+        48118
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1535.48,
-      "chg_pct": -3.58,
+      "last": 1528.71,
+      "chg_pct": -4.34,
       "history": [
-        1563.49,
         1561.3,
         1558.14,
         1559.26,
@@ -137,16 +136,16 @@
         1533.48,
         1538.27,
         1536.27,
-        1535.48
+        1535.48,
+        1528.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.68,
-      "chg_pct": -2.74,
+      "last": 58.49,
+      "chg_pct": -3.42,
       "history": [
-        59.46,
         59.32,
         59.1,
         59.14,
@@ -185,7 +184,8 @@
         58.54,
         58.78,
         58.69,
-        58.68
+        58.68,
+        58.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
+      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "ts": "2026-12-28T12:01:42Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
       "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
@@ -1021,13 +1028,6 @@
       "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
       "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
       "ts": "2026-12-28T11:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "ts": "2026-12-28T10:52:09Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48259,
+    "last": 48116,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -3.14
+    "chg_pct": -3.76
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.4,
-    "WTI": 81.2,
-    "VIX": 17.15,
-    "asof": "2026-12-28T11:47:30Z"
+    "DXY": 106.39,
+    "WTI": 81.19,
+    "VIX": 17.2,
+    "asof": "2026-12-28T12:02:50Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T11:47:30Z",
+  "board_asof": "2026-12-28T12:02:50Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
