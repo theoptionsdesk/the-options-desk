@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:45:56Z",
+  "generated_at": "2026-12-28T00:01:04Z",
   "session": {
     "day_label": "SUN",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49150,
-      "chg_pct": -0.27,
+      "last": 49233,
+      "chg_pct": -0.14,
       "history": [
-        49830,
         49764,
         49764,
         49913,
@@ -89,16 +88,16 @@
         49538,
         49195,
         49134,
-        49150
+        49150,
+        49233
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.78,
-      "chg_pct": -0.27,
+      "last": 1577.38,
+      "chg_pct": -0.04,
       "history": [
-        1594.62,
         1592.0,
         1592.0,
         1595.35,
@@ -137,16 +136,16 @@
         1586.13,
         1575.69,
         1573.29,
-        1573.78
+        1573.78,
+        1577.38
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.63,
-      "chg_pct": -0.59,
+      "last": 59.76,
+      "chg_pct": -0.27,
       "history": [
-        60.43,
         60.42,
         60.42,
         60.58,
@@ -185,7 +184,8 @@
         60.08,
         59.72,
         59.5,
-        59.63
+        59.63,
+        59.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -307,7 +307,7 @@
         504.4,
         504.36,
         504.33,
-        504.03,
+        504.02,
         503.9,
         504.18,
         504.22,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Asia\u2019s year in review: Who had it best \u2014 and who had it worst \u2014 in 2026",
+      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "ts": "2026-12-27T23:54:57Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says he will let export-control bill become law without his signature",
       "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
@@ -1042,13 +1049,6 @@
       "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
       "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-27T14:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-      "ts": "2026-12-27T13:42:06Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49152,
+    "last": 49253,
     "high_24h": 50285,
     "low_24h": 49119,
-    "chg_pct": -0.28
+    "chg_pct": -0.04
   },
   "macro": {
     "10Y": 5.03,
     "DXY": 106.15,
-    "WTI": 80.45,
+    "WTI": 80.36,
     "VIX": 14.82,
-    "asof": "2026-12-27T23:45:56Z"
+    "asof": "2026-12-28T00:01:04Z"
   },
   "pulse": null,
   "today_label": "Fri 12/25",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-27T23:45:56Z",
+  "board_asof": "2026-12-28T00:01:04Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
