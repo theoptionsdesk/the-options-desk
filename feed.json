@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:02:41Z",
+  "generated_at": "2026-12-28T13:12:59Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48283,
-      "chg_pct": -3.0,
+      "last": 48311,
+      "chg_pct": -3.03,
       "history": [
-        48490,
         48572,
         48414,
         48280,
@@ -89,16 +88,16 @@
         48142,
         48152,
         48304,
-        48283
+        48283,
+        48311
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1534.24,
-      "chg_pct": -3.64,
+      "last": 1536.33,
+      "chg_pct": -3.6,
       "history": [
-        1560.82,
         1564.11,
         1559.42,
         1555.17,
@@ -137,16 +136,16 @@
         1531.54,
         1530.7,
         1533.95,
-        1534.24
+        1534.24,
+        1536.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.79,
-      "chg_pct": -2.74,
+      "last": 58.85,
+      "chg_pct": -2.61,
       "history": [
-        59.2,
         59.36,
         59.22,
         59.0,
@@ -185,7 +184,8 @@
         58.52,
         58.57,
         58.8,
-        58.79
+        58.79,
+        58.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
+      "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-28T13:02:24Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "U.S. closes Cuba airspace to commercial flights after attack",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
@@ -1042,13 +1049,6 @@
       "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
       "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T11:56:31Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T11:39:47Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48286,
+    "last": 48318,
     "high_24h": 50285,
     "low_24h": 47719,
-    "chg_pct": -3.0
+    "chg_pct": -3.02
   },
   "macro": {
     "10Y": 5.03,
-    "DXY": 106.39,
-    "WTI": 80.91,
-    "VIX": 17.28,
-    "asof": "2026-12-28T13:02:41Z"
+    "DXY": 106.36,
+    "WTI": 80.92,
+    "VIX": 17.08,
+    "asof": "2026-12-28T13:12:59Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,96 +1104,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-28T13:02:41Z",
+  "board_asof": "2026-12-28T13:12:59Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:00 AM CT (premarket)",
+    "asof": "7:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 735.96,
-        "chg_pct": -0.48,
+        "price": 735.37,
+        "chg_pct": -0.56,
         "ref": 739.52,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "QQQ",
-        "price": 674.39,
-        "chg_pct": -0.74,
+        "price": 673.8,
+        "chg_pct": -0.82,
         "ref": 679.4,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 138.71,
-        "chg_pct": -1.41,
+        "price": 138.78,
+        "chg_pct": -1.36,
         "ref": 140.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AAPL",
-        "price": 346.37,
-        "chg_pct": 0.23,
+        "price": 346.26,
+        "chg_pct": 0.2,
         "ref": 345.58,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 463.99,
-        "chg_pct": -0.15,
+        "price": 463.33,
+        "chg_pct": -0.29,
         "ref": 464.68,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AMZN",
-        "price": 271.75,
-        "chg_pct": -0.77,
+        "price": 271.4,
+        "chg_pct": -0.89,
         "ref": 273.85,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 727.7,
-        "chg_pct": -1.06,
+        "price": 726.95,
+        "chg_pct": -1.16,
         "ref": 735.51,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 288.3,
-        "chg_pct": -1.24,
+        "price": 287.92,
+        "chg_pct": -1.37,
         "ref": 291.92,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 394.5,
-        "chg_pct": -0.38,
+        "price": 394.0,
+        "chg_pct": -0.51,
         "ref": 396.01,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 386.69,
-        "chg_pct": -1.56,
+        "price": 386.39,
+        "chg_pct": -1.64,
         "ref": 392.83,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 439.4,
-        "chg_pct": -1.65,
+        "price": 439.29,
+        "chg_pct": -1.67,
         "ref": 446.77,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 740.47,
-          "dist": 4.51
+          "dist": 5.1
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 739.52,
-          "dist": 3.56
+          "dist": 4.15
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 736.7,
-          "dist": 0.74
+          "dist": 1.33
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 736.28,
-          "dist": 0.32
+          "dist": 0.91
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 735.09,
-          "dist": -0.87
+          "dist": -0.28
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 683.49,
-          "dist": 9.1
+          "dist": 9.69
+        },
+        {
+          "key": "PMH",
+          "name": "Premarket high",
+          "px": 680.84,
+          "dist": 7.04
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 679.4,
-          "dist": 5.01
+          "dist": 5.6
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 678.54,
-          "dist": 4.15
-        },
-        {
-          "key": "PMH",
-          "name": "Premarket high",
-          "px": 675.0,
-          "dist": 0.61
+          "dist": 4.74
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 672.76,
-          "dist": -1.63
+          "dist": -1.04
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-28",
     "phase": "premarket",
-    "asof": "7:00 AM CT",
+    "asof": "7:10 AM CT",
     "notes": [
       {
-        "t": "7:00 AM CT",
+        "t": "7:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 735.96 (-0.48%), QQQ 674.39 (-0.74%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-675.00. Leaders: 1 of 9 green; up most AAPL +0.23%; down most SMH -1.65%, TSLA -1.56%."
+        "text": "Premarket: SPY 735.37 (-0.56%), QQQ 673.80 (-0.82%) vs yesterday's close. Range so far: SPY 735.09-736.70, QQQ 672.76-680.84. Leaders: 1 of 9 green; up most AAPL +0.20%; down most SMH -1.67%, TSLA -1.64%."
       }
     ]
   },
