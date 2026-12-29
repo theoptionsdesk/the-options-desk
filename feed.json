@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:14:37Z",
+  "generated_at": "2026-12-29T00:29:36Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48934,
-      "chg_pct": -0.23,
+      "last": 48945,
+      "chg_pct": -0.58,
       "history": [
-        48597,
         48569,
         48595,
         48609,
@@ -89,16 +88,16 @@
         48786,
         49013,
         48989,
-        48934
+        48934,
+        48945
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1570.55,
-      "chg_pct": -0.16,
+      "last": 1571.27,
+      "chg_pct": -0.43,
       "history": [
-        1546.63,
         1544.14,
         1546.23,
         1545.06,
@@ -137,16 +136,16 @@
         1563.96,
         1573.88,
         1573.56,
-        1570.55
+        1570.55,
+        1571.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.88,
-      "chg_pct": 0.63,
+      "last": 59.8,
+      "chg_pct": 0.14,
       "history": [
-        59.09,
         59.07,
         59.19,
         59.12,
@@ -185,7 +184,8 @@
         59.74,
         60.02,
         60.02,
-        59.88
+        59.88,
+        59.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "ts": "2026-12-29T00:21:14Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO\u2019s rsETH, the token at the center of April\u2019s $292 million exploit.",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T00:20:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
       "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
@@ -1049,20 +1063,6 @@
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
       "ts": "2026-12-28T20:02:19Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "ts": "2026-12-28T19:56:55Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T19:40:06Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48941,
+    "last": 48933,
     "high_24h": 49371,
     "low_24h": 47719,
-    "chg_pct": -0.23
+    "chg_pct": -0.56
   },
   "macro": {
     "10Y": 5.04,
     "DXY": 106.42,
-    "WTI": 80.12,
+    "WTI": 80.05,
     "VIX": 15.43,
-    "asof": "2026-12-29T00:14:37Z"
+    "asof": "2026-12-29T00:29:36Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T00:14:37Z",
+  "board_asof": "2026-12-29T00:29:36Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
