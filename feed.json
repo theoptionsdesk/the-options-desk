@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:00:15Z",
+  "generated_at": "2026-12-29T04:15:18Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49086,
-      "chg_pct": 1.06,
+      "last": 49190,
+      "chg_pct": 1.61,
       "history": [
-        48506,
         48512,
         48519,
         48588,
@@ -89,16 +88,16 @@
         48906,
         49102,
         49117,
-        49086
+        49086,
+        49190
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1581.49,
-      "chg_pct": 1.11,
+      "last": 1581.21,
+      "chg_pct": 1.4,
       "history": [
-        1546.19,
         1547.15,
         1547.66,
         1549.41,
@@ -137,16 +136,16 @@
         1576.31,
         1582.3,
         1582.65,
-        1581.49
+        1581.49,
+        1581.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.17,
-      "chg_pct": 1.35,
+      "last": 60.16,
+      "chg_pct": 1.6,
       "history": [
-        59.14,
         59.16,
         59.17,
         59.24,
@@ -185,7 +184,8 @@
         60.02,
         60.28,
         60.32,
-        60.17
+        60.17,
+        60.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "ts": "2026-12-29T03:59:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to the test",
       "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
@@ -1028,13 +1035,6 @@
       "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
       "ts": "2026-12-29T02:47:37Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "ts": "2026-12-29T01:13:25Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49092,
-    "high_24h": 49147,
+    "last": 49165,
+    "high_24h": 49153,
     "low_24h": 47719,
-    "chg_pct": 1.06
+    "chg_pct": 1.54
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.45,
-    "WTI": 80.82,
+    "DXY": 106.44,
+    "WTI": 80.9,
     "VIX": 15.43,
-    "asof": "2026-12-29T04:00:15Z"
+    "asof": "2026-12-29T04:15:18Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T04:00:15Z",
+  "board_asof": "2026-12-29T04:15:18Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
