@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:00:21Z",
+  "generated_at": "2026-12-29T05:30:24Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49180,
-      "chg_pct": 1.8,
+      "last": 49103,
+      "chg_pct": 1.66,
       "history": [
-        48654,
         48661,
         48591,
         48564,
@@ -89,16 +88,16 @@
         49190,
         49179,
         49170,
-        49180
+        49180,
+        49103
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1581.72,
-      "chg_pct": 1.58,
+      "last": 1581.0,
+      "chg_pct": 1.68,
       "history": [
-        1552.57,
         1553.49,
         1550.98,
         1550.92,
@@ -137,16 +136,16 @@
         1581.21,
         1580.23,
         1580.87,
-        1581.72
+        1581.72,
+        1581.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.19,
-      "chg_pct": 1.65,
+      "last": 60.18,
+      "chg_pct": 1.73,
       "history": [
-        59.44,
         59.47,
         59.33,
         59.22,
@@ -185,7 +184,8 @@
         60.16,
         60.14,
         60.16,
-        60.19
+        60.19,
+        60.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "ts": "2026-12-29T05:17:31Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T04:57:30Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
       "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
       "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
       "ts": "2026-12-29T04:42:42Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "ts": "2026-12-29T03:59:33Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers.",
       "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T21:14:45Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "summary": "The contribution could reduce Aave\u2019s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T20:56:12Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49215,
-    "high_24h": 49153,
+    "last": 49108,
+    "high_24h": 49237,
     "low_24h": 47719,
-    "chg_pct": 1.88
+    "chg_pct": 1.65
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.43,
-    "WTI": 80.8,
+    "DXY": 106.45,
+    "WTI": 80.96,
     "VIX": 15.43,
-    "asof": "2026-12-29T05:00:21Z"
+    "asof": "2026-12-29T05:30:24Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T05:00:21Z",
+  "board_asof": "2026-12-29T05:30:24Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
