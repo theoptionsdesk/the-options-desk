@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:31:38Z",
+  "generated_at": "2026-12-29T12:46:48Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48352,
-      "chg_pct": 0.42,
+      "last": 48273,
+      "chg_pct": -0.06,
       "history": [
-        49102,
         49117,
         49086,
         49190,
@@ -89,16 +88,16 @@
         48287,
         48251,
         48294,
-        48352
+        48352,
+        48273
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1549.18,
-      "chg_pct": 1.21,
+      "last": 1546.11,
+      "chg_pct": 0.79,
       "history": [
-        1582.3,
         1582.65,
         1581.49,
         1581.21,
@@ -137,16 +136,16 @@
         1548.25,
         1547.76,
         1548.17,
-        1549.18
+        1549.18,
+        1546.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.5,
-      "chg_pct": 1.58,
+      "last": 59.46,
+      "chg_pct": 1.13,
       "history": [
-        60.28,
         60.32,
         60.17,
         60.16,
@@ -185,7 +184,8 @@
         59.54,
         59.51,
         59.48,
-        59.5
+        59.5,
+        59.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Treasury yields rise as investors await Fed Minutes",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "ts": "2026-12-29T12:46:43Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
       "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
@@ -1056,13 +1063,6 @@
       "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
       "ts": "2026-12-29T10:23:53Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": "2026-12-29T09:55:34Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48348,
+    "last": 48270,
     "high_24h": 49237,
     "low_24h": 48153,
-    "chg_pct": 0.42
+    "chg_pct": -0.06
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.42,
-    "WTI": 80.01,
-    "VIX": 16.0,
-    "asof": "2026-12-29T12:31:38Z"
+    "DXY": 106.44,
+    "WTI": 79.93,
+    "VIX": 15.9,
+    "asof": "2026-12-29T12:46:48Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T12:31:38Z",
+  "board_asof": "2026-12-29T12:46:48Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
