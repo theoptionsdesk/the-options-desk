@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:46:17Z",
+  "generated_at": "2026-12-29T09:47:52Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48622,
-      "chg_pct": 0.68,
+      "last": 48607,
+      "chg_pct": 0.59,
       "history": [
-        48987,
         48966,
         48930,
         49117,
@@ -89,16 +88,16 @@
         48634,
         48769,
         48743,
-        48622
+        48622,
+        48607
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1556.94,
-      "chg_pct": 1.41,
+      "last": 1556.54,
+      "chg_pct": 1.33,
       "history": [
-        1572.77,
         1571.75,
         1569.41,
         1578.58,
@@ -137,16 +136,16 @@
         1559.11,
         1561.51,
         1560.99,
-        1556.94
+        1556.94,
+        1556.54
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.75,
-      "chg_pct": 1.68,
+      "last": 59.73,
+      "chg_pct": 1.6,
       "history": [
-        59.89,
         59.88,
         59.77,
         60.03,
@@ -185,7 +184,8 @@
         59.82,
         59.94,
         59.93,
-        59.75
+        59.75,
+        59.73
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.11,
+        737.12,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.81,
+        266.8,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.73,
+        385.68,
         385.83
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "summary": "Lido\u2019s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T09:42:18Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Treasury yields rise as investors await Fed Minutes",
       "summary": "",
@@ -1056,13 +1063,6 @@
       "summary": "Nearly two-thirds of the loans are backed by Kelp DAO\u2019s rsETH, the token at the center of April\u2019s $292 million exploit.",
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T00:20:45Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T21:59:07Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48647,
+    "last": 48627,
     "high_24h": 49237,
     "low_24h": 48084,
-    "chg_pct": 0.74
+    "chg_pct": 0.63
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.34,
-    "WTI": 81.0,
-    "VIX": 15.8,
-    "asof": "2026-12-29T09:46:17Z"
+    "DXY": 106.37,
+    "WTI": 81.03,
+    "VIX": 15.78,
+    "asof": "2026-12-29T09:47:52Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T09:46:17Z",
+  "board_asof": "2026-12-29T09:47:52Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
