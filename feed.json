@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:59:55Z",
+  "generated_at": "2026-12-29T01:15:19Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48930,
-      "chg_pct": -0.54,
+      "last": 49117,
+      "chg_pct": -0.28,
       "history": [
-        48572,
         48536,
         48583,
         48500,
@@ -89,16 +88,16 @@
         48945,
         48987,
         48966,
-        48930
+        48930,
+        49117
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1569.41,
-      "chg_pct": -0.4,
+      "last": 1578.58,
+      "chg_pct": 0.14,
       "history": [
-        1543.49,
         1541.55,
         1543.31,
         1541.23,
@@ -137,16 +136,16 @@
         1571.27,
         1572.77,
         1571.75,
-        1569.41
+        1569.41,
+        1578.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.77,
-      "chg_pct": 0.0,
+      "last": 60.03,
+      "chg_pct": 0.34,
       "history": [
-        59.02,
         59.03,
         59.15,
         59.06,
@@ -185,7 +184,8 @@
         59.8,
         59.89,
         59.88,
-        59.77
+        59.77,
+        60.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1013,7 +1013,7 @@
       "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "ts": "2026-12-29T00:43:42Z"
+      "ts": "2026-12-29T01:13:25Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48930,
-    "high_24h": 49371,
+    "last": 49088,
+    "high_24h": 49132,
     "low_24h": 47719,
-    "chg_pct": -0.56
+    "chg_pct": -0.15
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.36,
-    "WTI": 80.11,
+    "DXY": 106.34,
+    "WTI": 80.43,
     "VIX": 15.43,
-    "asof": "2026-12-29T00:59:55Z"
+    "asof": "2026-12-29T01:15:19Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T00:59:55Z",
+  "board_asof": "2026-12-29T01:15:19Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
