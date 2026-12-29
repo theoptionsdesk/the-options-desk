@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:11:44Z",
+  "generated_at": "2026-12-29T13:21:44Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48331,
-      "chg_pct": 0.04,
+      "last": 48254,
+      "chg_pct": -0.24,
       "history": [
-        49190,
         49179,
         49170,
         49180,
@@ -89,16 +88,16 @@
         48352,
         48273,
         48325,
-        48331
+        48331,
+        48254
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1549.64,
-      "chg_pct": 0.86,
+      "last": 1548.62,
+      "chg_pct": 0.7,
       "history": [
-        1581.21,
         1580.23,
         1580.87,
         1581.72,
@@ -137,16 +136,16 @@
         1549.18,
         1546.11,
         1548.54,
-        1549.64
+        1549.64,
+        1548.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.57,
-      "chg_pct": 1.19,
+      "last": 59.51,
+      "chg_pct": 1.02,
       "history": [
-        60.16,
         60.14,
         60.16,
         60.19,
@@ -185,7 +184,8 @@
         59.5,
         59.46,
         59.55,
-        59.57
+        59.57,
+        59.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,24 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+      "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+      "ts": "2026-12-29T13:16:12Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Cuba posed \u2018direct threat to our homeland\u2019, says Trump after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": "2026-12-29T13:11:50Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
       "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "ts": "2026-12-29T13:09:44Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-      "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "ts": "2026-12-29T13:02:12Z"
     },
     {
       "tag": "MARKETS",
@@ -1042,13 +1049,6 @@
       "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
       "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T12:11:54Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "ts": "2026-12-29T12:03:33Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48322,
+    "last": 48251,
     "high_24h": 49237,
     "low_24h": 48153,
-    "chg_pct": 0.02
+    "chg_pct": -0.27
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.47,
-    "WTI": 79.87,
-    "VIX": 15.84,
-    "asof": "2026-12-29T13:11:44Z"
+    "DXY": 106.5,
+    "WTI": 79.77,
+    "VIX": 15.8,
+    "asof": "2026-12-29T13:21:44Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,96 +1104,96 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T13:11:44Z",
+  "board_asof": "2026-12-29T13:21:44Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "premarket",
-    "asof": "7:10 AM CT (premarket)",
+    "asof": "7:20 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 738.56,
-        "chg_pct": -0.01,
+        "price": 738.41,
+        "chg_pct": -0.03,
         "ref": 738.65,
         "ref_name": "prior close",
         "state": "at"
       },
       {
         "sym": "QQQ",
-        "price": 677.57,
-        "chg_pct": -0.17,
+        "price": 677.48,
+        "chg_pct": -0.18,
         "ref": 678.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 142.0,
-        "chg_pct": 0.09,
+        "price": 142.24,
+        "chg_pct": 0.26,
         "ref": 141.87,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 343.71,
-        "chg_pct": -0.02,
+        "price": 343.55,
+        "chg_pct": -0.06,
         "ref": 343.77,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 465.49,
-        "chg_pct": 0.39,
+        "price": 465.14,
+        "chg_pct": 0.32,
         "ref": 463.67,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 273.26,
-        "chg_pct": -0.26,
+        "price": 273.12,
+        "chg_pct": -0.31,
         "ref": 273.98,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 727.52,
-        "chg_pct": -0.22,
+        "price": 727.55,
+        "chg_pct": -0.21,
         "ref": 729.09,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 290.0,
-        "chg_pct": -0.04,
+        "price": 289.72,
+        "chg_pct": -0.13,
         "ref": 290.11,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "below"
       },
       {
         "sym": "AVGO",
-        "price": 402.05,
-        "chg_pct": -0.55,
+        "price": 401.2,
+        "chg_pct": -0.76,
         "ref": 404.29,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 385.79,
-        "chg_pct": 0.03,
+        "price": 385.1,
+        "chg_pct": -0.15,
         "ref": 385.68,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 448.96,
-        "chg_pct": -0.64,
+        "price": 448.52,
+        "chg_pct": -0.74,
         "ref": 451.87,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 739.12,
-          "dist": 0.56
+          "dist": 0.71
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 738.8,
-          "dist": 0.24
+          "dist": 0.39
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 738.65,
-          "dist": 0.09
+          "dist": 0.24
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 737.43,
-          "dist": -1.13
+          "dist": -0.98
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 734.78,
-          "dist": -3.78
+          "dist": -3.63
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 679.48,
-          "dist": 1.91
+          "dist": 2.0
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 679.38,
-          "dist": 1.81
+          "dist": 1.9
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 678.7,
-          "dist": 1.13
+          "dist": 1.22
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 675.8,
-          "dist": -1.77
+          "dist": -1.68
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 672.19,
-          "dist": -5.38
+          "dist": -5.29
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-29",
     "phase": "premarket",
-    "asof": "7:10 AM CT",
+    "asof": "7:20 AM CT",
     "notes": [
       {
-        "t": "7:10 AM CT",
+        "t": "7:20 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 738.56 (-0.01%), QQQ 677.57 (-0.17%) vs yesterday's close. Range so far: SPY 737.43-738.80, QQQ 675.80-679.48. Leaders: 3 of 9 green; up most MSFT +0.39%, NVDA +0.09%; down most SMH -0.64%, AVGO -0.55%."
+        "text": "Premarket: SPY 738.41 (-0.03%), QQQ 677.48 (-0.18%) vs yesterday's close. Range so far: SPY 737.43-738.80, QQQ 675.80-679.48. Leaders: 2 of 9 green; up most MSFT +0.32%, NVDA +0.26%; down most AVGO -0.76%, SMH -0.74%."
       }
     ]
   },
