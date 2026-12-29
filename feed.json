@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:16:21Z",
+  "generated_at": "2026-12-29T10:31:05Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48569,
-      "chg_pct": 0.61,
+      "last": 48530,
+      "chg_pct": 0.59,
       "history": [
-        49117,
         49003,
         49014,
         49003,
@@ -89,16 +88,16 @@
         48622,
         48607,
         48632,
-        48569
+        48569,
+        48530
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1556.25,
-      "chg_pct": 1.44,
+      "last": 1556.21,
+      "chg_pct": 1.4,
       "history": [
-        1578.58,
         1574.8,
         1573.95,
         1573.87,
@@ -137,16 +136,16 @@
         1556.94,
         1556.54,
         1557.99,
-        1556.25
+        1556.25,
+        1556.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.72,
-      "chg_pct": 1.78,
+      "last": 59.71,
+      "chg_pct": 1.85,
       "history": [
-        60.03,
         59.96,
         59.96,
         59.98,
@@ -185,7 +184,8 @@
         59.75,
         59.73,
         59.82,
-        59.72
+        59.72,
+        59.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.11,
+        737.12,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.81,
+        266.8,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.73,
+        385.68,
         385.83
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "ts": "2026-12-29T10:23:53Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
       "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
@@ -1042,13 +1049,6 @@
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
       "ts": "2026-12-29T06:20:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "ts": "2026-12-29T05:17:31Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48589,
+    "last": 48530,
     "high_24h": 49237,
     "low_24h": 48084,
-    "chg_pct": 0.7
+    "chg_pct": 0.58
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.42,
-    "WTI": 80.95,
-    "VIX": 15.89,
-    "asof": "2026-12-29T10:16:21Z"
+    "DXY": 106.36,
+    "WTI": 80.91,
+    "VIX": 15.97,
+    "asof": "2026-12-29T10:31:05Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T10:16:21Z",
+  "board_asof": "2026-12-29T10:31:05Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
