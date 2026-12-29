@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:30:39Z",
+  "generated_at": "2026-12-29T04:45:19Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49179,
-      "chg_pct": 1.8,
+      "last": 49170,
+      "chg_pct": 1.74,
       "history": [
-        48519,
         48588,
         48654,
         48661,
@@ -89,16 +88,16 @@
         49117,
         49086,
         49190,
-        49179
+        49179,
+        49170
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1580.23,
-      "chg_pct": 1.55,
+      "last": 1580.87,
+      "chg_pct": 1.56,
       "history": [
-        1547.66,
         1549.41,
         1552.57,
         1553.49,
@@ -137,16 +136,16 @@
         1582.65,
         1581.49,
         1581.21,
-        1580.23
+        1580.23,
+        1580.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.14,
-      "chg_pct": 1.86,
+      "last": 60.16,
+      "chg_pct": 1.81,
       "history": [
-        59.17,
         59.24,
         59.44,
         59.47,
@@ -185,7 +184,8 @@
         60.32,
         60.17,
         60.16,
-        60.14
+        60.14,
+        60.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test",
+      "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "ts": "2026-12-29T04:42:42Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
       "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
       "ts": "2026-12-29T03:59:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to the test",
-      "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-      "ts": "2026-12-29T03:55:19Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49179,
+    "last": 49193,
     "high_24h": 49153,
     "low_24h": 47719,
-    "chg_pct": 1.83
+    "chg_pct": 1.77
   },
   "macro": {
     "10Y": 5.04,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T04:30:39Z",
+  "board_asof": "2026-12-29T04:45:19Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
