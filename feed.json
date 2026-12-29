@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:15:50Z",
+  "generated_at": "2026-12-29T06:30:41Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48994,
-      "chg_pct": 1.29,
+      "last": 48930,
+      "chg_pct": 1.15,
       "history": [
-        48643,
         48652,
         48831,
         48730,
@@ -89,16 +88,16 @@
         48988,
         48977,
         48994,
-        48994
+        48994,
+        48930
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1574.27,
-      "chg_pct": 1.28,
+      "last": 1572.8,
+      "chg_pct": 1.15,
       "history": [
-        1555.22,
         1557.96,
         1563.49,
         1560.66,
@@ -137,16 +136,16 @@
         1575.77,
         1575.43,
         1574.27,
-        1574.27
+        1574.27,
+        1572.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.18,
-      "chg_pct": 1.91,
+      "last": 60.1,
+      "chg_pct": 1.65,
       "history": [
-        59.28,
         59.37,
         59.62,
         59.35,
@@ -185,7 +184,8 @@
         60.1,
         60.08,
         60.18,
-        60.18
+        60.18,
+        60.1
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "ts": "2026-12-29T06:20:47Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
       "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
       "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
@@ -1035,13 +1042,6 @@
       "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
       "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
       "ts": "2026-12-29T03:44:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": "2026-12-29T02:47:37Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48998,
+    "last": 48930,
     "high_24h": 49237,
     "low_24h": 47719,
-    "chg_pct": 1.33
+    "chg_pct": 1.2
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.45,
-    "WTI": 80.88,
+    "DXY": 106.46,
+    "WTI": 80.74,
     "VIX": 15.43,
-    "asof": "2026-12-29T06:15:50Z"
+    "asof": "2026-12-29T06:30:41Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T06:15:50Z",
+  "board_asof": "2026-12-29T06:30:41Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
