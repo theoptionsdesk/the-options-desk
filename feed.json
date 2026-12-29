@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:00:46Z",
+  "generated_at": "2026-12-29T07:15:46Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48913,
-      "chg_pct": 1.03,
+      "last": 48824,
+      "chg_pct": 1.81,
       "history": [
-        48641,
         48657,
         48590,
         48664,
@@ -89,16 +88,16 @@
         48930,
         48932,
         48967,
-        48913
+        48913,
+        48824
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1571.52,
-      "chg_pct": 1.46,
+      "last": 1568.86,
+      "chg_pct": 2.15,
       "history": [
-        1554.92,
         1557.96,
         1555.77,
         1558.2,
@@ -137,16 +136,16 @@
         1572.8,
         1573.06,
         1572.67,
-        1571.52
+        1571.52,
+        1568.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.08,
-      "chg_pct": 1.91,
+      "last": 59.91,
+      "chg_pct": 2.56,
       "history": [
-        59.23,
         59.29,
         59.31,
         59.46,
@@ -185,7 +184,8 @@
         60.1,
         60.11,
         60.13,
-        60.08
+        60.08,
+        59.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1024,7 +1024,7 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
       "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
       "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T04:57:30Z"
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48911,
+    "last": 48824,
     "high_24h": 49237,
-    "low_24h": 47719,
-    "chg_pct": 1.17
+    "low_24h": 47907,
+    "chg_pct": 1.81
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.46,
-    "WTI": 80.62,
+    "DXY": 106.44,
+    "WTI": 80.79,
     "VIX": 15.43,
-    "asof": "2026-12-29T07:00:46Z"
+    "asof": "2026-12-29T07:15:46Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T07:00:46Z",
+  "board_asof": "2026-12-29T07:15:46Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
