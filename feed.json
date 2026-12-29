@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:01:40Z",
+  "generated_at": "2026-12-29T12:16:38Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48251,
-      "chg_pct": 0.27,
+      "last": 48294,
+      "chg_pct": 0.25,
       "history": [
-        48812,
         48906,
         49102,
         49117,
@@ -89,16 +88,16 @@
         48282,
         48287,
         48287,
-        48251
+        48251,
+        48294
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.76,
-      "chg_pct": 1.29,
+      "last": 1548.17,
+      "chg_pct": 1.04,
       "history": [
-        1571.02,
         1576.31,
         1582.3,
         1582.65,
@@ -137,16 +136,16 @@
         1549.13,
         1548.25,
         1548.25,
-        1547.76
+        1547.76,
+        1548.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.51,
-      "chg_pct": 1.69,
+      "last": 59.48,
+      "chg_pct": 1.64,
       "history": [
-        59.92,
         60.02,
         60.28,
         60.32,
@@ -185,7 +184,8 @@
         59.51,
         59.54,
         59.54,
-        59.51
+        59.51,
+        59.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.11,
+        737.12,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.81,
+        266.8,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.73,
+        385.68,
         385.83
       ],
       "status": "watching",
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T12:11:54Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "ts": "2026-12-29T12:03:33Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
@@ -1049,20 +1063,6 @@
       "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
       "ts": "2026-12-29T09:55:34Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "summary": "Lido\u2019s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-29T09:42:18Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Treasury yields rise as investors await Fed Minutes",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "ts": "2026-12-29T09:23:15Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48241,
+    "last": 48282,
     "high_24h": 49237,
-    "low_24h": 48216,
-    "chg_pct": 0.26
+    "low_24h": 48153,
+    "chg_pct": 0.31
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.33,
-    "WTI": 80.35,
-    "VIX": 16.01,
-    "asof": "2026-12-29T12:01:40Z"
+    "DXY": 106.38,
+    "WTI": 79.99,
+    "VIX": 16.04,
+    "asof": "2026-12-29T12:16:38Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T12:01:40Z",
+  "board_asof": "2026-12-29T12:16:38Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
