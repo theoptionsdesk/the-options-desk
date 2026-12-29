@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:30:52Z",
+  "generated_at": "2026-12-29T08:45:54Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48606,
-      "chg_pct": 1.38,
+      "last": 48743,
+      "chg_pct": 1.18,
       "history": [
-        48786,
         49013,
         48989,
         48934,
@@ -89,16 +88,16 @@
         48584,
         48485,
         48512,
-        48606
+        48606,
+        48743
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1557.39,
-      "chg_pct": 1.82,
+      "last": 1562.87,
+      "chg_pct": 1.81,
       "history": [
-        1563.96,
         1573.88,
         1573.56,
         1570.55,
@@ -137,16 +136,16 @@
         1559.52,
         1554.78,
         1553.21,
-        1557.39
+        1557.39,
+        1562.87
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.77,
-      "chg_pct": 2.37,
+      "last": 59.95,
+      "chg_pct": 2.15,
       "history": [
-        59.74,
         60.02,
         60.02,
         59.88,
@@ -185,7 +184,8 @@
         59.72,
         59.63,
         59.66,
-        59.77
+        59.77,
+        59.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": "2026-12-29T08:38:02Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "summary": "CoinShares\u2019 James Butterfill said the year\u2019s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T08:29:09Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
@@ -1037,13 +1051,6 @@
       "ts": "2026-12-29T04:42:42Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-      "ts": "2026-12-29T03:44:43Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "summary": "Nearly two-thirds of the loans are backed by Kelp DAO\u2019s rsETH, the token at the center of April\u2019s $292 million exploit.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T21:59:07Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers.",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-28T21:14:45Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48606,
+    "last": 48743,
     "high_24h": 49237,
     "low_24h": 48084,
-    "chg_pct": 1.35
+    "chg_pct": 1.04
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.36,
-    "WTI": 80.61,
-    "VIX": 15.57,
-    "asof": "2026-12-29T08:30:52Z"
+    "DXY": 106.38,
+    "WTI": 80.48,
+    "VIX": 15.56,
+    "asof": "2026-12-29T08:45:54Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T08:30:52Z",
+  "board_asof": "2026-12-29T08:45:54Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
