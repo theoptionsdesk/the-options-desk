@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:58:42Z",
+  "generated_at": "2026-12-29T23:13:47Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48067,
-      "chg_pct": -1.22,
+      "last": 48135,
+      "chg_pct": -1.15,
       "history": [
-        48059,
         48050,
         48174,
         48172,
@@ -89,16 +88,16 @@
         48013,
         48103,
         48062,
-        48067
+        48067,
+        48135
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1535.85,
-      "chg_pct": -1.51,
+      "last": 1537.53,
+      "chg_pct": -1.44,
       "history": [
-        1540.64,
         1539.85,
         1542.66,
         1542.33,
@@ -137,16 +136,16 @@
         1534.95,
         1536.96,
         1535.6,
-        1535.85
+        1535.85,
+        1537.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.31,
-      "chg_pct": -0.4,
+      "last": 59.43,
+      "chg_pct": -0.29,
       "history": [
-        59.49,
         59.51,
         59.64,
         59.55,
@@ -185,7 +184,8 @@
         59.29,
         59.35,
         59.3,
-        59.31
+        59.31,
+        59.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a \u201croutine review\u201d of the asset manager\u2019s US product lineup.",
+      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-29T23:02:40Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1028,13 +1035,6 @@
       "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
       "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T22:09:54Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-29T21:59:45Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,7 +1086,7 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48067,
+    "last": 48135,
     "high_24h": 49237,
     "low_24h": 47720,
     "chg_pct": -1.13
@@ -1094,9 +1094,9 @@
   "macro": {
     "10Y": 5.06,
     "DXY": 106.78,
-    "WTI": 78.75,
+    "WTI": 78.78,
     "VIX": 15.55,
-    "asof": "2026-12-29T22:43:14Z"
+    "asof": "2026-12-29T23:13:47Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T22:58:42Z",
+  "board_asof": "2026-12-29T23:13:47Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
