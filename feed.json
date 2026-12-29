@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:47:52Z",
+  "generated_at": "2026-12-29T10:01:03Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48607,
-      "chg_pct": 0.59,
+      "last": 48632,
+      "chg_pct": 0.69,
       "history": [
-        48966,
         48930,
         49117,
         49003,
@@ -89,16 +88,16 @@
         48769,
         48743,
         48622,
-        48607
+        48607,
+        48632
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1556.54,
-      "chg_pct": 1.33,
+      "last": 1557.99,
+      "chg_pct": 1.45,
       "history": [
-        1571.75,
         1569.41,
         1578.58,
         1574.8,
@@ -137,16 +136,16 @@
         1561.51,
         1560.99,
         1556.94,
-        1556.54
+        1556.54,
+        1557.99
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.73,
-      "chg_pct": 1.6,
+      "last": 59.82,
+      "chg_pct": 1.87,
       "history": [
-        59.88,
         59.77,
         60.03,
         59.96,
@@ -185,7 +184,8 @@
         59.94,
         59.93,
         59.75,
-        59.73
+        59.73,
+        59.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": "2026-12-29T09:55:34Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Lido plans January governance vote for post-quantum staking transition",
       "summary": "Lido\u2019s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
@@ -1021,13 +1028,6 @@
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "ts": "2026-12-29T09:23:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": "2026-12-29T09:05:36Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48627,
+    "last": 48632,
     "high_24h": 49237,
     "low_24h": 48084,
-    "chg_pct": 0.63
+    "chg_pct": 0.69
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.37,
-    "WTI": 81.03,
-    "VIX": 15.78,
-    "asof": "2026-12-29T09:47:52Z"
+    "DXY": 106.41,
+    "WTI": 80.97,
+    "VIX": 15.84,
+    "asof": "2026-12-29T10:01:03Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T09:47:52Z",
+  "board_asof": "2026-12-29T10:01:03Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
