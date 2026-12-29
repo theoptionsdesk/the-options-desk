@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:01:50Z",
+  "generated_at": "2026-12-29T14:11:54Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48273,
-      "chg_pct": -0.6,
+      "last": 48277,
+      "chg_pct": -0.63,
       "history": [
-        48988,
         48977,
         48994,
         48994,
@@ -89,16 +88,16 @@
         48203,
         48189,
         48193,
-        48273
+        48273,
+        48277
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.67,
-      "chg_pct": 0.37,
+      "last": 1547.05,
+      "chg_pct": 0.3,
       "history": [
-        1575.77,
         1575.43,
         1574.27,
         1574.27,
@@ -137,16 +136,16 @@
         1547.44,
         1546.64,
         1544.81,
-        1547.67
+        1547.67,
+        1547.05
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.49,
-      "chg_pct": 0.75,
+      "last": 59.43,
+      "chg_pct": 0.59,
       "history": [
-        60.1,
         60.08,
         60.18,
         60.18,
@@ -185,7 +184,8 @@
         59.5,
         59.47,
         59.42,
-        59.49
+        59.49,
+        59.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
       "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
       "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-      "ts": "2026-12-29T14:00:01Z"
+      "ts": "2026-12-29T14:03:05Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48258,
+    "last": 48277,
     "high_24h": 49237,
-    "low_24h": 48153,
-    "chg_pct": -0.6
+    "low_24h": 48116,
+    "chg_pct": -0.63
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.4,
-    "WTI": 79.96,
-    "VIX": 15.81,
-    "asof": "2026-12-29T14:01:50Z"
+    "DXY": 106.42,
+    "WTI": 80.1,
+    "VIX": 15.7,
+    "asof": "2026-12-29T14:11:54Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,64 +1104,64 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T14:01:50Z",
+  "board_asof": "2026-12-29T14:11:54Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "premarket",
-    "asof": "8:00 AM CT (premarket)",
+    "asof": "8:10 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 738.56,
-        "chg_pct": -0.01,
+        "price": 738.52,
+        "chg_pct": -0.02,
         "ref": 738.65,
         "ref_name": "prior close",
         "state": "at"
       },
       {
         "sym": "QQQ",
-        "price": 677.35,
-        "chg_pct": -0.2,
+        "price": 677.65,
+        "chg_pct": -0.15,
         "ref": 678.7,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "NVDA",
-        "price": 141.93,
-        "chg_pct": 0.04,
+        "price": 142.12,
+        "chg_pct": 0.18,
         "ref": 141.87,
         "ref_name": "prior close",
-        "state": "at"
+        "state": "above"
       },
       {
         "sym": "AAPL",
-        "price": 344.05,
-        "chg_pct": 0.08,
+        "price": 344.21,
+        "chg_pct": 0.13,
         "ref": 343.77,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "MSFT",
-        "price": 465.32,
-        "chg_pct": 0.36,
+        "price": 465.1,
+        "chg_pct": 0.31,
         "ref": 463.67,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 273.48,
-        "chg_pct": -0.18,
+        "price": 273.23,
+        "chg_pct": -0.27,
         "ref": 273.98,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "META",
-        "price": 728.0,
-        "chg_pct": -0.15,
+        "price": 727.0,
+        "chg_pct": -0.29,
         "ref": 729.09,
         "ref_name": "prior close",
         "state": "below"
@@ -1176,24 +1176,24 @@
       },
       {
         "sym": "AVGO",
-        "price": 401.55,
-        "chg_pct": -0.68,
+        "price": 402.45,
+        "chg_pct": -0.46,
         "ref": 404.29,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "TSLA",
-        "price": 384.74,
-        "chg_pct": -0.24,
+        "price": 384.8,
+        "chg_pct": -0.23,
         "ref": 385.68,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "SMH",
-        "price": 448.21,
-        "chg_pct": -0.81,
+        "price": 448.55,
+        "chg_pct": -0.73,
         "ref": 451.87,
         "ref_name": "prior close",
         "state": "below"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 739.12,
-          "dist": 0.56
+          "dist": 0.6
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 738.8,
-          "dist": 0.24
+          "dist": 0.28
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 738.65,
-          "dist": 0.09
+          "dist": 0.13
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 737.43,
-          "dist": -1.13
+          "dist": -1.09
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 734.78,
-          "dist": -3.78
+          "dist": -3.74
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PMH",
           "name": "Premarket high",
           "px": 679.48,
-          "dist": 2.13
+          "dist": 1.83
         },
         {
           "key": "PDH",
           "name": "Prior-day high",
           "px": 679.38,
-          "dist": 2.03
+          "dist": 1.73
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 678.7,
-          "dist": 1.35
+          "dist": 1.05
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 675.8,
-          "dist": -1.55
+          "dist": -1.85
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 672.19,
-          "dist": -5.16
+          "dist": -5.46
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-29",
     "phase": "premarket",
-    "asof": "8:00 AM CT",
+    "asof": "8:10 AM CT",
     "notes": [
       {
-        "t": "8:00 AM CT",
+        "t": "8:10 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "bad",
-        "text": "Premarket: SPY 738.56 (-0.01%), QQQ 677.35 (-0.20%) vs yesterday's close. Range so far: SPY 737.43-738.80, QQQ 675.80-679.48. Leaders: 3 of 9 green; up most MSFT +0.36%, AAPL +0.08%; down most SMH -0.81%, AVGO -0.68%."
+        "text": "Premarket: SPY 738.52 (-0.02%), QQQ 677.65 (-0.15%) vs yesterday's close. Range so far: SPY 737.43-738.80, QQQ 675.80-679.48. Leaders: 3 of 9 green; up most MSFT +0.31%, NVDA +0.18%; down most SMH -0.73%, AVGO -0.46%."
       }
     ]
   },
