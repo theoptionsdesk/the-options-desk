@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:45:06Z",
+  "generated_at": "2026-12-29T03:00:06Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48946,
-      "chg_pct": 0.62,
+      "last": 48812,
+      "chg_pct": 0.67,
       "history": [
-        48407,
         48468,
         48468,
         48393,
@@ -89,16 +88,16 @@
         48693,
         48738,
         48891,
-        48946
+        48946,
+        48812
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.21,
-      "chg_pct": 0.81,
+      "last": 1571.02,
+      "chg_pct": 0.83,
       "history": [
-        1539.64,
         1542.29,
         1542.29,
         1539.32,
@@ -137,16 +136,16 @@
         1566.16,
         1566.92,
         1570.41,
-        1573.21
+        1573.21,
+        1571.02
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.01,
-      "chg_pct": 1.19,
+      "last": 59.92,
+      "chg_pct": 1.39,
       "history": [
-        59.01,
         59.04,
         59.04,
         58.92,
@@ -185,7 +184,8 @@
         59.75,
         59.82,
         59.98,
-        60.01
+        60.01,
+        59.92
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "ts": "2026-12-29T02:47:37Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
@@ -1028,13 +1035,6 @@
       "summary": "Nearly two-thirds of the loans are backed by Kelp DAO\u2019s rsETH, the token at the center of April\u2019s $292 million exploit.",
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T00:20:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "ts": "2026-12-28T22:49:48Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48965,
+    "last": 48811,
     "high_24h": 49147,
     "low_24h": 47719,
-    "chg_pct": 0.62
+    "chg_pct": 0.67
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.39,
-    "WTI": 80.83,
+    "DXY": 106.4,
+    "WTI": 80.76,
     "VIX": 15.43,
-    "asof": "2026-12-29T02:45:06Z"
+    "asof": "2026-12-29T03:00:06Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T02:45:06Z",
+  "board_asof": "2026-12-29T03:00:06Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
