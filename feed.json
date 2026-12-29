@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:16:13Z",
+  "generated_at": "2026-12-29T11:31:15Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48208,
-      "chg_pct": -0.28,
+      "last": 48282,
+      "chg_pct": -0.03,
       "history": [
-        48693,
         48738,
         48891,
         48946,
@@ -89,16 +88,16 @@
         48530,
         48346,
         48305,
-        48208
+        48208,
+        48282
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1546.43,
-      "chg_pct": 0.47,
+      "last": 1549.13,
+      "chg_pct": 0.84,
       "history": [
-        1566.16,
         1566.92,
         1570.41,
         1573.21,
@@ -137,16 +136,16 @@
         1556.21,
         1551.48,
         1548.99,
-        1546.43
+        1546.43,
+        1549.13
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.37,
-      "chg_pct": 0.99,
+      "last": 59.51,
+      "chg_pct": 1.39,
       "history": [
-        59.75,
         59.82,
         59.98,
         60.01,
@@ -185,7 +184,8 @@
         59.71,
         59.55,
         59.44,
-        59.37
+        59.37,
+        59.51
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "ts": "2026-12-29T11:19:30Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
       "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
@@ -1056,13 +1063,6 @@
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "ts": "2026-12-29T09:23:15Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "ts": "2026-12-29T06:20:47Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48208,
+    "last": 48282,
     "high_24h": 49237,
     "low_24h": 48084,
-    "chg_pct": -0.22
+    "chg_pct": -0.04
   },
   "macro": {
     "10Y": 5.04,
-    "DXY": 106.37,
-    "WTI": 80.39,
-    "VIX": 15.89,
-    "asof": "2026-12-29T11:16:13Z"
+    "DXY": 106.32,
+    "WTI": 80.31,
+    "VIX": 16.0,
+    "asof": "2026-12-29T11:31:15Z"
   },
   "pulse": null,
   "today_label": "Mon 12/28",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T11:16:13Z",
+  "board_asof": "2026-12-29T11:31:15Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
