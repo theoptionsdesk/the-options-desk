@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:29:36Z",
+  "generated_at": "2026-12-29T00:44:39Z",
   "session": {
     "day_label": "MON",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48945,
-      "chg_pct": -0.58,
+      "last": 48987,
+      "chg_pct": -0.22,
       "history": [
-        48569,
         48595,
         48609,
         48572,
@@ -89,16 +88,16 @@
         49013,
         48989,
         48934,
-        48945
+        48945,
+        48987
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1571.27,
-      "chg_pct": -0.43,
+      "last": 1572.77,
+      "chg_pct": -0.04,
       "history": [
-        1544.14,
         1546.23,
         1545.06,
         1543.49,
@@ -137,16 +136,16 @@
         1573.88,
         1573.56,
         1570.55,
-        1571.27
+        1571.27,
+        1572.77
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.8,
-      "chg_pct": 0.14,
+      "last": 59.89,
+      "chg_pct": 0.47,
       "history": [
-        59.07,
         59.19,
         59.12,
         59.02,
@@ -185,7 +184,8 @@
         60.02,
         60.02,
         59.88,
-        59.8
+        59.8,
+        59.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -196,7 +196,7 @@
       "history": [
         737.39,
         737.12,
-        737.12,
+        737.11,
         737.11,
         737.08,
         737.3,
@@ -345,7 +345,7 @@
         266.77,
         266.77,
         266.75,
-        266.8,
+        266.81,
         266.92,
         266.95,
         266.87,
@@ -760,7 +760,7 @@
         384.83,
         385.05,
         384.23,
-        385.68,
+        385.73,
         385.83
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "ts": "2026-12-29T00:43:42Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
       "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
       "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
@@ -1056,13 +1063,6 @@
       "summary": "The contribution could reduce Aave\u2019s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
       "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-28T20:56:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-      "ts": "2026-12-28T20:02:19Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48933,
+    "last": 49008,
     "high_24h": 49371,
     "low_24h": 47719,
-    "chg_pct": -0.56
+    "chg_pct": -0.17
   },
   "macro": {
     "10Y": 5.04,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-29T00:29:36Z",
+  "board_asof": "2026-12-29T00:44:39Z",
   "desk_tracker": {
     "date": "2026-12-28",
     "phase": "session",
