@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:59:19Z",
+  "generated_at": "2026-12-30T04:14:31Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47890,
-      "chg_pct": -2.43,
+      "last": 47815,
+      "chg_pct": -2.79,
       "history": [
-        47761,
         47736,
         47842,
         47852,
@@ -89,16 +88,16 @@
         48283,
         48197,
         48097,
-        47890
+        47890,
+        47815
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1538.68,
-      "chg_pct": -2.7,
+      "last": 1537.34,
+      "chg_pct": -2.77,
       "history": [
-        1524.51,
         1525.9,
         1530.52,
         1531.01,
@@ -137,16 +136,16 @@
         1547.64,
         1545.67,
         1543.42,
-        1538.68
+        1538.68,
+        1537.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.05,
-      "chg_pct": -1.85,
+      "last": 58.94,
+      "chg_pct": -2.02,
       "history": [
-        58.74,
         58.8,
         58.94,
         58.9,
@@ -185,7 +184,8 @@
         59.5,
         59.33,
         59.26,
-        59.05
+        59.05,
+        58.94
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "ts": "2026-12-30T03:52:15Z"
+      "ts": "2026-12-30T04:09:25Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T03:58:16Z"
     },
     {
       "tag": "MARKETS",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T22:19:46Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-29T22:12:43Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47874,
-    "high_24h": 49237,
+    "last": 47822,
+    "high_24h": 49230,
     "low_24h": 47720,
-    "chg_pct": -2.49
+    "chg_pct": -2.77
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.84,
-    "WTI": 78.4,
+    "DXY": 106.83,
+    "WTI": 78.22,
     "VIX": 15.55,
-    "asof": "2026-12-30T03:59:19Z"
+    "asof": "2026-12-30T04:14:31Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T03:59:19Z",
+  "board_asof": "2026-12-30T04:14:31Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
