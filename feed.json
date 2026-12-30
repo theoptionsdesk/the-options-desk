@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:14:08Z",
+  "generated_at": "2026-12-30T03:29:11Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48283,
-      "chg_pct": -1.09,
+      "last": 48197,
+      "chg_pct": -1.45,
       "history": [
-        47881,
         47842,
         47775,
         47761,
@@ -89,16 +88,16 @@
         48041,
         48163,
         48206,
-        48283
+        48283,
+        48197
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1547.64,
-      "chg_pct": -1.68,
+      "last": 1545.67,
+      "chg_pct": -1.94,
       "history": [
-        1530.66,
         1528.57,
         1527.39,
         1524.51,
@@ -137,16 +136,16 @@
         1539.48,
         1543.98,
         1545.59,
-        1547.64
+        1547.64,
+        1545.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.5,
-      "chg_pct": -0.8,
+      "last": 59.33,
+      "chg_pct": -1.15,
       "history": [
-        59.04,
         58.87,
         58.74,
         58.74,
@@ -185,7 +184,8 @@
         59.21,
         59.36,
         59.46,
-        59.5
+        59.5,
+        59.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "ts": "2026-12-30T03:26:36Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
       "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -1056,13 +1063,6 @@
       "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
       "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T22:12:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "ts": "2026-12-29T21:53:43Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48240,
+    "last": 48214,
     "high_24h": 49237,
     "low_24h": 47720,
-    "chg_pct": -1.22
+    "chg_pct": -1.44
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.81,
-    "WTI": 78.55,
+    "DXY": 106.82,
+    "WTI": 78.36,
     "VIX": 15.55,
-    "asof": "2026-12-30T03:14:08Z"
+    "asof": "2026-12-30T03:29:11Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T03:14:08Z",
+  "board_asof": "2026-12-30T03:29:11Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
