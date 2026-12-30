@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:29:51Z",
+  "generated_at": "2026-12-30T04:44:30Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47950,
-      "chg_pct": -2.49,
+      "last": 47936,
+      "chg_pct": -2.51,
       "history": [
-        47852,
         47915,
         47889,
         47875,
@@ -89,16 +88,16 @@
         47890,
         47815,
         47950,
-        47950
+        47950,
+        47936
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1541.38,
+      "last": 1542.29,
       "chg_pct": -2.44,
       "history": [
-        1531.01,
         1532.04,
         1532.05,
         1531.55,
@@ -137,16 +136,16 @@
         1538.68,
         1537.34,
         1541.38,
-        1541.38
+        1541.38,
+        1542.29
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.08,
-      "chg_pct": -1.75,
+      "last": 59.06,
+      "chg_pct": -1.84,
       "history": [
-        58.9,
         58.96,
         58.91,
         58.84,
@@ -185,7 +184,8 @@
         59.05,
         58.94,
         59.08,
-        59.08
+        59.08,
+        59.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "ts": "2026-12-30T04:38:07Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "ts": "2026-12-30T04:37:33Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -1023,25 +1037,11 @@
       "ts": "2026-12-30T03:58:16Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
-      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "ts": "2026-12-30T03:26:36Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
       "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
       "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T01:54:18Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "ts": "2026-12-30T01:46:12Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47961,
+    "last": 47934,
     "high_24h": 49230,
     "low_24h": 47720,
-    "chg_pct": -2.45
+    "chg_pct": -2.52
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 106.81,
-    "WTI": 78.08,
+    "WTI": 77.96,
     "VIX": 15.55,
-    "asof": "2026-12-30T04:29:51Z"
+    "asof": "2026-12-30T04:44:30Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T04:29:51Z",
+  "board_asof": "2026-12-30T04:44:30Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
