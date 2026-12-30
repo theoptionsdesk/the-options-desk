@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:12:50Z",
+  "generated_at": "2026-12-30T22:27:36Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49151,
-      "chg_pct": 2.22,
+      "last": 49662,
+      "chg_pct": 3.01,
       "history": [
-        48802,
         48873,
         48869,
         48812,
@@ -89,16 +88,16 @@
         48533,
         48882,
         48743,
-        49151
+        49151,
+        49662
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.33,
-      "chg_pct": 2.39,
+      "last": 1586.22,
+      "chg_pct": 2.83,
       "history": [
-        1574.62,
         1576.71,
         1576.84,
         1574.51,
@@ -137,16 +136,16 @@
         1559.78,
         1571.87,
         1566.69,
-        1575.33
+        1575.33,
+        1586.22
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.47,
-      "chg_pct": 0.14,
+      "last": 60.0,
+      "chg_pct": 0.73,
       "history": [
-        59.87,
         59.93,
         59.94,
         59.8,
@@ -185,7 +184,8 @@
         58.98,
         59.3,
         59.14,
-        59.47
+        59.47,
+        60.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.47,
+        730.46,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.61,
+        729.58,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.18,
+        666.17,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.18,
+        339.2,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.71,
+        271.7,
         271.84
       ],
       "status": "watching",
@@ -1009,6 +1009,27 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "ts": "2026-12-30T22:21:39Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T22:19:54Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T22:11:27Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Fed officials float larger rate hikes as inflation progress stalls",
       "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
@@ -1021,13 +1042,6 @@
       "summary": "Investors weighed the minutes from the Federal Reserve's December meeting.",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "ts": "2026-12-30T21:17:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "ts": "2026-12-30T21:02:40Z"
     },
     {
       "tag": "CRYPTO",
@@ -1049,20 +1063,6 @@
       "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
       "ts": "2026-12-30T19:43:41Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T19:38:27Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T19:09:45Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49151,
+    "last": 49662,
     "high_24h": 49162,
     "low_24h": 47678,
-    "chg_pct": 2.22
+    "chg_pct": 3.01
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.97,
-    "WTI": 77.07,
+    "DXY": 106.95,
+    "WTI": 77.43,
     "VIX": 16.82,
-    "asof": "2026-12-30T22:12:50Z"
+    "asof": "2026-12-30T22:27:36Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T22:12:50Z",
+  "board_asof": "2026-12-30T22:27:36Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
