@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:59:05Z",
+  "generated_at": "2026-12-30T03:10:22Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48163,
-      "chg_pct": -1.33,
+      "last": 48206,
+      "chg_pct": -1.32,
       "history": [
-        47832,
         47931,
         47881,
         47842,
@@ -89,16 +88,16 @@
         48162,
         48303,
         48041,
-        48163
+        48163,
+        48206
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1543.98,
-      "chg_pct": -1.72,
+      "last": 1545.59,
+      "chg_pct": -1.83,
       "history": [
-        1529.57,
         1532.46,
         1530.66,
         1528.57,
@@ -137,16 +136,16 @@
         1540.14,
         1546.4,
         1539.48,
-        1543.98
+        1543.98,
+        1545.59
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.36,
-      "chg_pct": -0.95,
+      "last": 59.46,
+      "chg_pct": -0.9,
       "history": [
-        58.92,
         59.14,
         59.04,
         58.87,
@@ -185,7 +184,8 @@
         59.33,
         59.52,
         59.21,
-        59.36
+        59.36,
+        59.46
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1008,6 +1008,13 @@
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "ts": "2026-12-30T03:07:50Z"
+    },
     {
       "tag": "CRYPTO",
       "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
@@ -1056,13 +1063,6 @@
       "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
       "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
       "ts": "2026-12-29T21:53:43Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "What Trump\u2019s Cuba strike could mean for China\u2019s Taiwan plans",
-      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "ts": "2026-12-29T21:31:47Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48095,
+    "last": 48216,
     "high_24h": 49237,
     "low_24h": 47720,
-    "chg_pct": -1.5
+    "chg_pct": -1.32
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.77,
-    "WTI": 78.38,
+    "DXY": 106.78,
+    "WTI": 78.56,
     "VIX": 15.55,
-    "asof": "2026-12-30T02:59:05Z"
+    "asof": "2026-12-30T03:10:22Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T02:59:05Z",
+  "board_asof": "2026-12-30T03:10:22Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
