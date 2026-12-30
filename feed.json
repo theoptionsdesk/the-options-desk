@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:29:32Z",
+  "generated_at": "2026-12-30T05:44:48Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48577,
+      "last": 48615,
       "chg_pct": -1.09,
       "history": [
-        47912,
         47913,
         48044,
         47980,
@@ -89,16 +88,16 @@
         47936,
         47913,
         48335,
-        48577
+        48577,
+        48615
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1571.89,
-      "chg_pct": -0.58,
+      "last": 1571.95,
+      "chg_pct": -0.61,
       "history": [
-        1533.84,
         1533.77,
         1537.65,
         1535.73,
@@ -137,16 +136,16 @@
         1542.29,
         1543.06,
         1557.69,
-        1571.89
+        1571.89,
+        1571.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.07,
-      "chg_pct": -0.18,
+      "last": 60.16,
+      "chg_pct": -0.15,
       "history": [
-        58.93,
         58.98,
         59.15,
         59.03,
@@ -185,7 +184,8 @@
         59.06,
         59.09,
         59.62,
-        60.07
+        60.07,
+        60.16
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "ts": "2026-12-30T05:42:45Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
       "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
       "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
       "ts": "2026-12-30T04:51:27Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "ts": "2026-12-30T04:38:07Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,7 +1086,7 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48577,
+    "last": 48615,
     "high_24h": 49013,
     "low_24h": 47678,
     "chg_pct": -1.09
@@ -1094,9 +1094,9 @@
   "macro": {
     "10Y": 5.06,
     "DXY": 106.77,
-    "WTI": 78.36,
+    "WTI": 78.13,
     "VIX": 15.55,
-    "asof": "2026-12-30T05:29:32Z"
+    "asof": "2026-12-30T05:44:48Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T05:29:32Z",
+  "board_asof": "2026-12-30T05:44:48Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
