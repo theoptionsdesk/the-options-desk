@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:27:47Z",
+  "generated_at": "2026-12-30T23:42:45Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49778,
-      "chg_pct": 3.53,
+      "last": 49893,
+      "chg_pct": 3.88,
       "history": [
-        48802,
         48753,
         48625,
         48630,
@@ -89,16 +88,16 @@
         49751,
         49605,
         49729,
-        49778
+        49778,
+        49893
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1582.11,
-      "chg_pct": 2.98,
+      "last": 1586.95,
+      "chg_pct": 3.31,
       "history": [
-        1575.18,
         1573.56,
         1570.04,
         1568.87,
@@ -137,16 +136,16 @@
         1586.34,
         1580.38,
         1581.35,
-        1582.11
+        1582.11,
+        1586.95
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.96,
-      "chg_pct": 0.97,
+      "last": 60.12,
+      "chg_pct": 1.41,
       "history": [
-        59.67,
         59.63,
         59.48,
         59.46,
@@ -185,7 +184,8 @@
         60.02,
         59.87,
         59.96,
-        59.96
+        59.96,
+        60.12
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T23:26:58Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
       "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-30T21:17:47Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "summary": "Zcash\u2019s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T20:04:25Z"
-    },
-    {
       "tag": "MARKETS",
       "title": "Prediction market traders are split on rate outlook for 2027",
       "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49720,
+    "last": 49909,
     "high_24h": 49785,
     "low_24h": 47678,
-    "chg_pct": 3.44
+    "chg_pct": 3.91
   },
   "macro": {
     "10Y": 5.06,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T23:27:47Z",
+  "board_asof": "2026-12-30T23:42:45Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
