@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:00:41Z",
+  "generated_at": "2026-12-30T12:15:41Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48606,
-      "chg_pct": 0.76,
+      "last": 48743,
+      "chg_pct": 0.95,
       "history": [
-        48206,
         48283,
         48197,
         48097,
@@ -89,16 +88,16 @@
         48717,
         48873,
         48838,
-        48606
+        48606,
+        48743
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1577.06,
-      "chg_pct": 1.92,
+      "last": 1580.36,
+      "chg_pct": 2.1,
       "history": [
-        1545.59,
         1547.64,
         1545.67,
         1543.42,
@@ -137,16 +136,16 @@
         1578.33,
         1584.73,
         1584.54,
-        1577.06
+        1577.06,
+        1580.36
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.28,
-      "chg_pct": 1.33,
+      "last": 60.41,
+      "chg_pct": 1.6,
       "history": [
-        59.46,
         59.5,
         59.33,
         59.26,
@@ -185,7 +184,8 @@
         60.3,
         60.46,
         60.56,
-        60.28
+        60.28,
+        60.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1008,6 +1008,13 @@
     }
   },
   "news": [
+    {
+      "tag": "MARKETS",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "ts": "2026-12-30T12:00:01Z"
+    },
     {
       "tag": "CRYPTO",
       "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
@@ -1056,13 +1063,6 @@
       "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
       "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T10:01:06Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "ts": "2026-12-30T09:57:05Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48624,
-    "high_24h": 48881,
+    "last": 48742,
+    "high_24h": 48898,
     "low_24h": 47678,
-    "chg_pct": 0.76
+    "chg_pct": 0.95
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 106.92,
-    "WTI": 76.78,
-    "VIX": 15.66,
-    "asof": "2026-12-30T12:00:41Z"
+    "WTI": 76.76,
+    "VIX": 15.63,
+    "asof": "2026-12-30T12:15:41Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T12:00:41Z",
+  "board_asof": "2026-12-30T12:15:41Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
