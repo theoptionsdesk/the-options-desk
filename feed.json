@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:29:38Z",
+  "generated_at": "2026-12-30T06:44:56Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48702,
-      "chg_pct": -0.43,
+      "last": 48561,
+      "chg_pct": -0.83,
       "history": [
-        47994,
         48062,
         48083,
         48196,
@@ -89,16 +88,16 @@
         48615,
         48631,
         48692,
-        48702
+        48702,
+        48561
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1577.68,
-      "chg_pct": 0.32,
+      "last": 1570.07,
+      "chg_pct": -0.16,
       "history": [
-        1536.26,
         1538.81,
         1538.45,
         1542.27,
@@ -137,16 +136,16 @@
         1571.95,
         1574.12,
         1575.86,
-        1577.68
+        1577.68,
+        1570.07
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.21,
-      "chg_pct": 0.18,
+      "last": 59.98,
+      "chg_pct": -0.25,
       "history": [
-        59.04,
         59.25,
         59.35,
         59.53,
@@ -185,7 +184,8 @@
         60.16,
         60.13,
         60.21,
-        60.21
+        60.21,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "ts": "2026-12-30T06:44:35Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "ts": "2026-12-30T06:44:16Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
       "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference.",
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
@@ -1021,20 +1035,6 @@
       "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "ts": "2026-12-30T06:07:04Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "The boldest bitcoin predictions for 2026 are in \u2014 from $25,000 to $150,000",
-      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-      "ts": "2026-12-30T06:06:23Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-      "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-      "ts": "2026-12-30T06:00:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48702,
+    "last": 48561,
     "high_24h": 48917,
     "low_24h": 47678,
-    "chg_pct": -0.43
+    "chg_pct": -0.82
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 106.78,
-    "WTI": 77.97,
+    "WTI": 77.93,
     "VIX": 15.55,
-    "asof": "2026-12-30T06:29:38Z"
+    "asof": "2026-12-30T06:44:56Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T06:29:38Z",
+  "board_asof": "2026-12-30T06:44:56Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
