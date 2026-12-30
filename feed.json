@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:15:41Z",
+  "generated_at": "2026-12-30T12:30:42Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48743,
-      "chg_pct": 0.95,
+      "last": 48674,
+      "chg_pct": 0.68,
       "history": [
-        48283,
         48197,
         48097,
         47890,
@@ -89,16 +88,16 @@
         48873,
         48838,
         48606,
-        48743
+        48743,
+        48674
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1580.36,
-      "chg_pct": 2.1,
+      "last": 1576.84,
+      "chg_pct": 1.8,
       "history": [
-        1547.64,
         1545.67,
         1543.42,
         1538.68,
@@ -137,16 +136,16 @@
         1584.73,
         1584.54,
         1577.06,
-        1580.36
+        1580.36,
+        1576.84
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.41,
-      "chg_pct": 1.6,
+      "last": 60.32,
+      "chg_pct": 1.39,
       "history": [
-        59.5,
         59.33,
         59.26,
         59.05,
@@ -185,7 +184,8 @@
         60.46,
         60.56,
         60.28,
-        60.41
+        60.41,
+        60.32
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.44,
+        674.48,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.38,
+        343.41,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.14,
+        14.13,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.0,
+        63.01,
         63.0,
         63.03,
         63.03,
@@ -1023,6 +1023,13 @@
       "ts": "2026-12-30T11:44:23Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "ts": "2026-12-30T11:00:02Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
       "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector\u2019s adoption in 2027.",
@@ -1049,13 +1056,6 @@
       "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "ts": "2026-12-30T10:15:02Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
-      "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-      "ts": "2026-12-30T10:13:40Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48742,
+    "last": 48680,
     "high_24h": 48898,
     "low_24h": 47678,
-    "chg_pct": 0.95
+    "chg_pct": 0.68
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.92,
-    "WTI": 76.76,
-    "VIX": 15.63,
-    "asof": "2026-12-30T12:15:41Z"
+    "DXY": 106.9,
+    "WTI": 76.81,
+    "VIX": 15.6,
+    "asof": "2026-12-30T12:30:42Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T12:15:41Z",
+  "board_asof": "2026-12-30T12:30:42Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
