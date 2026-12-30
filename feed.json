@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:45:12Z",
+  "generated_at": "2026-12-30T10:00:00Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48638,
-      "chg_pct": 0.02,
+      "last": 48644,
+      "chg_pct": 0.04,
       "history": [
-        48058,
         48142,
         48125,
         48028,
@@ -89,16 +88,16 @@
         48758,
         48711,
         48652,
-        48638
+        48638,
+        48644
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1573.1,
-      "chg_pct": 1.04,
+      "last": 1573.55,
+      "chg_pct": 1.02,
       "history": [
-        1538.94,
         1541.6,
         1540.35,
         1534.86,
@@ -137,16 +136,16 @@
         1577.87,
         1573.37,
         1572.6,
-        1573.1
+        1573.1,
+        1573.55
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.39,
-      "chg_pct": 1.08,
+      "last": 60.25,
+      "chg_pct": 0.74,
       "history": [
-        59.42,
         59.49,
         59.45,
         59.22,
@@ -185,7 +184,8 @@
         60.67,
         60.61,
         60.5,
-        60.39
+        60.39,
+        60.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "ts": "2026-12-30T09:57:05Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
       "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
@@ -1042,13 +1049,6 @@
       "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
       "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
       "ts": "2026-12-30T06:44:35Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference.",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "ts": "2026-12-30T06:23:11Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48638,
+    "last": 48653,
     "high_24h": 48835,
     "low_24h": 47678,
-    "chg_pct": 0.02
+    "chg_pct": 0.04
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.89,
-    "WTI": 77.59,
-    "VIX": 15.69,
-    "asof": "2026-12-30T09:45:12Z"
+    "DXY": 106.93,
+    "WTI": 77.48,
+    "VIX": 15.67,
+    "asof": "2026-12-30T10:00:00Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T09:45:12Z",
+  "board_asof": "2026-12-30T10:00:00Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
