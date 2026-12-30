@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:59:53Z",
+  "generated_at": "2026-12-30T09:14:55Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48758,
-      "chg_pct": 0.24,
+      "last": 48711,
+      "chg_pct": -0.11,
       "history": [
-        48028,
         48031,
         48149,
         48058,
@@ -89,16 +88,16 @@
         48532,
         48663,
         48721,
-        48758
+        48758,
+        48711
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1577.87,
-      "chg_pct": 1.2,
+      "last": 1573.37,
+      "chg_pct": 0.77,
       "history": [
-        1536.07,
         1536.29,
         1539.53,
         1538.94,
@@ -137,16 +136,16 @@
         1571.7,
         1575.4,
         1576.01,
-        1577.87
+        1577.87,
+        1573.37
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.67,
-      "chg_pct": 1.39,
+      "last": 60.61,
+      "chg_pct": 1.12,
       "history": [
-        59.27,
         59.29,
         59.44,
         59.42,
@@ -185,7 +184,8 @@
         59.98,
         60.22,
         60.55,
-        60.67
+        60.67,
+        60.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48758,
-    "high_24h": 48797,
+    "last": 48721,
+    "high_24h": 48835,
     "low_24h": 47678,
-    "chg_pct": 0.24
+    "chg_pct": -0.1
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.85,
-    "WTI": 78.12,
-    "VIX": 15.79,
-    "asof": "2026-12-30T08:59:53Z"
+    "DXY": 106.9,
+    "WTI": 78.02,
+    "VIX": 15.74,
+    "asof": "2026-12-30T09:14:55Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T08:59:53Z",
+  "board_asof": "2026-12-30T09:14:55Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
