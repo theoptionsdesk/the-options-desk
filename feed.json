@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T01:44:01Z",
+  "generated_at": "2026-12-30T01:58:58Z",
   "session": {
     "day_label": "TUE",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48269,
-      "chg_pct": -1.5,
+      "last": 48192,
+      "chg_pct": -1.63,
       "history": [
-        48025,
         48008,
         47878,
         47827,
@@ -89,16 +88,16 @@
         48125,
         48028,
         48117,
-        48269
+        48269,
+        48192
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1543.41,
-      "chg_pct": -1.98,
+      "last": 1540.48,
+      "chg_pct": -2.1,
       "history": [
-        1533.08,
         1532.78,
         1529.59,
         1530.27,
@@ -137,16 +136,16 @@
         1540.35,
         1534.86,
         1540.43,
-        1543.41
+        1543.41,
+        1540.48
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.59,
-      "chg_pct": -0.59,
+      "last": 59.44,
+      "chg_pct": -0.89,
       "history": [
-        59.08,
         58.96,
         58.83,
         58.81,
@@ -185,7 +184,8 @@
         59.45,
         59.22,
         59.49,
-        59.59
+        59.59,
+        59.44
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "ts": "2026-12-30T01:46:12Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
       "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
       "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
@@ -1056,13 +1063,6 @@
       "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
       "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
       "ts": "2026-12-29T21:31:47Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "ts": "2026-12-29T21:08:46Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48265,
+    "last": 48206,
     "high_24h": 49237,
     "low_24h": 47720,
-    "chg_pct": -1.5
+    "chg_pct": -1.63
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.82,
-    "WTI": 78.53,
+    "DXY": 106.8,
+    "WTI": 78.47,
     "VIX": 15.55,
-    "asof": "2026-12-30T01:44:01Z"
+    "asof": "2026-12-30T01:58:58Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T01:44:01Z",
+  "board_asof": "2026-12-30T01:58:58Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
