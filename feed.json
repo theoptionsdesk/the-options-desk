@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:30:30Z",
+  "generated_at": "2026-12-30T10:45:50Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48649,
-      "chg_pct": 0.23,
+      "last": 48686,
+      "chg_pct": 0.74,
       "history": [
-        48117,
         48269,
         48192,
         48162,
@@ -89,16 +88,16 @@
         48644,
         48644,
         48642,
-        48649
+        48649,
+        48686
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1574.34,
-      "chg_pct": 1.15,
+      "last": 1573.76,
+      "chg_pct": 1.46,
       "history": [
-        1540.43,
         1543.41,
         1540.48,
         1540.14,
@@ -137,16 +136,16 @@
         1573.55,
         1573.55,
         1573.32,
-        1574.34
+        1574.34,
+        1573.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.3,
-      "chg_pct": 0.97,
+      "last": 60.25,
+      "chg_pct": 1.25,
       "history": [
-        59.49,
         59.59,
         59.44,
         59.33,
@@ -185,7 +184,8 @@
         60.25,
         60.25,
         60.25,
-        60.3
+        60.3,
+        60.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "ts": "2026-12-30T10:31:09Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-30T08:09:35Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "ts": "2026-12-30T07:50:23Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
       "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48649,
+    "last": 48610,
     "high_24h": 48881,
     "low_24h": 47678,
-    "chg_pct": 0.22
+    "chg_pct": 0.55
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.89,
-    "WTI": 77.29,
-    "VIX": 15.76,
-    "asof": "2026-12-30T10:30:30Z"
+    "DXY": 106.91,
+    "WTI": 77.33,
+    "VIX": 15.72,
+    "asof": "2026-12-30T10:45:50Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T10:30:30Z",
+  "board_asof": "2026-12-30T10:45:50Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
