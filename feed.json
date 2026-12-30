@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:00:35Z",
+  "generated_at": "2026-12-30T11:15:38Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48780,
-      "chg_pct": 1.02,
+      "last": 48717,
+      "chg_pct": 1.08,
       "history": [
-        48162,
         48303,
         48041,
         48163,
@@ -89,16 +88,16 @@
         48649,
         48686,
         48771,
-        48780
+        48780,
+        48717
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1578.75,
-      "chg_pct": 1.97,
+      "last": 1578.33,
+      "chg_pct": 2.1,
       "history": [
-        1540.14,
         1546.4,
         1539.48,
         1543.98,
@@ -137,16 +136,16 @@
         1574.34,
         1573.76,
         1578.55,
-        1578.75
+        1578.75,
+        1578.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.4,
-      "chg_pct": 1.65,
+      "last": 60.3,
+      "chg_pct": 1.58,
       "history": [
-        59.33,
         59.52,
         59.21,
         59.36,
@@ -185,7 +184,8 @@
         60.3,
         60.25,
         60.41,
-        60.4
+        60.4,
+        60.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1008,6 +1008,13 @@
     }
   },
   "news": [
+    {
+      "tag": "CRYPTO",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector\u2019s adoption in 2027.",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T11:00:00Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
@@ -1056,13 +1063,6 @@
       "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
       "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T08:09:35Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
-      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T07:44:17Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48775,
+    "last": 48700,
     "high_24h": 48881,
     "low_24h": 47678,
-    "chg_pct": 1.02
+    "chg_pct": 1.08
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.91,
-    "WTI": 77.31,
-    "VIX": 15.7,
-    "asof": "2026-12-30T11:00:35Z"
+    "DXY": 106.89,
+    "WTI": 76.97,
+    "VIX": 15.69,
+    "asof": "2026-12-30T11:15:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T11:00:35Z",
+  "board_asof": "2026-12-30T11:15:38Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
