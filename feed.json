@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:14:38Z",
+  "generated_at": "2026-12-30T06:29:38Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48692,
-      "chg_pct": -0.61,
+      "last": 48702,
+      "chg_pct": -0.43,
       "history": [
-        47980,
         47994,
         48062,
         48083,
@@ -89,16 +88,16 @@
         48577,
         48615,
         48631,
-        48692
+        48692,
+        48702
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1575.86,
-      "chg_pct": 0.1,
+      "last": 1577.68,
+      "chg_pct": 0.32,
       "history": [
-        1535.73,
         1536.26,
         1538.81,
         1538.45,
@@ -137,16 +136,16 @@
         1571.89,
         1571.95,
         1574.12,
-        1575.86
+        1575.86,
+        1577.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.21,
-      "chg_pct": 0.05,
+      "chg_pct": 0.18,
       "history": [
-        59.03,
         59.04,
         59.25,
         59.35,
@@ -185,6 +184,7 @@
         60.07,
         60.16,
         60.13,
+        60.21,
         60.21
       ],
       "status": "tracked",
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.44,
+        674.48,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.38,
+        343.41,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.14,
+        14.13,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.0,
+        63.01,
         63.0,
         63.03,
         63.03,
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "ts": "2026-12-30T06:23:11Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -1035,13 +1042,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T06:00:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "ts": "2026-12-30T05:42:45Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48692,
+    "last": 48702,
     "high_24h": 48917,
     "low_24h": 47678,
-    "chg_pct": -0.6
+    "chg_pct": -0.43
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 106.78,
-    "WTI": 78.18,
+    "WTI": 77.97,
     "VIX": 15.55,
-    "asof": "2026-12-30T06:14:38Z"
+    "asof": "2026-12-30T06:29:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T06:14:38Z",
+  "board_asof": "2026-12-30T06:29:38Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
