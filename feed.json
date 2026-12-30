@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:12:38Z",
+  "generated_at": "2026-12-30T23:27:47Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49729,
-      "chg_pct": 3.29,
+      "last": 49778,
+      "chg_pct": 3.53,
       "history": [
-        48709,
         48802,
         48753,
         48625,
@@ -89,16 +88,16 @@
         49662,
         49751,
         49605,
-        49729
+        49729,
+        49778
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1581.35,
-      "chg_pct": 2.83,
+      "last": 1582.11,
+      "chg_pct": 2.98,
       "history": [
-        1571.32,
         1575.18,
         1573.56,
         1570.04,
@@ -137,16 +136,16 @@
         1586.22,
         1586.34,
         1580.38,
-        1581.35
+        1581.35,
+        1582.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 59.96,
-      "chg_pct": 0.88,
+      "chg_pct": 0.97,
       "history": [
-        59.53,
         59.67,
         59.63,
         59.48,
@@ -185,6 +184,7 @@
         60.0,
         60.02,
         59.87,
+        59.96,
         59.96
       ],
       "status": "tracked",
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.46,
+        730.47,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.58,
+        729.61,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.17,
+        666.18,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.2,
+        339.18,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.7,
+        271.71,
         271.84
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "ts": "2026-12-30T23:13:14Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
       "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
       "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
@@ -1056,13 +1063,6 @@
       "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
       "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
       "ts": "2026-12-30T19:47:49Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "ts": "2026-12-30T19:43:41Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49729,
+    "last": 49720,
     "high_24h": 49785,
     "low_24h": 47678,
-    "chg_pct": 3.33
+    "chg_pct": 3.44
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 106.98,
-    "WTI": 77.43,
+    "WTI": 77.42,
     "VIX": 16.82,
-    "asof": "2026-12-30T23:12:38Z"
+    "asof": "2026-12-30T23:27:47Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T23:12:38Z",
+  "board_asof": "2026-12-30T23:27:47Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
