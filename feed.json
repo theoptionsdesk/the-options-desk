@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:50:56Z",
+  "generated_at": "2026-12-30T14:00:56Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48679,
-      "chg_pct": 1.02,
+      "last": 48722,
+      "chg_pct": 0.94,
       "history": [
-        47913,
         48335,
         48577,
         48615,
@@ -89,16 +88,16 @@
         48562,
         48538,
         48596,
-        48679
+        48679,
+        48722
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1576.81,
-      "chg_pct": 2.08,
+      "last": 1578.76,
+      "chg_pct": 2.02,
       "history": [
-        1543.06,
         1557.69,
         1571.89,
         1571.95,
@@ -137,16 +136,16 @@
         1573.86,
         1572.79,
         1573.59,
-        1576.81
+        1576.81,
+        1578.76
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.34,
-      "chg_pct": 1.55,
+      "last": 60.35,
+      "chg_pct": 1.45,
       "history": [
-        59.09,
         59.62,
         60.07,
         60.16,
@@ -185,7 +184,8 @@
         60.24,
         60.17,
         60.22,
-        60.34
+        60.34,
+        60.35
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.44,
+        674.48,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.38,
+        343.41,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.14,
+        14.13,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.0,
+        63.01,
         63.0,
         63.03,
         63.03,
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "ts": "2026-12-30T13:58:56Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash\u2019s Ironwood shielded pool with quantum-resistant alternatives.",
+      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T13:48:57Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
       "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
@@ -1028,13 +1042,6 @@
       "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI\u2019s reliance on Nvidia for inference.",
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
       "ts": "2026-12-30T13:33:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "ts": "2026-12-30T13:25:09Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
       "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T13:03:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "summary": "Coinbase director Conor Grogan analyzed Bitcoin\u2019s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T11:44:23Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48683,
+    "last": 48738,
     "high_24h": 48898,
     "low_24h": 47678,
-    "chg_pct": 0.96
+    "chg_pct": 0.94
   },
   "macro": {
-    "10Y": 5.09,
+    "10Y": 5.08,
     "DXY": 106.89,
-    "WTI": 77.27,
+    "WTI": 76.92,
     "VIX": 15.59,
-    "asof": "2026-12-30T13:50:56Z"
+    "asof": "2026-12-30T14:00:56Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,31 +1104,31 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T13:50:56Z",
+  "board_asof": "2026-12-30T14:00:56Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "premarket",
-    "asof": "7:50 AM CT (premarket)",
+    "asof": "8:00 AM CT (premarket)",
     "tickers": [
       {
         "sym": "SPY",
-        "price": 736.94,
-        "chg_pct": 0.09,
+        "price": 737.3,
+        "chg_pct": 0.14,
         "ref": 736.25,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "QQQ",
-        "price": 677.7,
-        "chg_pct": 0.45,
+        "price": 678.0,
+        "chg_pct": 0.5,
         "ref": 674.66,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "NVDA",
-        "price": 141.17,
+        "price": 141.16,
         "chg_pct": 0.76,
         "ref": 140.1,
         "ref_name": "prior close",
@@ -1136,23 +1136,23 @@
       },
       {
         "sym": "AAPL",
-        "price": 342.67,
-        "chg_pct": -0.21,
-        "ref": 343.38,
+        "price": 342.85,
+        "chg_pct": -0.16,
+        "ref": 343.41,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "MSFT",
-        "price": 462.35,
-        "chg_pct": 0.11,
+        "price": 462.49,
+        "chg_pct": 0.14,
         "ref": 461.84,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AMZN",
-        "price": 274.78,
+        "price": 274.79,
         "chg_pct": 0.28,
         "ref": 274.01,
         "ref_name": "prior close",
@@ -1160,40 +1160,40 @@
       },
       {
         "sym": "META",
-        "price": 720.14,
-        "chg_pct": -0.25,
+        "price": 720.79,
+        "chg_pct": -0.16,
         "ref": 721.95,
         "ref_name": "prior close",
         "state": "below"
       },
       {
         "sym": "GOOGL",
-        "price": 285.83,
-        "chg_pct": 0.12,
+        "price": 285.91,
+        "chg_pct": 0.15,
         "ref": 285.49,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "AVGO",
-        "price": 402.66,
-        "chg_pct": 1.15,
+        "price": 402.71,
+        "chg_pct": 1.16,
         "ref": 398.09,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "TSLA",
-        "price": 386.65,
-        "chg_pct": 0.67,
+        "price": 386.81,
+        "chg_pct": 0.71,
         "ref": 384.08,
         "ref_name": "prior close",
         "state": "above"
       },
       {
         "sym": "SMH",
-        "price": 448.75,
-        "chg_pct": 1.04,
+        "price": 448.99,
+        "chg_pct": 1.1,
         "ref": 444.12,
         "ref_name": "prior close",
         "state": "above"
@@ -1205,31 +1205,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 738.67,
-          "dist": 1.73
+          "dist": 1.37
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 738.01,
-          "dist": 1.07
+          "dist": 0.71
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 736.25,
-          "dist": -0.69
+          "dist": -1.05
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 736.09,
-          "dist": -0.85
+          "dist": -1.21
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 734.55,
-          "dist": -2.39
+          "dist": -2.75
         }
       ],
       "QQQ": [
@@ -1237,31 +1237,31 @@
           "key": "PDH",
           "name": "Prior-day high",
           "px": 679.33,
-          "dist": 1.63
+          "dist": 1.33
         },
         {
           "key": "PMH",
           "name": "Premarket high",
           "px": 679.01,
-          "dist": 1.31
+          "dist": 1.01
         },
         {
           "key": "PDC",
           "name": "Prior close",
           "px": 674.66,
-          "dist": -3.04
+          "dist": -3.34
         },
         {
           "key": "PML",
           "name": "Premarket low",
           "px": 674.21,
-          "dist": -3.49
+          "dist": -3.79
         },
         {
           "key": "PDL",
           "name": "Prior-day low",
           "px": 673.29,
-          "dist": -4.41
+          "dist": -4.71
         }
       ]
     },
@@ -1271,15 +1271,15 @@
   "desk_notes": {
     "date": "2026-12-30",
     "phase": "premarket",
-    "asof": "7:50 AM CT",
+    "asof": "8:00 AM CT",
     "notes": [
       {
-        "t": "7:50 AM CT",
+        "t": "8:00 AM CT",
         "iso": "",
         "sym": "",
         "kind": "premarket",
         "tone": "good",
-        "text": "Premarket: SPY 736.94 (+0.09%), QQQ 677.70 (+0.45%) vs yesterday's close. Range so far: SPY 736.09-738.01, QQQ 674.21-679.01. Leaders: 7 of 9 green; up most AVGO +1.15%, SMH +1.04%; down most META -0.25%, AAPL -0.21%."
+        "text": "Premarket: SPY 737.30 (+0.14%), QQQ 678.00 (+0.50%) vs yesterday's close. Range so far: SPY 736.09-738.01, QQQ 674.21-679.01. Leaders: 7 of 9 green; up most AVGO +1.16%, SMH +1.10%; down most AAPL -0.16%, META -0.16%."
       }
     ]
   },
