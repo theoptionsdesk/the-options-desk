@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T05:59:33Z",
+  "generated_at": "2026-12-30T06:14:38Z",
   "session": {
-    "day_label": "TUE",
+    "day_label": "WED",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-30T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48631,
-      "chg_pct": -0.71,
+      "last": 48692,
+      "chg_pct": -0.61,
       "history": [
-        48044,
         47980,
         47994,
         48062,
@@ -89,16 +88,16 @@
         48335,
         48577,
         48615,
-        48631
+        48631,
+        48692
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1574.12,
-      "chg_pct": -0.08,
+      "last": 1575.86,
+      "chg_pct": 0.1,
       "history": [
-        1537.65,
         1535.73,
         1536.26,
         1538.81,
@@ -137,16 +136,16 @@
         1557.69,
         1571.89,
         1571.95,
-        1574.12
+        1574.12,
+        1575.86
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.13,
-      "chg_pct": 0.08,
+      "last": 60.21,
+      "chg_pct": 0.05,
       "history": [
-        59.15,
         59.03,
         59.04,
         59.25,
@@ -185,7 +184,8 @@
         59.62,
         60.07,
         60.16,
-        60.13
+        60.13,
+        60.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.48,
+        674.44,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.41,
+        343.38,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.13,
+        14.14,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.01,
+        63.0,
         63.0,
         63.03,
         63.03,
@@ -1010,31 +1010,38 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "ts": "2026-12-30T06:07:04Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "The boldest bitcoin predictions for 2026 are in \u2014 from $25,000 to $150,000",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "ts": "2026-12-30T06:06:23Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
+      "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "ts": "2026-12-30T06:00:01Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T06:00:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "ts": "2026-12-30T05:42:45Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "ts": "2026-12-30T04:51:27Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
-      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "ts": "2026-12-30T04:37:33Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "ts": "2026-12-30T04:09:25Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a \u201croutine review\u201d of the asset manager\u2019s US product lineup.",
       "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-29T23:02:40Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-29T22:12:43Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48616,
-    "high_24h": 49013,
+    "last": 48692,
+    "high_24h": 48917,
     "low_24h": 47678,
-    "chg_pct": -0.76
+    "chg_pct": -0.6
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.76,
-    "WTI": 78.2,
+    "DXY": 106.78,
+    "WTI": 78.18,
     "VIX": 15.55,
-    "asof": "2026-12-30T05:59:33Z"
+    "asof": "2026-12-30T06:14:38Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T05:59:33Z",
+  "board_asof": "2026-12-30T06:14:38Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
