@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:59:49Z",
+  "generated_at": "2026-12-30T08:14:50Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48536,
-      "chg_pct": 0.11,
+      "last": 48532,
+      "chg_pct": 0.02,
       "history": [
-        48062,
         48067,
         48135,
         48069,
@@ -89,16 +88,16 @@
         48630,
         48507,
         48614,
-        48536
+        48536,
+        48532
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1571.98,
-      "chg_pct": 1.1,
+      "last": 1571.7,
+      "chg_pct": 1.19,
       "history": [
-        1535.6,
         1535.85,
         1537.53,
         1536.21,
@@ -137,16 +136,16 @@
         1570.01,
         1567.2,
         1574.28,
-        1571.98
+        1571.98,
+        1571.7
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.97,
-      "chg_pct": 0.59,
+      "last": 59.98,
+      "chg_pct": 0.54,
       "history": [
-        59.3,
         59.31,
         59.43,
         59.38,
@@ -185,7 +184,8 @@
         60.01,
         59.86,
         60.09,
-        59.97
+        59.97,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -252,7 +252,7 @@
         675.52,
         675.12,
         674.59,
-        674.44,
+        674.48,
         674.2,
         674.42,
         674.84,
@@ -472,7 +472,7 @@
         343.44,
         343.39,
         343.69,
-        343.38,
+        343.41,
         343.4
       ],
       "status": "watching",
@@ -951,7 +951,7 @@
         14.1,
         14.12,
         14.06,
-        14.14,
+        14.13,
         14.14,
         14.12
       ],
@@ -972,7 +972,7 @@
         63.06,
         63.04,
         63.03,
-        63.0,
+        63.01,
         63.0,
         63.03,
         63.03,
@@ -1008,6 +1008,13 @@
     }
   },
   "news": [
+    {
+      "tag": "CRYPTO",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+      "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T08:09:35Z"
+    },
     {
       "tag": "MARKETS",
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
@@ -1056,13 +1063,6 @@
       "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
       "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T03:58:16Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-      "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
-      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T01:54:18Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48546,
+    "last": 48532,
     "high_24h": 48797,
     "low_24h": 47678,
-    "chg_pct": 0.11
+    "chg_pct": 0.12
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.81,
-    "WTI": 78.1,
+    "DXY": 106.77,
+    "WTI": 78.12,
     "VIX": 15.55,
-    "asof": "2026-12-30T07:59:49Z"
+    "asof": "2026-12-30T08:14:50Z"
   },
   "pulse": null,
   "today_label": "Tue 12/29",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-30T07:59:49Z",
+  "board_asof": "2026-12-30T08:14:50Z",
   "desk_tracker": {
     "date": "2026-12-29",
     "phase": "session",
