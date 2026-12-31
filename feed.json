@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:59:13Z",
+  "generated_at": "2026-12-31T12:14:15Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51018,
-      "chg_pct": 4.95,
+      "last": 50945,
+      "chg_pct": 4.48,
       "history": [
-        50896,
         50997,
         50785,
         50825,
@@ -89,16 +88,16 @@
         51026,
         50998,
         51052,
-        51018
+        51018,
+        50945
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1639.97,
-      "chg_pct": 3.93,
+      "last": 1637.49,
+      "chg_pct": 3.58,
       "history": [
-        1644.58,
         1649.29,
         1641.96,
         1638.93,
@@ -137,16 +136,16 @@
         1636.22,
         1638.06,
         1640.03,
-        1639.97
+        1639.97,
+        1637.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.36,
-      "chg_pct": 1.76,
+      "last": 61.41,
+      "chg_pct": 1.62,
       "history": [
-        61.27,
         61.51,
         61.22,
         61.21,
@@ -185,7 +184,8 @@
         60.87,
         60.94,
         61.22,
-        61.36
+        61.36,
+        61.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
+      "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child\u2019s degree, your loan payments could earn a 401(k) match.",
+      "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+      "ts": "2026-12-31T12:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
       "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -1056,13 +1063,6 @@
       "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
       "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T05:09:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "ts": "2026-12-31T03:26:20Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51018,
+    "last": 50945,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 4.95
+    "chg_pct": 4.5
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 107.05,
     "WTI": 81.06,
-    "VIX": 17.79,
-    "asof": "2026-12-31T11:59:13Z"
+    "VIX": 17.85,
+    "asof": "2026-12-31T12:14:15Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T11:59:13Z",
+  "board_asof": "2026-12-31T12:14:15Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
