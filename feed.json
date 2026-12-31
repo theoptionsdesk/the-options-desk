@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:51:05Z",
+  "generated_at": "2026-12-31T22:06:11Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49375,
-      "chg_pct": 0.75,
+      "last": 49394,
+      "chg_pct": 0.98,
       "history": [
-        50358,
         50296,
         50072,
         49999,
@@ -89,16 +88,16 @@
         49230,
         49252,
         49405,
-        49375
+        49375,
+        49394
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1595.54,
-      "chg_pct": 1.36,
+      "last": 1597.11,
+      "chg_pct": 1.74,
       "history": [
-        1625.0,
         1627.63,
         1618.43,
         1618.0,
@@ -137,16 +136,16 @@
         1587.23,
         1588.65,
         1595.2,
-        1595.54
+        1595.54,
+        1597.11
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.9,
-      "chg_pct": 0.72,
+      "last": 59.91,
+      "chg_pct": 1.12,
       "history": [
-        60.55,
         60.66,
         60.22,
         60.18,
@@ -185,7 +184,8 @@
         59.57,
         59.65,
         59.98,
-        59.9
+        59.9,
+        59.91
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+      "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+      "ts": "2026-12-31T21:18:51Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "ts": "2026-12-31T21:18:13Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
       "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -1021,20 +1035,6 @@
       "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
       "ts": "2026-12-31T19:29:07Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "ts": "2026-12-31T19:21:31Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "ts": "2026-12-31T18:06:35Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49380,
+    "last": 49394,
     "high_24h": 51577,
-    "low_24h": 48788,
-    "chg_pct": 0.84
+    "low_24h": 48948,
+    "chg_pct": 0.99
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T21:51:05Z",
+  "board_asof": "2026-12-31T22:06:11Z",
   "desk_tracker": {
     "date": "2026-12-31",
     "phase": "session",
