@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:28:23Z",
+  "generated_at": "2026-12-31T04:43:21Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51202,
-      "chg_pct": 6.74,
+      "last": 51149,
+      "chg_pct": 6.71,
       "history": [
-        48376,
         48370,
         48381,
         48357,
@@ -89,16 +88,16 @@
         51008,
         51058,
         51235,
-        51202
+        51202,
+        51149
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1644.95,
-      "chg_pct": 6.7,
+      "last": 1643.34,
+      "chg_pct": 6.56,
       "history": [
-        1559.36,
         1560.26,
         1564.26,
         1562.97,
@@ -137,16 +136,16 @@
         1644.72,
         1643.85,
         1646.07,
-        1644.95
+        1644.95,
+        1643.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.18,
-      "chg_pct": 3.52,
+      "last": 61.14,
+      "chg_pct": 3.53,
       "history": [
-        58.76,
         58.82,
         58.9,
         58.93,
@@ -185,7 +184,8 @@
         61.24,
         61.22,
         61.25,
-        61.18
+        61.18,
+        61.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1038,7 +1038,7 @@
     },
     {
       "tag": "CRYPTO",
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
       "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.",
       "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T23:26:58Z"
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51202,
+    "last": 51149,
     "high_24h": 51577,
     "low_24h": 47900,
     "chg_pct": 6.71
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.01,
+    "DXY": 107.0,
     "WTI": 79.18,
     "VIX": 16.82,
-    "asof": "2026-12-31T04:28:23Z"
+    "asof": "2026-12-31T04:43:21Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T04:28:23Z",
+  "board_asof": "2026-12-31T04:43:21Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
