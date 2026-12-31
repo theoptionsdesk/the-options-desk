@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:28:13Z",
+  "generated_at": "2026-12-31T02:42:58Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50930,
-      "chg_pct": 5.35,
+      "last": 50887,
+      "chg_pct": 5.97,
       "history": [
-        48404,
         48422,
         48362,
         48270,
@@ -89,16 +88,16 @@
         50917,
         50857,
         50790,
-        50930
+        50930,
+        50887
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1645.43,
-      "chg_pct": 6.38,
+      "last": 1644.04,
+      "chg_pct": 6.79,
       "history": [
-        1560.58,
         1562.95,
         1560.2,
         1557.25,
@@ -137,16 +136,16 @@
         1636.85,
         1639.83,
         1641.33,
-        1645.43
+        1645.43,
+        1644.04
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.25,
-      "chg_pct": 2.87,
+      "last": 61.26,
+      "chg_pct": 3.45,
       "history": [
-        58.81,
         58.88,
         58.81,
         58.64,
@@ -185,7 +184,8 @@
         61.17,
         60.98,
         61.06,
-        61.25
+        61.25,
+        61.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.47,
+        730.46,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.61,
+        729.58,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.18,
+        666.17,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.18,
+        339.2,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.71,
+        271.7,
         271.84
       ],
       "status": "watching",
@@ -1009,18 +1009,18 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "China's factory activity contracts for a third straight month",
+      "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "ts": "2026-12-31T02:38:56Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T02:14:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "China's factory activity contracts for a third straight month",
-      "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "ts": "2026-12-31T02:05:34Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50919,
+    "last": 50888,
     "high_24h": 51577,
     "low_24h": 47678,
-    "chg_pct": 5.35
+    "chg_pct": 5.93
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.07,
+    "DXY": 107.03,
     "WTI": 78.49,
     "VIX": 16.82,
-    "asof": "2026-12-31T02:28:13Z"
+    "asof": "2026-12-31T02:42:58Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T02:28:13Z",
+  "board_asof": "2026-12-31T02:42:58Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
