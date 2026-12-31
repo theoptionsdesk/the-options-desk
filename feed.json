@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:43:21Z",
+  "generated_at": "2026-12-31T04:58:21Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51149,
-      "chg_pct": 6.71,
+      "last": 51338,
+      "chg_pct": 7.15,
       "history": [
-        48370,
         48381,
         48357,
         48279,
@@ -89,16 +88,16 @@
         51058,
         51235,
         51202,
-        51149
+        51149,
+        51338
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1643.34,
-      "chg_pct": 6.56,
+      "last": 1647.9,
+      "chg_pct": 6.8,
       "history": [
-        1560.26,
         1564.26,
         1562.97,
         1559.72,
@@ -137,16 +136,16 @@
         1643.85,
         1646.07,
         1644.95,
-        1643.34
+        1643.34,
+        1647.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.14,
-      "chg_pct": 3.53,
+      "last": 61.33,
+      "chg_pct": 3.78,
       "history": [
-        58.82,
         58.9,
         58.93,
         58.87,
@@ -185,7 +184,8 @@
         61.22,
         61.25,
         61.18,
-        61.14
+        61.14,
+        61.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.47,
+        730.46,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.61,
+        729.58,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.18,
+        666.17,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.18,
+        339.2,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.71,
+        271.7,
         271.84
       ],
       "status": "watching",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51149,
+    "last": 51338,
     "high_24h": 51577,
     "low_24h": 47900,
-    "chg_pct": 6.71
+    "chg_pct": 7.15
   },
   "macro": {
     "10Y": 5.06,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T04:43:21Z",
+  "board_asof": "2026-12-31T04:58:21Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
