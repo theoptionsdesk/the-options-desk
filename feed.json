@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:59:04Z",
+  "generated_at": "2026-12-31T10:14:03Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50867,
-      "chg_pct": 4.55,
+      "last": 50866,
+      "chg_pct": 4.58,
       "history": [
-        50943,
         51452,
         51461,
         50917,
@@ -89,16 +88,16 @@
         50994,
         50721,
         50847,
-        50867
+        50867,
+        50866
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1634.03,
-      "chg_pct": 3.84,
+      "last": 1632.43,
+      "chg_pct": 3.77,
       "history": [
-        1629.76,
         1647.51,
         1653.73,
         1636.85,
@@ -137,16 +136,16 @@
         1636.32,
         1628.89,
         1632.31,
-        1634.03
+        1634.03,
+        1632.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.58,
-      "chg_pct": 0.57,
+      "last": 60.65,
+      "chg_pct": 0.67,
       "history": [
-        61.36,
         61.71,
         61.82,
         61.17,
@@ -185,7 +184,8 @@
         60.76,
         60.4,
         60.45,
-        60.58
+        60.58,
+        60.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,13 +1010,6 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "ts": "2026-12-31T08:59:05Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
       "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -1058,6 +1051,13 @@
       "ts": "2026-12-31T05:09:07Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "ts": "2026-12-31T03:26:20Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
       "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50855,
+    "last": 50871,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 4.6
+    "chg_pct": 4.58
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.94,
+    "DXY": 106.95,
     "WTI": 80.64,
-    "VIX": 17.62,
-    "asof": "2026-12-31T09:59:04Z"
+    "VIX": 17.59,
+    "asof": "2026-12-31T10:14:03Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T09:59:04Z",
+  "board_asof": "2026-12-31T10:14:03Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
