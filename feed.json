@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:13:43Z",
+  "generated_at": "2026-12-31T05:28:25Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51292,
-      "chg_pct": 6.08,
+      "last": 51173,
+      "chg_pct": 5.34,
       "history": [
-        48357,
         48279,
         48262,
         48259,
@@ -89,16 +88,16 @@
         51202,
         51149,
         51338,
-        51292
+        51292,
+        51173
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1645.55,
-      "chg_pct": 5.65,
+      "last": 1643.53,
+      "chg_pct": 4.5,
       "history": [
-        1562.97,
         1559.72,
         1558.15,
         1557.86,
@@ -137,16 +136,16 @@
         1644.95,
         1643.34,
         1647.9,
-        1645.55
+        1645.55,
+        1643.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.26,
-      "chg_pct": 2.68,
+      "last": 61.14,
+      "chg_pct": 1.76,
       "history": [
-        58.93,
         58.87,
         58.75,
         58.73,
@@ -185,7 +184,8 @@
         61.18,
         61.14,
         61.33,
-        61.26
+        61.26,
+        61.14
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.47,
+        730.46,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.61,
+        729.58,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.18,
+        666.17,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.18,
+        339.2,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.71,
+        271.7,
         271.84
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-31T05:09:07Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
       "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T22:19:54Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T22:11:27Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51263,
+    "last": 51180,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 6.07
+    "chg_pct": 5.27
   },
   "macro": {
     "10Y": 5.06,
     "DXY": 107.01,
-    "WTI": 79.18,
+    "WTI": 79.19,
     "VIX": 16.82,
-    "asof": "2026-12-31T05:13:43Z"
+    "asof": "2026-12-31T05:28:25Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T05:13:43Z",
+  "board_asof": "2026-12-31T05:28:25Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
