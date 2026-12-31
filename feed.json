@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:21:16Z",
+  "generated_at": "2026-12-31T23:36:13Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49318,
-      "chg_pct": -0.93,
+      "last": 49191,
+      "chg_pct": -1.11,
       "history": [
-        49383,
         49331,
         49162,
         49019,
@@ -89,16 +88,16 @@
         49525,
         49619,
         49433,
-        49318
+        49318,
+        49191
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1597.74,
-      "chg_pct": 0.88,
+      "last": 1595.5,
+      "chg_pct": 0.86,
       "history": [
-        1595.02,
         1589.39,
         1585.63,
         1585.6,
@@ -137,16 +136,16 @@
         1604.21,
         1606.5,
         1603.55,
-        1597.74
+        1597.74,
+        1595.5
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.79,
-      "chg_pct": -0.41,
+      "last": 59.64,
+      "chg_pct": -0.55,
       "history": [
-        59.36,
         59.29,
         59.21,
         59.22,
@@ -185,7 +184,8 @@
         60.3,
         60.23,
         59.98,
-        59.79
+        59.79,
+        59.64
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "Trump hikes Canada auto tariffs to 35%",
       "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "ts": "2026-12-31T22:42:42Z"
+      "ts": "2026-12-31T23:22:08Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49305,
+    "last": 49189,
     "high_24h": 51577,
     "low_24h": 48948,
-    "chg_pct": -0.94
+    "chg_pct": -1.11
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T23:21:16Z",
+  "board_asof": "2026-12-31T23:36:13Z",
   "desk_tracker": {
     "date": "2026-12-31",
     "phase": "session",
