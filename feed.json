@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:29:17Z",
+  "generated_at": "2026-12-31T12:44:18Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50844,
-      "chg_pct": 4.43,
+      "last": 50980,
+      "chg_pct": 4.72,
       "history": [
-        50785,
         50825,
         51008,
         51058,
@@ -89,16 +88,16 @@
         51052,
         51018,
         50945,
-        50844
+        50844,
+        50980
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1633.8,
-      "chg_pct": 3.61,
+      "last": 1638.25,
+      "chg_pct": 3.83,
       "history": [
-        1641.96,
         1638.93,
         1644.72,
         1643.85,
@@ -137,16 +136,16 @@
         1640.03,
         1639.97,
         1637.49,
-        1633.8
+        1633.8,
+        1638.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.4,
-      "chg_pct": 1.78,
+      "last": 62.19,
+      "chg_pct": 3.07,
       "history": [
-        61.22,
         61.21,
         61.24,
         61.22,
@@ -185,7 +184,8 @@
         61.22,
         61.36,
         61.41,
-        61.4
+        61.4,
+        62.19
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-31T12:30:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
       "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
@@ -1056,13 +1063,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T06:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-31T05:09:07Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50844,
+    "last": 50959,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 4.43
+    "chg_pct": 4.69
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.07,
+    "DXY": 107.08,
     "WTI": 80.69,
-    "VIX": 17.77,
-    "asof": "2026-12-31T12:29:17Z"
+    "VIX": 17.95,
+    "asof": "2026-12-31T12:44:18Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T12:29:17Z",
+  "board_asof": "2026-12-31T12:44:18Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
