@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T05:58:28Z",
+  "generated_at": "2026-12-31T06:04:44Z",
   "session": {
-    "day_label": "WED",
+    "day_label": "THU",
     "market_state": "CLOSED",
-    "next_open": "TOMORROW 8:30 CT",
+    "next_open": "TODAY 8:30 CT",
     "next_open_iso": "2026-12-31T14:30:00Z",
     "position": "FLAT",
     "desk_arms": null
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51271,
-      "chg_pct": 5.45,
+      "last": 51360,
+      "chg_pct": 5.48,
       "history": [
-        48259,
         48236,
         48236,
         48533,
@@ -89,16 +88,16 @@
         51292,
         51173,
         51228,
-        51271
+        51271,
+        51360
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1649.93,
-      "chg_pct": 4.82,
+      "last": 1653.0,
+      "chg_pct": 4.94,
       "history": [
-        1557.86,
         1557.26,
         1557.26,
         1559.78,
@@ -137,16 +136,16 @@
         1645.55,
         1643.53,
         1648.4,
-        1649.93
+        1649.93,
+        1653.0
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.2,
-      "chg_pct": 1.78,
+      "last": 61.3,
+      "chg_pct": 1.83,
       "history": [
-        58.73,
         58.78,
         58.78,
         58.98,
@@ -185,7 +184,8 @@
         61.26,
         61.14,
         61.17,
-        61.2
+        61.2,
+        61.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.46,
+        730.47,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.58,
+        729.61,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.17,
+        666.18,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.2,
+        339.18,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.7,
+        271.71,
         271.84
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "ts": "2026-12-31T06:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
       "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
@@ -1042,13 +1049,6 @@
       "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T02:14:05Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
-      "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
-      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-      "ts": "2026-12-31T00:24:13Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51271,
+    "last": 51358,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 5.45
+    "chg_pct": 5.48
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.04,
+    "DXY": 107.03,
     "WTI": 79.19,
     "VIX": 16.82,
-    "asof": "2026-12-31T05:43:26Z"
+    "asof": "2026-12-31T06:04:44Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T05:58:28Z",
+  "board_asof": "2026-12-31T06:04:44Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
