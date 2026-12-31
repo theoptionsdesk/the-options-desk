@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:14:15Z",
+  "generated_at": "2026-12-31T12:29:17Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50945,
-      "chg_pct": 4.48,
+      "last": 50844,
+      "chg_pct": 4.43,
       "history": [
-        50997,
         50785,
         50825,
         51008,
@@ -89,16 +88,16 @@
         50998,
         51052,
         51018,
-        50945
+        50945,
+        50844
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1637.49,
-      "chg_pct": 3.58,
+      "last": 1633.8,
+      "chg_pct": 3.61,
       "history": [
-        1649.29,
         1641.96,
         1638.93,
         1644.72,
@@ -137,16 +136,16 @@
         1638.06,
         1640.03,
         1639.97,
-        1637.49
+        1637.49,
+        1633.8
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.41,
-      "chg_pct": 1.62,
+      "last": 61.4,
+      "chg_pct": 1.78,
       "history": [
-        61.51,
         61.22,
         61.21,
         61.24,
@@ -185,7 +184,8 @@
         60.94,
         61.22,
         61.36,
-        61.41
+        61.41,
+        61.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "ts": "2026-12-31T12:27:24Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
       "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child\u2019s degree, your loan payments could earn a 401(k) match.",
       "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
@@ -1051,13 +1058,6 @@
       "ts": "2026-12-31T06:00:00Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "ts": "2026-12-31T05:39:43Z"
-    },
-    {
       "tag": "CRYPTO",
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50945,
+    "last": 50844,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 4.5
+    "chg_pct": 4.43
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.05,
-    "WTI": 81.06,
-    "VIX": 17.85,
-    "asof": "2026-12-31T12:14:15Z"
+    "DXY": 107.07,
+    "WTI": 80.69,
+    "VIX": 17.77,
+    "asof": "2026-12-31T12:29:17Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T12:14:15Z",
+  "board_asof": "2026-12-31T12:29:17Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
