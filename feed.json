@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:04:44Z",
+  "generated_at": "2026-12-31T06:13:47Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51360,
-      "chg_pct": 5.48,
+      "last": 51258,
+      "chg_pct": 5.29,
       "history": [
-        48236,
         48236,
         48533,
         48882,
@@ -89,16 +88,16 @@
         51173,
         51228,
         51271,
-        51360
+        51360,
+        51258
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1653.0,
-      "chg_pct": 4.94,
+      "last": 1649.97,
+      "chg_pct": 4.72,
       "history": [
-        1557.26,
         1557.26,
         1559.78,
         1571.87,
@@ -137,16 +136,16 @@
         1643.53,
         1648.4,
         1649.93,
-        1653.0
+        1653.0,
+        1649.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.3,
-      "chg_pct": 1.83,
+      "last": 61.26,
+      "chg_pct": 1.81,
       "history": [
-        58.78,
         58.78,
         58.98,
         59.3,
@@ -185,7 +184,8 @@
         61.14,
         61.17,
         61.2,
-        61.3
+        61.3,
+        61.26
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1016,6 +1016,13 @@
       "ts": "2026-12-31T06:00:01Z"
     },
     {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-31T06:00:00Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
@@ -1056,13 +1063,6 @@
       "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.",
       "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T23:26:58Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
-      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T22:11:27Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51358,
+    "last": 51275,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 5.48
+    "chg_pct": 5.27
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.03,
+    "DXY": 107.01,
     "WTI": 79.19,
     "VIX": 16.82,
-    "asof": "2026-12-31T06:04:44Z"
+    "asof": "2026-12-31T06:13:47Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T06:04:44Z",
+  "board_asof": "2026-12-31T06:13:47Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
