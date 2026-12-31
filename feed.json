@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:13:16Z",
+  "generated_at": "2026-12-31T03:28:24Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50785,
-      "chg_pct": 5.24,
+      "last": 50825,
+      "chg_pct": 5.46,
       "history": [
-        48265,
         48276,
         48253,
         48231,
@@ -89,16 +88,16 @@
         50887,
         50896,
         50997,
-        50785
+        50785,
+        50825
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1641.96,
-      "chg_pct": 6.15,
+      "last": 1638.93,
+      "chg_pct": 6.05,
       "history": [
-        1557.33,
         1556.42,
         1554.32,
         1552.4,
@@ -137,16 +136,16 @@
         1644.04,
         1644.58,
         1649.29,
-        1641.96
+        1641.96,
+        1638.93
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.22,
-      "chg_pct": 2.97,
+      "last": 61.21,
+      "chg_pct": 3.18,
       "history": [
-        58.66,
         58.64,
         58.62,
         58.5,
@@ -185,7 +184,8 @@
         61.26,
         61.27,
         61.51,
-        61.22
+        61.22,
+        61.21
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -194,7 +194,7 @@
       "last": 729.61,
       "chg_pct": -0.9,
       "history": [
-        730.46,
+        730.47,
         730.2,
         730.02,
         730.22,
@@ -232,7 +232,7 @@
         729.75,
         730.32,
         730.38,
-        729.58,
+        729.61,
         729.61
       ],
       "status": "watching",
@@ -263,7 +263,7 @@
         667.19,
         666.47,
         666.1,
-        666.17,
+        666.18,
         665.73,
         666.97,
         667.09,
@@ -467,7 +467,7 @@
         338.91,
         339.19,
         339.27,
-        339.2,
+        339.18,
         339.27,
         339.3,
         339.38,
@@ -616,7 +616,7 @@
         271.38,
         271.8,
         272.16,
-        271.7,
+        271.71,
         271.84
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "ts": "2026-12-31T03:26:20Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "China's factory activity contracts for a third straight month",
       "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
       "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
@@ -1042,13 +1049,6 @@
       "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
       "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "ts": "2026-12-30T23:13:14Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "ts": "2026-12-30T22:21:39Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50804,
+    "last": 50814,
     "high_24h": 51577,
     "low_24h": 47678,
-    "chg_pct": 5.13
+    "chg_pct": 5.43
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.98,
-    "WTI": 78.49,
+    "DXY": 106.97,
+    "WTI": 78.88,
     "VIX": 16.82,
-    "asof": "2026-12-31T03:13:16Z"
+    "asof": "2026-12-31T03:28:24Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T03:13:16Z",
+  "board_asof": "2026-12-31T03:28:24Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
