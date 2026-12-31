@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:58:11Z",
+  "generated_at": "2026-12-31T02:12:55Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50857,
-      "chg_pct": 5.55,
+      "last": 50790,
+      "chg_pct": 5.42,
       "history": [
-        48283,
         48359,
         48404,
         48422,
@@ -89,16 +88,16 @@
         51452,
         51461,
         50917,
-        50857
+        50857,
+        50790
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1639.83,
-      "chg_pct": 6.46,
+      "last": 1641.33,
+      "chg_pct": 6.55,
       "history": [
-        1554.35,
         1556.1,
         1560.58,
         1562.95,
@@ -137,16 +136,16 @@
         1647.51,
         1653.73,
         1636.85,
-        1639.83
+        1639.83,
+        1641.33
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.98,
-      "chg_pct": 2.6,
+      "last": 61.06,
+      "chg_pct": 2.87,
       "history": [
-        58.62,
         58.77,
         58.81,
         58.88,
@@ -185,7 +184,8 @@
         61.71,
         61.82,
         61.17,
-        60.98
+        60.98,
+        61.06
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,7 @@
       "title": "China's factory activity contracts for a third straight month",
       "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
       "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "ts": "2026-12-31T01:38:29Z"
+      "ts": "2026-12-31T02:05:34Z"
     },
     {
       "tag": "MARKETS",
@@ -1025,7 +1025,7 @@
     {
       "tag": "CRYPTO",
       "title": "US agencies name cryptographic algorithms at risk from AI advances",
-      "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum\u2019s planned move to quantum-resistant validator signatures.",
       "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T23:26:58Z"
     },
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50883,
-    "high_24h": 51493,
+    "last": 50840,
+    "high_24h": 51577,
     "low_24h": 47678,
-    "chg_pct": 5.56
+    "chg_pct": 5.51
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 106.98,
+    "DXY": 107.01,
     "WTI": 77.74,
     "VIX": 16.82,
-    "asof": "2026-12-31T01:58:11Z"
+    "asof": "2026-12-31T02:12:55Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T01:58:11Z",
+  "board_asof": "2026-12-31T02:12:55Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
