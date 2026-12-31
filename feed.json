@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:12:55Z",
+  "generated_at": "2026-12-31T02:28:13Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50790,
-      "chg_pct": 5.42,
+      "last": 50930,
+      "chg_pct": 5.35,
       "history": [
-        48359,
         48404,
         48422,
         48362,
@@ -89,16 +88,16 @@
         51461,
         50917,
         50857,
-        50790
+        50790,
+        50930
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1641.33,
-      "chg_pct": 6.55,
+      "last": 1645.43,
+      "chg_pct": 6.38,
       "history": [
-        1556.1,
         1560.58,
         1562.95,
         1560.2,
@@ -137,16 +136,16 @@
         1653.73,
         1636.85,
         1639.83,
-        1641.33
+        1641.33,
+        1645.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.06,
+      "last": 61.25,
       "chg_pct": 2.87,
       "history": [
-        58.77,
         58.81,
         58.88,
         58.81,
@@ -185,7 +184,8 @@
         61.82,
         61.17,
         60.98,
-        61.06
+        61.06,
+        61.25
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "summary": "Bitcoin\u2019s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-31T02:14:05Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "China's factory activity contracts for a third straight month",
       "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
@@ -1056,13 +1063,6 @@
       "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
       "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-30T22:11:27Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T21:46:13Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50840,
+    "last": 50919,
     "high_24h": 51577,
     "low_24h": 47678,
-    "chg_pct": 5.51
+    "chg_pct": 5.35
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.01,
-    "WTI": 77.74,
+    "DXY": 107.07,
+    "WTI": 78.49,
     "VIX": 16.82,
-    "asof": "2026-12-31T02:12:55Z"
+    "asof": "2026-12-31T02:28:13Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T02:12:55Z",
+  "board_asof": "2026-12-31T02:28:13Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
