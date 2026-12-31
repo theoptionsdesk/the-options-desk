@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:28:25Z",
+  "generated_at": "2026-12-31T05:43:26Z",
   "session": {
     "day_label": "WED",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 51173,
-      "chg_pct": 5.34,
+      "last": 51228,
+      "chg_pct": 5.33,
       "history": [
-        48279,
         48262,
         48259,
         48236,
@@ -89,16 +88,16 @@
         51149,
         51338,
         51292,
-        51173
+        51173,
+        51228
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1643.53,
-      "chg_pct": 4.5,
+      "last": 1648.4,
+      "chg_pct": 4.85,
       "history": [
-        1559.72,
         1558.15,
         1557.86,
         1557.26,
@@ -137,16 +136,16 @@
         1643.34,
         1647.9,
         1645.55,
-        1643.53
+        1643.53,
+        1648.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.14,
-      "chg_pct": 1.76,
+      "last": 61.17,
+      "chg_pct": 1.65,
       "history": [
-        58.87,
         58.75,
         58.73,
         58.78,
@@ -185,7 +184,8 @@
         61.14,
         61.33,
         61.26,
-        61.14
+        61.14,
+        61.17
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "ts": "2026-12-31T05:39:43Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
@@ -1051,18 +1058,11 @@
       "ts": "2026-12-30T23:26:58Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "ts": "2026-12-30T23:13:14Z"
-    },
-    {
       "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-30T22:19:54Z"
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law\u2019s reach.",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-30T22:11:27Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 51180,
+    "last": 51228,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 5.27
+    "chg_pct": 5.33
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.01,
+    "DXY": 107.04,
     "WTI": 79.19,
     "VIX": 16.82,
-    "asof": "2026-12-31T05:28:25Z"
+    "asof": "2026-12-31T05:43:26Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T05:28:25Z",
+  "board_asof": "2026-12-31T05:43:26Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
