@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:44:18Z",
+  "generated_at": "2026-12-31T12:59:15Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 50980,
-      "chg_pct": 4.72,
+      "last": 50931,
+      "chg_pct": 4.67,
       "history": [
-        50825,
         51008,
         51058,
         51235,
@@ -89,16 +88,16 @@
         51018,
         50945,
         50844,
-        50980
+        50980,
+        50931
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1638.25,
-      "chg_pct": 3.83,
+      "last": 1637.49,
+      "chg_pct": 3.8,
       "history": [
-        1638.93,
         1644.72,
         1643.85,
         1646.07,
@@ -137,16 +136,16 @@
         1639.97,
         1637.49,
         1633.8,
-        1638.25
+        1638.25,
+        1637.49
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 62.19,
-      "chg_pct": 3.07,
+      "last": 62.43,
+      "chg_pct": 3.51,
       "history": [
-        61.21,
         61.24,
         61.22,
         61.25,
@@ -185,7 +184,8 @@
         61.36,
         61.41,
         61.4,
-        62.19
+        62.19,
+        62.43
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "ts": "2026-12-31T12:52:18Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2026-12-31T12:40:29Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
       "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
@@ -1049,20 +1063,6 @@
       "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T08:38:29Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "ts": "2026-12-31T06:00:01Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-31T06:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 50959,
+    "last": 50931,
     "high_24h": 51577,
     "low_24h": 48181,
-    "chg_pct": 4.69
+    "chg_pct": 4.67
   },
   "macro": {
     "10Y": 5.06,
-    "DXY": 107.08,
+    "DXY": 107.05,
     "WTI": 80.69,
-    "VIX": 17.95,
-    "asof": "2026-12-31T12:44:18Z"
+    "VIX": 17.89,
+    "asof": "2026-12-31T12:59:15Z"
   },
   "pulse": null,
   "today_label": "Wed 12/30",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T12:44:18Z",
+  "board_asof": "2026-12-31T12:59:15Z",
   "desk_tracker": {
     "date": "2026-12-30",
     "phase": "session",
