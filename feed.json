@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:21:03Z",
+  "generated_at": "2026-12-31T21:36:01Z",
   "session": {
     "day_label": "THU",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49252,
-      "chg_pct": 1.78,
+      "last": 49405,
+      "chg_pct": 1.02,
       "history": [
-        50677,
         50484,
         50358,
         50296,
@@ -89,16 +88,16 @@
         49142,
         49204,
         49230,
-        49252
+        49252,
+        49405
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1588.65,
-      "chg_pct": 1.93,
+      "last": 1595.2,
+      "chg_pct": 1.52,
       "history": [
-        1633.33,
         1630.11,
         1625.0,
         1627.63,
@@ -137,16 +136,16 @@
         1582.54,
         1584.64,
         1587.23,
-        1588.65
+        1588.65,
+        1595.2
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 59.65,
-      "chg_pct": 1.27,
+      "last": 59.98,
+      "chg_pct": 1.06,
       "history": [
-        61.4,
         61.01,
         60.55,
         60.66,
@@ -185,13 +184,14 @@
         59.27,
         59.4,
         59.57,
-        59.65
+        59.65,
+        59.98
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SPY": {
-      "last": 723.38,
+      "last": 723.41,
       "chg_pct": -0.85,
       "history": [
         719.14,
@@ -233,7 +233,7 @@
         722.12,
         722.91,
         723.09,
-        723.38
+        723.41
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -287,8 +287,8 @@
       "why": "On the list. No ticket."
     },
     "DIA": {
-      "last": 494.33,
-      "chg_pct": -0.9,
+      "last": 494.26,
+      "chg_pct": -0.91,
       "history": [
         491.9,
         491.79,
@@ -329,7 +329,7 @@
         493.68,
         494.13,
         494.26,
-        494.33
+        494.26
       ],
       "status": "no setup",
       "why": "Looked 10:00 AM ET \u2014 no break, quiet tape."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -959,8 +959,8 @@
       "why": "Not in play."
     },
     "XLE": {
-      "last": 62.77,
-      "chg_pct": 0.16,
+      "last": 62.74,
+      "chg_pct": 0.11,
       "history": [
         62.55,
         62.52,
@@ -1001,7 +1001,7 @@
         62.65,
         62.71,
         62.77,
-        62.77
+        62.74
       ],
       "status": "watching",
       "why": "On the list. No ticket."
@@ -1086,17 +1086,17 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49251,
+    "last": 49405,
     "high_24h": 51577,
     "low_24h": 48788,
-    "chg_pct": 1.84
+    "chg_pct": 1.05
   },
   "macro": {
     "10Y": 5.2,
-    "DXY": 107.5,
+    "DXY": 107.48,
     "WTI": 80.63,
-    "VIX": 17.58,
-    "asof": "2026-12-31T21:21:03Z"
+    "VIX": 17.69,
+    "asof": "2026-12-31T21:36:01Z"
   },
   "pulse": null,
   "today_label": "Thu 12/31",
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2026-12-31T21:21:03Z",
+  "board_asof": "2026-12-31T21:36:01Z",
   "desk_tracker": {
     "date": "2026-12-31",
     "phase": "session",
