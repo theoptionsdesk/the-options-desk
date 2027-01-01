@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T20:59:58Z",
+  "generated_at": "2027-01-01T21:09:52Z",
   "session": {
     "day_label": "FRI",
-    "market_state": "OPEN",
+    "market_state": "CLOSED",
     "next_open": "MON 8:30 CT",
     "next_open_iso": "2027-01-04T14:30:00Z",
     "position": "FLAT",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 48790,
-      "chg_pct": -0.84,
+      "last": 48460,
+      "chg_pct": -1.48,
       "history": [
-        48871,
         48870,
         49004,
         49018,
@@ -89,16 +88,16 @@
         48925,
         48914,
         48876,
-        48790
+        48790,
+        48460
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1602.96,
-      "chg_pct": 1.16,
+      "last": 1591.45,
+      "chg_pct": 0.36,
       "history": [
-        1606.33,
         1605.19,
         1610.58,
         1613.35,
@@ -137,16 +136,16 @@
         1606.52,
         1606.89,
         1605.4,
-        1602.96
+        1602.96,
+        1591.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.4,
-      "chg_pct": 1.68,
+      "last": 60.01,
+      "chg_pct": 0.79,
       "history": [
-        60.4,
         60.35,
         60.48,
         60.53,
@@ -185,7 +184,8 @@
         60.57,
         60.5,
         60.47,
-        60.4
+        60.4,
+        60.01
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "ts": "2027-01-01T21:01:48Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -1056,13 +1063,6 @@
       "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
       "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "ts": "2027-01-01T05:01:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "ts": "2026-12-31T23:22:08Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 48765,
+    "last": 48472,
     "high_24h": 49645,
-    "low_24h": 48748,
-    "chg_pct": -0.85
+    "low_24h": 48697,
+    "chg_pct": -1.49
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T20:59:55Z",
+  "board_asof": "2027-01-01T21:09:52Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
