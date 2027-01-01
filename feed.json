@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:19:00Z",
+  "generated_at": "2027-01-01T17:29:02Z",
   "session": {
     "day_label": "FRI",
     "market_state": "OPEN",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49275,
-      "chg_pct": 0.32,
+      "last": 49253,
+      "chg_pct": 0.04,
       "history": [
-        49546,
         49494,
         49489,
         49445,
@@ -89,16 +88,16 @@
         49041,
         49090,
         49177,
-        49275
+        49275,
+        49253
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1623.69,
-      "chg_pct": 2.61,
+      "last": 1622.18,
+      "chg_pct": 2.34,
       "history": [
-        1613.07,
         1612.68,
         1613.1,
         1613.41,
@@ -137,16 +136,16 @@
         1612.6,
         1614.32,
         1619.19,
-        1623.69
+        1623.69,
+        1622.18
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 61.12,
-      "chg_pct": 3.16,
+      "last": 61.08,
+      "chg_pct": 2.77,
       "history": [
-        60.67,
         60.68,
         60.71,
         60.69,
@@ -185,7 +184,8 @@
         60.63,
         60.69,
         60.88,
-        61.12
+        61.12,
+        61.08
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -1009,6 +1009,20 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "ts": "2027-01-01T17:22:10Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts.",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-01T17:13:39Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
       "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
@@ -1028,20 +1042,6 @@
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-01T13:31:03Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
-      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2027-01-01T12:20:41Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "ts": "2027-01-01T11:00:01Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49275,
+    "last": 49253,
     "high_24h": 49645,
     "low_24h": 48748,
-    "chg_pct": 0.32
+    "chg_pct": 0.04
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T17:18:56Z",
+  "board_asof": "2027-01-01T17:29:00Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
