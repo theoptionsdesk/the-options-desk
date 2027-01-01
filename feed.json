@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:28:24Z",
+  "generated_at": "2027-01-01T13:38:25Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49488,
-      "chg_pct": -2.71,
+      "last": 49512,
+      "chg_pct": -2.59,
       "history": [
-        49148,
         49101,
         49082,
         49106,
@@ -89,16 +88,16 @@
         49274,
         49417,
         49468,
-        49488
+        49488,
+        49512
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1622.15,
-      "chg_pct": -0.74,
+      "last": 1623.03,
+      "chg_pct": -0.73,
       "history": [
-        1589.67,
         1588.57,
         1588.44,
         1591.12,
@@ -137,16 +136,16 @@
         1611.09,
         1616.9,
         1618.3,
-        1622.15
+        1622.15,
+        1623.03
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.93,
-      "chg_pct": -2.25,
+      "last": 60.97,
+      "chg_pct": -2.44,
       "history": [
-        59.8,
         59.81,
         59.86,
         59.87,
@@ -185,7 +184,8 @@
         60.52,
         60.83,
         60.93,
-        60.93
+        60.93,
+        60.97
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "CRYPTO",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin\u2019s price fell more than 43%.",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-01T13:33:03Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Here\u2019s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-01T13:31:03Z"
+    },
+    {
+      "tag": "CRYPTO",
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
       "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1049,20 +1063,6 @@
       "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "ts": "2026-12-31T23:22:08Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-31T18:00:00Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year\u2019s last Wall Street trading session.",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-31T17:32:01Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49490,
+    "last": 49511,
     "high_24h": 51110,
     "low_24h": 48948,
-    "chg_pct": -2.71
+    "chg_pct": -2.66
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T13:28:24Z",
+  "board_asof": "2027-01-01T13:38:25Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
