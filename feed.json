@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:37:55Z",
+  "generated_at": "2027-01-01T11:52:55Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49484,
-      "chg_pct": -3.1,
+      "last": 49471,
+      "chg_pct": -3.05,
       "history": [
-        49209,
         49199,
         49260,
         49306,
@@ -89,16 +88,16 @@
         49477,
         49584,
         49556,
-        49484
+        49484,
+        49471
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1613.99,
-      "chg_pct": -1.64,
+      "last": 1614.71,
+      "chg_pct": -1.53,
       "history": [
-        1591.51,
         1588.96,
         1592.31,
         1593.52,
@@ -137,16 +136,16 @@
         1614.84,
         1617.41,
         1617.77,
-        1613.99
+        1613.99,
+        1614.71
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 60.72,
-      "chg_pct": -0.76,
+      "last": 60.68,
+      "chg_pct": -1.04,
       "history": [
-        59.68,
         59.83,
         59.96,
         60.1,
@@ -185,7 +184,8 @@
         60.77,
         60.92,
         60.86,
-        60.72
+        60.72,
+        60.68
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "CRYPTO",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-01T11:43:13Z"
+    },
+    {
       "tag": "MARKETS",
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
@@ -1056,13 +1063,6 @@
       "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
       "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2026-12-31T16:59:29Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2026-12-31T14:10:18Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49484,
+    "last": 49471,
     "high_24h": 51110,
     "low_24h": 48948,
-    "chg_pct": -3.09
+    "chg_pct": -3.04
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T11:37:55Z",
+  "board_asof": "2027-01-01T11:52:55Z",
   "desk_tracker": {
     "date": "2026-12-31",
     "phase": "session",
