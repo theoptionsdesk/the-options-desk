@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:40:15Z",
+  "generated_at": "2027-01-01T23:55:16Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47180,
-      "chg_pct": -4.09,
+      "last": 47364,
+      "chg_pct": -4.0,
       "history": [
-        49090,
         49177,
         49275,
         49253,
@@ -89,16 +88,16 @@
         47402,
         47406,
         47389,
-        47180
+        47180,
+        47364
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1542.79,
-      "chg_pct": -3.25,
+      "last": 1550.47,
+      "chg_pct": -2.93,
       "history": [
-        1614.32,
         1619.19,
         1623.69,
         1622.18,
@@ -137,16 +136,16 @@
         1554.84,
         1555.84,
         1554.12,
-        1542.79
+        1542.79,
+        1550.47
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.46,
-      "chg_pct": -1.91,
+      "last": 58.61,
+      "chg_pct": -1.89,
       "history": [
-        60.69,
         60.88,
         61.12,
         61.08,
@@ -185,7 +184,8 @@
         58.73,
         58.82,
         58.79,
-        58.46
+        58.46,
+        58.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "ts": "2027-01-01T21:01:48Z"
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "summary": "",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "ts": "2027-01-01T23:54:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1052,17 +1052,17 @@
     },
     {
       "tag": "MARKETS",
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "ts": "2027-01-01T08:05:30Z"
-    },
-    {
-      "tag": "MARKETS",
       "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
       "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
       "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "ts": "2027-01-01T05:01:01Z"
+    },
+    {
+      "tag": "FED",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "ts": "2026-12-30T19:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47225,
+    "last": 47364,
     "high_24h": 49599,
     "low_24h": 47366,
-    "chg_pct": -3.97
+    "chg_pct": -4.0
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T23:40:15Z",
+  "board_asof": "2027-01-01T23:55:16Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
