@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:18:41Z",
+  "generated_at": "2027-01-01T13:28:24Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 49468,
-      "chg_pct": -2.87,
+      "last": 49488,
+      "chg_pct": -2.71,
       "history": [
-        49201,
         49148,
         49101,
         49082,
@@ -89,16 +88,16 @@
         49389,
         49274,
         49417,
-        49468
+        49468,
+        49488
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1618.3,
-      "chg_pct": -1.1,
+      "last": 1622.15,
+      "chg_pct": -0.74,
       "history": [
-        1590.77,
         1589.67,
         1588.57,
         1588.44,
@@ -137,16 +136,16 @@
         1613.63,
         1611.09,
         1616.9,
-        1618.3
+        1618.3,
+        1622.15
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 60.93,
-      "chg_pct": -2.55,
+      "chg_pct": -2.25,
       "history": [
-        59.89,
         59.8,
         59.81,
         59.86,
@@ -185,6 +184,7 @@
         60.7,
         60.52,
         60.83,
+        60.93,
         60.93
       ],
       "status": "tracked",
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 49468,
+    "last": 49490,
     "high_24h": 51110,
     "low_24h": 48948,
-    "chg_pct": -2.87
+    "chg_pct": -2.71
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T13:18:41Z",
+  "board_asof": "2027-01-01T13:28:24Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
