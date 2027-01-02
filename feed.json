@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:12:13Z",
+  "generated_at": "2027-01-02T16:27:19Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46791,
-      "chg_pct": -4.65,
+      "last": 46763,
+      "chg_pct": -4.82,
       "history": [
-        46953,
         46974,
         46836,
         46755,
@@ -89,16 +88,16 @@
         46791,
         46791,
         46791,
-        46791
+        46791,
+        46763
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1511.72,
-      "chg_pct": -6.49,
+      "last": 1489.45,
+      "chg_pct": -7.96,
       "history": [
-        1526.91,
         1527.65,
         1523.31,
         1520.9,
@@ -137,16 +136,16 @@
         1511.72,
         1511.72,
         1511.72,
-        1511.72
+        1511.72,
+        1489.45
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.14,
-      "chg_pct": -5.79,
+      "last": 56.82,
+      "chg_pct": -6.68,
       "history": [
-        57.51,
         57.58,
         57.36,
         57.3,
@@ -185,7 +184,8 @@
         57.14,
         57.14,
         57.14,
-        57.14
+        57.14,
+        56.82
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "summary": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "ts": "2027-01-02T16:18:39Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Iran war will continue until U.S. has \u2018total victory,\u2019 Trump says",
       "summary": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
       "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
@@ -1028,13 +1035,6 @@
       "summary": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
       "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
       "ts": "2027-01-02T15:00:01Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
-      "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
-      "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
-      "ts": "2027-01-02T14:44:45Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46791,
+    "last": 46763,
     "high_24h": 49319,
     "low_24h": 46495,
-    "chg_pct": -4.69
+    "chg_pct": -4.84
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T16:12:13Z",
+  "board_asof": "2027-01-02T16:27:19Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
