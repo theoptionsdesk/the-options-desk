@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:11:39Z",
+  "generated_at": "2027-01-02T11:26:50Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47183,
-      "chg_pct": -4.81,
+      "last": 47193,
+      "chg_pct": -4.71,
       "history": [
-        47279,
         47251,
         47215,
         47209,
@@ -89,16 +88,16 @@
         47121,
         47128,
         47139,
-        47183
+        47183,
+        47193
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1528.7,
-      "chg_pct": -5.56,
+      "last": 1530.27,
+      "chg_pct": -5.39,
       "history": [
-        1548.68,
         1545.4,
         1543.14,
         1543.5,
@@ -137,16 +136,16 @@
         1525.42,
         1525.89,
         1524.73,
-        1528.7
+        1528.7,
+        1530.27
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.72,
-      "chg_pct": -5.33,
+      "last": 57.75,
+      "chg_pct": -4.96,
       "history": [
-        58.15,
         58.08,
         57.88,
         57.91,
@@ -185,7 +184,8 @@
         57.62,
         57.62,
         57.55,
-        57.72
+        57.72,
+        57.75
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "ts": "2027-01-02T11:23:56Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "ts": "2027-01-02T10:42:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T10:35:50Z"
     },
     {
       "tag": "MARKETS",
@@ -1089,7 +1089,7 @@
     "last": 47186,
     "high_24h": 49546,
     "low_24h": 46495,
-    "chg_pct": -4.8
+    "chg_pct": -4.74
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T11:11:39Z",
+  "board_asof": "2027-01-02T11:26:50Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
