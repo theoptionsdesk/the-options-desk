@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:41:35Z",
+  "generated_at": "2027-01-02T10:46:29Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47121,
-      "chg_pct": -4.76,
+      "last": 47128,
+      "chg_pct": -4.74,
       "history": [
-        47199,
         47155,
         47238,
         47279,
@@ -89,16 +88,16 @@
         46936,
         47179,
         47174,
-        47121
+        47121,
+        47128
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1525.42,
-      "chg_pct": -5.45,
+      "last": 1525.89,
+      "chg_pct": -5.48,
       "history": [
-        1548.34,
         1546.08,
         1548.37,
         1548.68,
@@ -137,16 +136,16 @@
         1521.86,
         1526.83,
         1526.41,
-        1525.42
+        1525.42,
+        1525.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
       "last": 57.62,
-      "chg_pct": -5.09,
+      "chg_pct": -5.18,
       "history": [
-        58.15,
         58.09,
         58.19,
         58.15,
@@ -185,6 +184,7 @@
         57.44,
         57.62,
         57.61,
+        57.62,
         57.62
       ],
       "status": "tracked",
@@ -1010,17 +1010,17 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "ts": "2027-01-02T10:42:00Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "ts": "2027-01-02T10:35:50Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
-      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-      "ts": "2027-01-02T10:35:45Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47122,
+    "last": 47135,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -4.76
+    "chg_pct": -4.73
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T10:41:35Z",
+  "board_asof": "2027-01-02T10:46:29Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
