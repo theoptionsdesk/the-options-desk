@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:56:00Z",
+  "generated_at": "2027-01-02T05:10:57Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46963,
-      "chg_pct": -4.37,
+      "last": 46956,
+      "chg_pct": -4.39,
       "history": [
-        48925,
         48914,
         48876,
         48790,
@@ -89,16 +88,16 @@
         47113,
         47022,
         46978,
-        46963
+        46963,
+        46956
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1533.97,
-      "chg_pct": -3.43,
+      "last": 1530.89,
+      "chg_pct": -3.72,
       "history": [
-        1606.52,
         1606.89,
         1605.4,
         1602.96,
@@ -137,16 +136,16 @@
         1539.07,
         1535.88,
         1534.35,
-        1533.97
+        1533.97,
+        1530.89
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.72,
-      "chg_pct": -3.61,
+      "last": 57.6,
+      "chg_pct": -3.85,
       "history": [
-        60.57,
         60.5,
         60.47,
         60.4,
@@ -185,7 +184,8 @@
         57.86,
         57.74,
         57.72,
-        57.72
+        57.72,
+        57.6
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1051,13 +1051,6 @@
       "ts": "2027-01-01T13:31:03Z"
     },
     {
-      "tag": "MARKETS",
-      "title": "The strongest El Ni\u00f1o in decades is set to push up shipping and food prices in 2027",
-      "summary": "The strongest El Ni\u00f1o since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-      "ts": "2027-01-01T05:01:01Z"
-    },
-    {
       "tag": "FED",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -1086,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46980,
+    "last": 46952,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -4.33
+    "chg_pct": -4.39
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T04:56:00Z",
+  "board_asof": "2027-01-02T05:10:57Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
