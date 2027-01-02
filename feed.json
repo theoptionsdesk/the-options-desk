@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:26:20Z",
+  "generated_at": "2027-01-02T09:41:38Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46956,
+      "last": 46987,
       "chg_pct": -5.04,
       "history": [
-        47217,
         46919,
         46689,
         46801,
@@ -89,16 +88,16 @@
         46862,
         46816,
         46991,
-        46956
+        46956,
+        46987
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1525.28,
-      "chg_pct": -4.9,
+      "last": 1524.34,
+      "chg_pct": -5.21,
       "history": [
-        1543.85,
         1538.53,
         1531.55,
         1534.13,
@@ -137,16 +136,16 @@
         1522.92,
         1519.77,
         1526.42,
-        1525.28
+        1525.28,
+        1524.34
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.61,
-      "chg_pct": -4.4,
+      "last": 57.53,
+      "chg_pct": -4.75,
       "history": [
-        58.4,
         57.79,
         57.49,
         57.47,
@@ -185,7 +184,8 @@
         57.37,
         57.44,
         57.6,
-        57.61
+        57.61,
+        57.53
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,6 +1010,13 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "ts": "2027-01-02T09:37:55Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
@@ -1021,13 +1028,6 @@
       "summary": "Security firm said Coinbase\u2019s Christmas Day hack was December\u2019s biggest case at about $80 million, though the company put the loss higher.",
       "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-02T08:51:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T08:16:55Z"
     },
     {
       "tag": "CRYPTO",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46972,
+    "last": 47014,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -4.96
+    "chg_pct": -4.99
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T09:26:20Z",
+  "board_asof": "2027-01-02T09:41:38Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
