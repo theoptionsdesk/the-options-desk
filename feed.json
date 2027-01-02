@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:41:56Z",
+  "generated_at": "2027-01-02T14:57:00Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -48,9 +48,8 @@
   "market_board": {
     "BTC": {
       "last": 46791,
-      "chg_pct": -4.39,
+      "chg_pct": -4.26,
       "history": [
-        46937,
         46786,
         46906,
         46877,
@@ -89,6 +88,7 @@
         46903,
         46704,
         46733,
+        46791,
         46791
       ],
       "status": "tracked",
@@ -96,9 +96,8 @@
     },
     "ETH": {
       "last": 1511.72,
-      "chg_pct": -6.01,
+      "chg_pct": -5.83,
       "history": [
-        1531.91,
         1523.38,
         1527.2,
         1528.21,
@@ -137,6 +136,7 @@
         1526.67,
         1504.95,
         1510.22,
+        1511.72,
         1511.72
       ],
       "status": "tracked",
@@ -144,9 +144,8 @@
     },
     "SOL": {
       "last": 57.14,
-      "chg_pct": -5.42,
+      "chg_pct": -5.32,
       "history": [
-        57.54,
         57.29,
         57.44,
         57.42,
@@ -185,6 +184,7 @@
         57.52,
         56.98,
         57.13,
+        57.14,
         57.14
       ],
       "status": "tracked",
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1009,6 +1009,13 @@
   },
   "news": [
     {
+      "tag": "MARKETS",
+      "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+      "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+      "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+      "ts": "2027-01-02T14:44:45Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Here\u2019s what happened in crypto today",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -1056,13 +1063,6 @@
       "summary": "The proposed framework combines safety duties with support for AI development.",
       "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-02T07:31:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Domain experts: How industry experience can help you land your dream AI job",
-      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
-      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
-      "ts": "2027-01-02T05:01:01Z"
     }
   ],
   "calendar": [],
@@ -1089,7 +1089,7 @@
     "last": 46791,
     "high_24h": 49319,
     "low_24h": 46495,
-    "chg_pct": -4.39
+    "chg_pct": -4.26
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T14:41:56Z",
+  "board_asof": "2027-01-02T14:57:00Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
