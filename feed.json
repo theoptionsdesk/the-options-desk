@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:26:24Z",
+  "generated_at": "2027-01-02T10:26:42Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47179,
-      "chg_pct": -4.57,
+      "last": 47174,
+      "chg_pct": -4.54,
       "history": [
-        46952,
         46924,
         47199,
         47155,
@@ -89,16 +88,16 @@
         46987,
         46986,
         46936,
-        47179
+        47179,
+        47174
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1526.83,
+      "last": 1526.41,
       "chg_pct": -5.28,
       "history": [
-        1541.11,
         1541.01,
         1548.34,
         1546.08,
@@ -137,16 +136,16 @@
         1524.34,
         1524.15,
         1521.86,
-        1526.83
+        1526.83,
+        1526.41
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.62,
-      "chg_pct": -5.08,
+      "last": 57.61,
+      "chg_pct": -4.99,
       "history": [
-        57.78,
         57.77,
         58.15,
         58.09,
@@ -185,7 +184,8 @@
         57.53,
         57.49,
         57.44,
-        57.62
+        57.62,
+        57.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T10:26:24Z",
+  "board_asof": "2027-01-02T10:26:42Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
