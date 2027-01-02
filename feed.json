@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:41:51Z",
+  "generated_at": "2027-01-02T13:56:54Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47061,
-      "chg_pct": -4.96,
+      "last": 46903,
+      "chg_pct": -5.26,
       "history": [
-        47022,
         46978,
         46963,
         46956,
@@ -89,16 +88,16 @@
         46977,
         46965,
         47046,
-        47061
+        47061,
+        46903
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1528.41,
-      "chg_pct": -5.83,
+      "last": 1526.67,
+      "chg_pct": -5.8,
       "history": [
-        1535.88,
         1534.35,
         1533.97,
         1530.89,
@@ -137,16 +136,16 @@
         1526.27,
         1525.85,
         1527.33,
-        1528.41
+        1528.41,
+        1526.67
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.54,
-      "chg_pct": -5.65,
+      "last": 57.52,
+      "chg_pct": -5.64,
       "history": [
-        57.74,
         57.72,
         57.72,
         57.6,
@@ -185,7 +184,8 @@
         57.52,
         57.43,
         57.5,
-        57.54
+        57.54,
+        57.52
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1013,7 +1013,14 @@
       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T13:09:40Z"
+      "ts": "2027-01-02T13:49:10Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "summary": "Washington\u2019s attorney general said the ruling shows that Kalshi must take Washington\u2019s laws seriously.",
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-02T13:38:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1021,13 +1028,6 @@
       "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "ts": "2027-01-02T10:42:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-      "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
-      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
-      "ts": "2027-01-02T10:28:23Z"
     },
     {
       "tag": "CRYPTO",
@@ -1051,18 +1051,18 @@
       "ts": "2027-01-02T05:01:01Z"
     },
     {
+      "tag": "MARKETS",
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "ts": "2027-01-01T21:01:48Z"
+    },
+    {
       "tag": "CRYPTO",
       "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
       "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry\u2019s most optimistic forecasts.",
       "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-01T17:13:39Z"
-    },
-    {
-      "tag": "CRYPTO",
-      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
-      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2027-01-01T16:14:13Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47064,
+    "last": 46897,
     "high_24h": 49525,
     "low_24h": 46495,
-    "chg_pct": -4.96
+    "chg_pct": -5.26
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T13:41:51Z",
+  "board_asof": "2027-01-02T13:56:54Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
