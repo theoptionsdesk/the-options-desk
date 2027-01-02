@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:55:16Z",
+  "generated_at": "2027-01-02T00:10:18Z",
   "session": {
     "day_label": "FRI",
     "market_state": "CLOSED",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47364,
-      "chg_pct": -4.0,
+      "last": 47217,
+      "chg_pct": -4.36,
       "history": [
-        49177,
         49275,
         49253,
         49243,
@@ -89,16 +88,16 @@
         47406,
         47389,
         47180,
-        47364
+        47364,
+        47217
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1550.47,
-      "chg_pct": -2.93,
+      "last": 1543.85,
+      "chg_pct": -3.59,
       "history": [
-        1619.19,
         1623.69,
         1622.18,
         1621.77,
@@ -137,16 +136,16 @@
         1555.84,
         1554.12,
         1542.79,
-        1550.47
+        1550.47,
+        1543.85
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 58.61,
-      "chg_pct": -1.89,
+      "last": 58.4,
+      "chg_pct": -2.46,
       "history": [
-        60.88,
         61.12,
         61.08,
         61.1,
@@ -185,7 +184,8 @@
         58.82,
         58.79,
         58.46,
-        58.61
+        58.61,
+        58.4
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1013,7 +1013,7 @@
       "title": "Trump says the U.S. has launched airstrikes against Iran",
       "summary": "",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-01T23:54:00Z"
+      "ts": "2027-01-02T00:07:36Z"
     },
     {
       "tag": "MARKETS",
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47364,
+    "last": 47217,
     "high_24h": 49599,
-    "low_24h": 47366,
-    "chg_pct": -4.0
+    "low_24h": 47072,
+    "chg_pct": -4.36
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-01T23:55:16Z",
+  "board_asof": "2027-01-02T00:10:18Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
