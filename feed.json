@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:11:19Z",
+  "generated_at": "2027-01-02T09:26:20Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46991,
-      "chg_pct": -5.02,
+      "last": 46956,
+      "chg_pct": -5.04,
       "history": [
-        47364,
         47217,
         46919,
         46689,
@@ -89,16 +88,16 @@
         46886,
         46862,
         46816,
-        46991
+        46991,
+        46956
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1526.42,
-      "chg_pct": -4.96,
+      "last": 1525.28,
+      "chg_pct": -4.9,
       "history": [
-        1550.47,
         1543.85,
         1538.53,
         1531.55,
@@ -137,16 +136,16 @@
         1522.42,
         1522.92,
         1519.77,
-        1526.42
+        1526.42,
+        1525.28
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.6,
-      "chg_pct": -4.47,
+      "last": 57.61,
+      "chg_pct": -4.4,
       "history": [
-        58.61,
         58.4,
         57.79,
         57.49,
@@ -185,7 +184,8 @@
         57.45,
         57.37,
         57.44,
-        57.6
+        57.6,
+        57.61
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -1086,7 +1086,7 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46991,
+    "last": 46972,
     "high_24h": 49599,
     "low_24h": 46495,
     "chg_pct": -4.96
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T09:11:19Z",
+  "board_asof": "2027-01-02T09:26:20Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
