@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:12:03Z",
+  "generated_at": "2027-01-02T15:27:03Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -48,9 +48,8 @@
   "market_board": {
     "BTC": {
       "last": 46791,
-      "chg_pct": -4.54,
+      "chg_pct": -4.49,
       "history": [
-        46906,
         46877,
         46937,
         46907,
@@ -89,6 +88,7 @@
         46733,
         46791,
         46791,
+        46791,
         46791
       ],
       "status": "tracked",
@@ -96,9 +96,8 @@
     },
     "ETH": {
       "last": 1511.72,
-      "chg_pct": -6.27,
+      "chg_pct": -6.35,
       "history": [
-        1527.2,
         1528.21,
         1527.28,
         1525.6,
@@ -137,6 +136,7 @@
         1510.22,
         1511.72,
         1511.72,
+        1511.72,
         1511.72
       ],
       "status": "tracked",
@@ -144,9 +144,8 @@
     },
     "SOL": {
       "last": 57.14,
-      "chg_pct": -5.54,
+      "chg_pct": -5.68,
       "history": [
-        57.44,
         57.42,
         57.55,
         57.53,
@@ -183,6 +182,7 @@
         57.52,
         56.98,
         57.13,
+        57.14,
         57.14,
         57.14,
         57.14
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.84,
+        134.78,
         134.85
       ],
       "status": "watching",
@@ -1010,6 +1010,20 @@
   "news": [
     {
       "tag": "MARKETS",
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "ts": "2027-01-02T15:22:08Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Highly successful people achieve more by \u2018doing less,\u2019 says Harvard-trained psychologist",
+      "summary": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
+      "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+      "ts": "2027-01-02T15:00:01Z"
+    },
+    {
+      "tag": "MARKETS",
       "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
       "summary": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
       "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
@@ -1035,20 +1049,6 @@
       "summary": "Washington\u2019s attorney general said the ruling shows that Kalshi must take Washington\u2019s laws seriously.",
       "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-02T13:38:00Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
-      "summary": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
-      "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
-      "ts": "2027-01-02T13:24:12Z"
-    },
-    {
-      "tag": "MARKETS",
-      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
-      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-      "ts": "2027-01-02T10:42:00Z"
     },
     {
       "tag": "CRYPTO",
@@ -1089,7 +1089,7 @@
     "last": 46791,
     "high_24h": 49319,
     "low_24h": 46495,
-    "chg_pct": -4.54
+    "chg_pct": -4.49
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T15:12:03Z",
+  "board_asof": "2027-01-02T15:27:03Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
