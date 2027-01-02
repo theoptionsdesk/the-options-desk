@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:26:42Z",
+  "generated_at": "2027-01-02T10:41:35Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 47174,
-      "chg_pct": -4.54,
+      "last": 47121,
+      "chg_pct": -4.76,
       "history": [
-        46924,
         47199,
         47155,
         47238,
@@ -89,16 +88,16 @@
         46986,
         46936,
         47179,
-        47174
+        47174,
+        47121
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1526.41,
-      "chg_pct": -5.28,
+      "last": 1525.42,
+      "chg_pct": -5.45,
       "history": [
-        1541.01,
         1548.34,
         1546.08,
         1548.37,
@@ -137,16 +136,16 @@
         1524.15,
         1521.86,
         1526.83,
-        1526.41
+        1526.41,
+        1525.42
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.61,
-      "chg_pct": -4.99,
+      "last": 57.62,
+      "chg_pct": -5.09,
       "history": [
-        57.77,
         58.15,
         58.09,
         58.19,
@@ -185,7 +184,8 @@
         57.49,
         57.44,
         57.62,
-        57.61
+        57.61,
+        57.62
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -568,7 +568,7 @@
         134.46,
         134.37,
         134.56,
-        134.78,
+        134.84,
         134.85
       ],
       "status": "watching",
@@ -1013,14 +1013,21 @@
       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T10:10:17Z"
+      "ts": "2027-01-02T10:35:50Z"
     },
     {
       "tag": "MARKETS",
       "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
       "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-      "ts": "2027-01-02T08:56:20Z"
+      "ts": "2027-01-02T10:35:45Z"
+    },
+    {
+      "tag": "MARKETS",
+      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "ts": "2027-01-02T10:28:23Z"
     },
     {
       "tag": "CRYPTO",
@@ -1038,10 +1045,10 @@
     },
     {
       "tag": "MARKETS",
-      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "ts": "2027-01-01T17:22:10Z"
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "ts": "2027-01-02T05:01:01Z"
     },
     {
       "tag": "CRYPTO",
@@ -1056,13 +1063,6 @@
       "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
       "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ts": "2027-01-01T16:14:13Z"
-    },
-    {
-      "tag": "FED",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "ts": "2026-12-30T19:00:00Z"
     }
   ],
   "calendar": [],
@@ -1086,10 +1086,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 47174,
+    "last": 47122,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -4.6
+    "chg_pct": -4.76
   },
   "macro": {
     "10Y": 5.2,
@@ -1104,7 +1104,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T10:26:42Z",
+  "board_asof": "2027-01-02T10:41:35Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
