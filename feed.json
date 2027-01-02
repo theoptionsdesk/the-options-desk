@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:11:05Z",
+  "generated_at": "2027-01-02T07:26:05Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46953,
-      "chg_pct": -4.79,
+      "last": 46974,
+      "chg_pct": -4.68,
       "history": [
-        47903,
         47711,
         47568,
         47534,
@@ -89,16 +88,16 @@
         46937,
         46907,
         46899,
-        46953
+        46953,
+        46974
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1526.91,
-      "chg_pct": -4.57,
+      "last": 1527.65,
+      "chg_pct": -4.35,
       "history": [
-        1575.8,
         1568.27,
         1563.9,
         1562.69,
@@ -137,16 +136,16 @@
         1527.28,
         1525.6,
         1524.95,
-        1526.91
+        1526.91,
+        1527.65
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.51,
-      "chg_pct": -4.29,
+      "last": 57.58,
+      "chg_pct": -4.21,
       "history": [
-        59.51,
         59.32,
         59.01,
         58.93,
@@ -185,7 +184,8 @@
         57.55,
         57.53,
         57.44,
-        57.51
+        57.51,
+        57.58
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1010,10 +1010,10 @@
   "news": [
     {
       "tag": "MARKETS",
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T01:47:44Z"
+      "ts": "2027-01-02T07:11:40Z"
     },
     {
       "tag": "MARKETS",
@@ -1079,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46946,
+    "last": 46962,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -4.82
+    "chg_pct": -4.75
   },
   "macro": {
     "10Y": 5.2,
@@ -1097,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T07:11:05Z",
+  "board_asof": "2027-01-02T07:26:05Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
