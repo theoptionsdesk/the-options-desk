@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:41:11Z",
+  "generated_at": "2027-01-02T07:56:11Z",
   "session": {
     "day_label": "SAT",
     "market_state": "WEEKEND",
@@ -47,10 +47,9 @@
   ],
   "market_board": {
     "BTC": {
-      "last": 46836,
-      "chg_pct": -5.05,
+      "last": 46755,
+      "chg_pct": -5.36,
       "history": [
-        47568,
         47534,
         47402,
         47406,
@@ -89,16 +88,16 @@
         46899,
         46953,
         46974,
-        46836
+        46836,
+        46755
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "ETH": {
-      "last": 1523.31,
-      "chg_pct": -4.57,
+      "last": 1520.9,
+      "chg_pct": -4.94,
       "history": [
-        1563.9,
         1562.69,
         1554.84,
         1555.84,
@@ -137,16 +136,16 @@
         1524.95,
         1526.91,
         1527.65,
-        1523.31
+        1523.31,
+        1520.9
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
     },
     "SOL": {
-      "last": 57.36,
-      "chg_pct": -4.53,
+      "last": 57.3,
+      "chg_pct": -4.76,
       "history": [
-        59.01,
         58.93,
         58.73,
         58.82,
@@ -185,7 +184,8 @@
         57.44,
         57.51,
         57.58,
-        57.36
+        57.36,
+        57.3
       ],
       "status": "tracked",
       "why": "Price only. Not a trade candidate."
@@ -1013,7 +1013,14 @@
       "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
       "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "ts": "2027-01-02T07:11:40Z"
+      "ts": "2027-01-02T07:45:15Z"
+    },
+    {
+      "tag": "CRYPTO",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "summary": "The proposed framework combines safety duties with support for AI development.",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ts": "2027-01-02T07:31:00Z"
     },
     {
       "tag": "MARKETS",
@@ -1044,13 +1051,6 @@
       "ts": "2027-01-01T13:33:03Z"
     },
     {
-      "tag": "CRYPTO",
-      "title": "Here\u2019s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ts": "2027-01-01T13:31:03Z"
-    },
-    {
       "tag": "FED",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -1079,10 +1079,10 @@
   "tenor_calendar": "Real trades \u00b7 agentic account",
   "desk_events": {},
   "btc_range": {
-    "last": 46836,
+    "last": 46755,
     "high_24h": 49599,
     "low_24h": 46495,
-    "chg_pct": -5.05
+    "chg_pct": -5.34
   },
   "macro": {
     "10Y": 5.2,
@@ -1097,7 +1097,7 @@
   "session_caption": "",
   "delayed_pass_lines": [],
   "closed_caption": "",
-  "board_asof": "2027-01-02T07:41:11Z",
+  "board_asof": "2027-01-02T07:56:11Z",
   "desk_tracker": {
     "date": "2026-12-15",
     "phase": "session",
